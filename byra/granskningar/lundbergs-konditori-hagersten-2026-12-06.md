@@ -1,3 +1,5 @@
+> **Rättat 6 december (Claude):** semesternotisen på startsidan är dold (0×0 px i webbläsaren) och syns inte för besökare. Den är borttagen som huvudfynd. Huvudfynd är nu att jul saknas och att sidfoten visar ©{current_year}.
+
 # Gratis marknadsföringsgranskning: Lundbergs Konditori, Hägersten
 
 Datum: 2026-12-06 | Granskare: Fullt Hus | Underlag: offentlig information. Företaget har inte kontaktats.
@@ -49,13 +51,13 @@ Gratis under 30 min: 1, 2, 3, 4.
 
 ## Mejlutkast (113 ord i brödtexten)
 
-**Ämne:** Semesterstängt till 31 juli står kvar
+**Ämne:** Inget om jul på lundbergskonditori.se
 
 Hej!
 
 Jag heter Charlie Nordström och driver Fullt Hus, där jag hjälper restauranger och kaféer att synas på nätet.
 
-När jag tittade på lundbergskonditori.se såg jag att startsidan fortfarande säger "semesterstängt v 29-30, åter den 31 juli". Gäster tror att ni har stängt inför jul.
+När jag tittade på lundbergskonditori.se såg jag att sidan inte nämner jul och att sidfoten visar "©{current_year}" i stället för ett årtal. Den som vill beställa jultårta hittar inget att gå på.
 
 Jag har skrivit en kort granskning med fyra saker till: fullthusbyra.se/g/lundbergs-konditori-hagersten
 

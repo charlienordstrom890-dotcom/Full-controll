@@ -22,6 +22,12 @@ head = f"""<!doctype html>
 <meta property="og:url" content="{WEBBADRESS}">
 <meta property="og:site_name" content="Fullt Hus">
 <meta property="og:locale" content="sv_SE">
+<meta property="og:title" content="Fullt Hus · Vi fyller era bord. Ni lagar maten.">
+<meta property="og:description" content="Marknadsföring på abonnemang för restauranger och kaféer i Stockholm. Gratis julfix av er Google-profil för fem ställen i december.">
+<meta property="og:image" content="{WEBBADRESS}delning.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='12' cy='32' r='9' fill='%23C8322B'/%3E%3Ccircle cx='32' cy='32' r='9' fill='%23C8322B'/%3E%3Ccircle cx='52' cy='32' r='9' fill='%23C8322B'/%3E%3C/svg%3E">
 <style>:root{{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}}body{{margin:0}}img{{max-width:100%}}[hidden]{{display:none!important}}html{{scroll-behavior:smooth}}</style>
 """

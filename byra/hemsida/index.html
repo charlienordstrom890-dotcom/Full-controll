@@ -234,6 +234,14 @@ input[type=range] { width: 100%; accent-color: var(--accent); }
 /* Om oss */
 .about { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 48px; align-items: start; }
 @media (max-width: 860px) { .about { grid-template-columns: 1fr; } }
+.founder { display: grid; grid-template-columns: 132px 1fr; gap: 20px; align-items: start; margin: 8px 0 0; padding: 20px; background: var(--surface, #fff); border: 1px solid var(--line); border-radius: 18px; }
+.founder img { width: 132px; height: 168px; object-fit: cover; object-position: 50% 20%; border-radius: 12px; display: block; }
+.founder p { margin: 0 0 10px; color: var(--muted); }
+.founder p b { color: var(--ink); }
+.founder .sign { margin: 4px 0 0; color: var(--ink); font-weight: 600; display: grid; gap: 2px; }
+.founder .sign span { font-weight: 400; color: var(--muted); font-size: .9rem; }
+.founder .sign a { color: inherit; }
+@media (max-width: 520px) { .founder { grid-template-columns: 1fr; } .founder img { width: 100%; height: auto; aspect-ratio: 4 / 5; max-width: 280px; } }
 .promises { display: grid; gap: 0; border-top: 1px solid var(--line); }
 .promise { display: grid; grid-template-columns: 1fr 1.4fr; gap: 20px; padding: 16px 0; border-bottom: 1px solid var(--line); }
 .promise b { font-weight: 600; }
@@ -666,9 +674,16 @@ footer.site .wrap { display: flex; flex-wrap: wrap; justify-content: space-betwe
   <section class="block" aria-labelledby="om-h">
     <div class="wrap about">
       <div class="section-head" style="margin-bottom:0">
-        <p class="eyebrow">Vilka vi är</p>
+        <p class="eyebrow">Vem ni pratar med</p>
         <h2 id="om-h">En liten, lokal byrå för ställen som ägaren själv står i.</h2>
-        <p class="lead">Fullt Hus jobbar bara med restauranger, kaféer och bagerier. Vi är små med flit: ni pratar alltid med samma person, och vi kan er meny lika bra som era stamgäster.</p>
+        <figure class="founder">
+          <img src="charlie.jpg" alt="Charlie Nordström, grundare av Fullt Hus" width="800" height="1020" loading="lazy">
+          <figcaption>
+            <p><b>Hej, jag heter Charlie.</b> Jag startade Fullt Hus för att hjälpa mindre kaféer, bagerier och restauranger att synas lika bra som kedjorna. Många av de bästa ställena har riktigt bra mat, men en Google-profil som inte visar det. Där kan jag göra skillnad.</p>
+            <p>Jag är ung, jobbar snabbt och svarar själv på varje mejl. Ni har alltid samma kontakt: mig.</p>
+            <p class="sign">Charlie Nordström<span>Grundare, Fullt Hus · <a href="mailto:fullthus.se@gmail.com">fullthus.se@gmail.com</a></span></p>
+          </figcaption>
+        </figure>
       </div>
       <div class="promises" aria-label="Våra löften">
         <div class="promise"><b>Ni äger allt</b><span>Bilder, texter, konton och följare är era, även om ni slutar hos oss.</span></div>

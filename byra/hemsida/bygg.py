@@ -23,7 +23,7 @@ head = f"""<!doctype html>
 <meta property="og:site_name" content="Fullt Hus">
 <meta property="og:locale" content="sv_SE">
 <meta property="og:title" content="Fullt Hus · Vi fyller era bord. Ni lagar maten.">
-<meta property="og:description" content="Marknadsföring på abonnemang för restauranger och kaféer i Stockholm. Gratis julfix av er Google-profil för fem ställen i december.">
+<meta property="og:description" content="Byrån för Stockholms bagerier och kaféer. Marknadsföring på abonnemang. Gratis julfix av er Google-profil för fem ställen i december.">
 <meta property="og:image" content="{WEBBADRESS}delning.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">

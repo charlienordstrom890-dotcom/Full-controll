@@ -1,0 +1,71 @@
+# Veckans säljmaskin (körs varje måndag morgon)
+
+Mål: **15 nya ställen i veckan** (minst 10, högst 20), granskade, kontrollerade, publicerade och med färdiga mejlutkast i Gmail. Charlie skickar och ringer. Claude skickar aldrig själv.
+
+## 1. Välj område (rotera, ta nästa rad efter förra veckans)
+| Vecka | Område A | Område B |
+|---|---|---|
+| 1 | Vasastan, Odenplan, Sankt Eriksplan | Solna centrum, Huvudsta, Råsunda |
+| 2 | Östermalm, Gärdet | Bromma (Brommaplan, Alvik, Äppelviken) |
+| 3 | Södermalm (Hornstull, Skanstull, SoFo) | Nacka (Orminge, Älta, Saltsjö-Boo) |
+| 4 | Kungsholmen, Fridhemsplan | Huddinge, Flemingsberg, Tumba |
+| 5 | Gamla stan, Norrmalm | Täby, Danderyd, Vallentuna |
+| 6 | Hammarby sjöstad, Enskede, Farsta | Järfälla, Sollentuna, Upplands Väsby |
+| 7 | Liljeholmen, Hägersten, Bredäng | Lidingö, Vaxholm, Åkersberga |
+| 8 | Kista, Rinkeby, Spånga | Haninge, Tyresö, Nynäshamn |
+Efter vecka 8: börja om, eller fråga Charlie om Göteborg/Malmö.
+
+Skriv vilket nummer som kördes längst ned i den här filen under "Logg".
+
+## 2. Hitta och granska (två byra-granskare parallellt, ett område var, 8 kandidater var)
+- Uteslut alla som redan kontaktats: läs alla `byra/salj/lista-*.md` och filnamnen i `byra/granskningar/`.
+- Krav per ställe: ägardrivet (ingen kedja), offentlig e-post som granskaren själv sett, minst ett konkret fel som granskaren själv öppnat.
+- Granskningsreglerna i `.claude/agents/byra-granskare.md` gäller, särskilt "Kontrollera innan du påstår ett fel".
+- Filer: `byra/granskningar/<slug>-ÅÅÅÅ-MM-DD.md`, `byra/granskningar/pdf/data/<slug>.json` (samma format som befintliga), tabell i `byra/salj/lista-ÅÅÅÅ-MM-DD.md`.
+
+## 3. Kontrollera själv (Claude, innan något mejl skrivs)
+- Öppna varje huvudfynd i en riktig webbläsare (Playwright, `byra/salj/verktyg/ver.js` är ett exempel). Text som är dold (0×0 px) räknas inte.
+- Stämmer fyndet inte: byt huvudfynd till ett som stämmer, eller stryk stället. Hellre 10 säkra än 20 osäkra.
+- Kontrollera att e-postadressen finns på sidan.
+
+## 4. Publicera
+```sh
+cd byra/granskningar/pdf
+python3 pdfgen.py data/<slug>.json <slug>.html   # för varje slug
+node ../../salj/verktyg/render.js <slug>:<slug> ...  # kolla att overflow är false
+python3 publicera_g.py <slug> ...
+```
+Commit + push. Vänta tills `https://fullthusbyra.se/g/<slug>/` svarar 200 för alla (kör om deploy vid "Deployment failed").
+
+## 5. Mejlutkast i Gmail (aldrig skicka)
+Nytt mejl per ställe, ingen bilaga, länk till granskningen. Mall:
+```
+Hej!
+
+Jag heter Charlie Nordström och driver Fullt Hus, där jag hjälper restauranger och kaféer att synas på nätet.
+
+När jag tittade på [sajt] såg jag att [huvudfynd]. [En mening om varför det kostar gäster.]
+
+Jag har skrivit en kort granskning med fyra saker till: https://fullthusbyra.se/g/[slug]/
+
+[AKTUELLT ERBJUDANDE, se nedan]
+
+Vill ni ha det? Svara bara här, eller ring mig på 076-702 44 91.
+
+Vänliga hälsningar
+Charlie Nordström
+Fullt Hus · fullthusbyra.se
+```
+**Aktuellt erbjudande:**
+- Till och med 20 december: gratis julfix (se `byra/erbjudande-julfix.md`).
+- Efter 20 december: fråga Charlie vilket erbjudande som gäller (förslag: gratis semlefix av Google-profilen inför fettisdagen 9 februari) och skriv in det här innan mejlen skapas.
+
+## 6. Kalender
+En händelse 4 vardagar senare kl. 09:30: "Uppföljning: veckans N ställen", med listan och texten:
+"Hej igen! Ville bara se att mejlet kom fram. Svara gärna här eller ring 076-702 44 91 om ni vill ha hjälpen."
+
+## 7. Rapport till Charlie
+Kort lista: hur många granskade, hur många strukna och varför, och **ringlista sorterad efter hetast fynd** (namn, telefon om det finns på sidan, huvudfynd i en mening). Påminn: skicka utkasten måndag eller tisdag förmiddag, ring tis–tors kl. 14–16.
+
+## Logg
+- 2026-12-06: manuell körning, 10 ställen (Sickla, Sundbyberg, Täby, Hägersten, Midsommarkransen, Årsta, Hammarby sjöstad) + Martas Café Lund.

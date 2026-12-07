@@ -71,3 +71,4 @@ Kort lista: hur många granskade, hur många strukna och varför, och **ringlist
 
 ## Logg
 - 2026-12-06: manuell körning, 10 ställen (Sickla, Sundbyberg, Täby, Hägersten, Midsommarkransen, Årsta, Hammarby sjöstad) + Martas Café Lund.
+- 2026-12-07: vecka 1 (Vasastan + Solna/Sundbyberg), 12 ställen, 84 påståenden kontrollerade, 2 rättade.

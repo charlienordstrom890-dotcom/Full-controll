@@ -2,6 +2,8 @@ name: Publicera hemsidan
 
 # Lägger ut byra/hemsida/publicera/ på GitHub Pages (gratis).
 # Engångsinställning: Settings → Pages → Source: "GitHub Actions".
+# Två jobb (bygg, publicera) som i GitHubs egen mall: det gör att uppladdningen
+# är klar innan publiceringen letar efter den.
 on:
   push:
     paths:
@@ -16,14 +18,11 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
-  publicera:
+  bygg:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - name: Bygg sidan
@@ -32,5 +31,13 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: byra/hemsida/publicera
+
+  publicera:
+    needs: bygg
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
       - id: deploy
         uses: actions/deploy-pages@v4

@@ -24,8 +24,10 @@ Skriv vilket nummer som kördes längst ned i den här filen under "Logg".
 - Filer: `byra/granskningar/<slug>-ÅÅÅÅ-MM-DD.md`, `byra/granskningar/pdf/data/<slug>.json` (samma format som befintliga), tabell i `byra/salj/lista-ÅÅÅÅ-MM-DD.md`.
 
 ## 3. Kontrollera själv (Claude, innan något mejl skrivs)
-- Öppna varje huvudfynd i en riktig webbläsare (Playwright, `byra/salj/verktyg/ver.js` är ett exempel). Text som är dold (0×0 px) räknas inte.
-- Stämmer fyndet inte: byt huvudfynd till ett som stämmer, eller stryk stället. Hellre 10 säkra än 20 osäkra.
+- Kontrollera **alla fem punkterna** i varje granskning (inte bara huvudfyndet), och styrkorna om de påstår fakta, i en riktig webbläsare (Playwright, `byra/salj/verktyg/ver.js` är ett exempel). Text som är dold (0×0 px) räknas inte.
+- Punkter som bara är råd ("lägg in julens tider i Google-profilen") ska vara formulerade som råd, aldrig som påstående om vad som står där.
+- Stämmer en punkt inte: skriv om eller byt ut den i JSON och md (anteckna rättelsen överst i md). Stämmer huvudfyndet inte: byt huvudfynd eller stryk stället. Hellre 10 säkra än 20 osäkra.
+- Skriv resultatet i `byra/salj/kontroll-ÅÅÅÅ-MM-DD.md`: per ställe och punkt "stämmer / rättad / struken" och hur det kontrollerades.
 - Kontrollera att e-postadressen finns på sidan.
 
 ## 4. Publicera

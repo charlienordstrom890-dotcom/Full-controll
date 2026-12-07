@@ -50,3 +50,24 @@ Alla skills nedan är MIT-licensierade; varje mapp innehåller sin LICENSE. Häm
 | events | https://github.com/coreyhaines31/marketingskills |
 | public-relations | https://github.com/coreyhaines31/marketingskills |
 | co-marketing | https://github.com/coreyhaines31/marketingskills |
+| ab-testing | https://github.com/coreyhaines31/marketingskills |
+| aso | https://github.com/coreyhaines31/marketingskills |
+| attribution | https://github.com/coreyhaines31/marketingskills |
+| competitors | https://github.com/coreyhaines31/marketingskills |
+| conversion-tracking | https://github.com/coreyhaines31/marketingskills |
+| directory-submissions | https://github.com/coreyhaines31/marketingskills |
+| free-tools | https://github.com/coreyhaines31/marketingskills |
+| image | https://github.com/coreyhaines31/marketingskills |
+| link-building | https://github.com/coreyhaines31/marketingskills |
+| marketing-council | https://github.com/coreyhaines31/marketingskills |
+| marketing-loops | https://github.com/coreyhaines31/marketingskills |
+| onboarding | https://github.com/coreyhaines31/marketingskills |
+| paywalls | https://github.com/coreyhaines31/marketingskills |
+| reverse-engineer-marketing | https://github.com/coreyhaines31/marketingskills |
+| revops | https://github.com/coreyhaines31/marketingskills |
+| schema | https://github.com/coreyhaines31/marketingskills |
+| signup | https://github.com/coreyhaines31/marketingskills |
+| site-architecture | https://github.com/coreyhaines31/marketingskills |
+| sms | https://github.com/coreyhaines31/marketingskills |
+
+marketingskills uppdaterad 2026-12-07 till commit b985a4d (53 skills).

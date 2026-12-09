@@ -1,18 +1,19 @@
 # Instagram för Fullt Hus
 
-## Profilen (10 min)
+## Profilen (uppdaterad 9 december)
 - **Profilbild:** `byra/varumarke/Fullt-Hus-profilbild-1000x1000.png`
-- **Namn:** `Fullt Hus · Marknadsföring för kaféer` (namnet är sökbart, så ta med ordet "kaféer")
+- **Namn:** `Fullt Hus · Bagerier & kaféer` (namnet är sökbart)
 - **Kategori:** Marknadsföringsbyrå (visa kategori: på)
 - **Bio:**
   ```
-  Vi fyller era bord. Ni lagar maten. 🍽
-  Google-profil, recensioner och sociala medier för kaféer och restauranger.
-  👇 Gratis granskning av ditt ställe
+  Byrån för Stockholms bagerier och kaféer ☕🥐
+  Google-profil, recensioner och sociala medier, i er ton.
+  🎄 Gratis julfix för 5 ställen före 20/12 👇
   ```
-- **Länk:** https://fullthusbyra.se/ (lägg till med "Lägg till länk", rubrik: Gratis granskning)
-- **Kontaktknappar:** Redigera profil → Kontaktalternativ → e-post fullthus.se@gmail.com
+- **Länk:** `https://fullthusbyra.se/#julfix` (rubrik: Gratis julfix). Efter 20 december: `https://fullthusbyra.se` (rubrik: Gratis granskning)
+- **Kontaktalternativ:** e-post fullthus.se@gmail.com, telefon 076-702 44 91 (Redigera profil → Kontaktalternativ)
 - **Höjdpunkter:** lägg upp 4 storys med bilderna `hojdpunkt-*.png` och spara varje som höjdpunkt: Om oss, Tips, Paket, Gratis koll
+- **Fäst:** Veckans fix #1 (karusellen) och introduktionsinlägget som fästa inlägg (tre prickar → Fäst på profilen)
 
 ## De tre första inläggen (lägg upp alla tre samma dag, i ordning 3 → 2 → 1)
 Lägg upp i omvänd ordning så att introduktionen hamnar först i rutnätet.

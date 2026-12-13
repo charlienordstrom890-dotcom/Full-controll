@@ -16,6 +16,13 @@ head = f"""<!doctype html>
 <html lang="sv">
 <head>
 <meta charset="utf-8">
+<!-- Google tag (Google Ads) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WHC8LV9R"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){{dataLayer.push(arguments);}}
+  gtag('js', new Date());
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="canonical" href="{WEBBADRESS}">
 <meta property="og:type" content="website">

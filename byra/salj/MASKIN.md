@@ -62,12 +62,22 @@ Fullt Hus · fullthusbyra.se
 - Till och med 20 december: gratis julfix (se `byra/erbjudande-julfix.md`).
 - Efter 20 december: fråga Charlie vilket erbjudande som gäller (förslag: gratis semlefix av Google-profilen inför fettisdagen 9 februari) och skriv in det här innan mejlen skapas.
 
+## 5b. Instagram-DM och samtalsmanus (Charlie jobbar 08–17)
+Charlie har inte tid att åka ut. För varje ställe, skriv i `byra/salj/kontakt-<datum>.md`:
+- **Instagram:** kontot (@...) om det finns, kontrollerat i webbläsaren. Saknas konto: skriv "inget IG".
+- **DM-text** (max 3 meningar, skickas på kvällen 19–20):
+  "Hej! Jag heter Charlie och hjälper kaféer och bagerier i Stockholm att synas på Google. Jag såg att [huvudfynd, kort]. Jag har gjort en gratis genomgång åt er, vill ni att jag skickar länken?"
+- **Samtalsmanus, 30 sekunder** (ring på lunchen, före 11:30 eller efter 13:30):
+  "Hej, Charlie från Fullt Hus här. Jag mejlade [dag] om er Google-profil, jag såg att [huvudfynd]. Det tar en kvart att fixa och jag gör det gratis före [erbjudandets slutdatum]. Får jag mejla länken till rätt person?"
+  Om nej: "Helt okej, tack för att du tog dig tid!" Om ja: notera e-post, svara i mejltråden samma dag.
+- Lägg ringlistan i samma fil, sorterad efter hetast fynd.
+
 ## 6. Kalender
 En händelse 4 vardagar senare kl. 09:30: "Uppföljning: veckans N ställen", med listan och texten:
 "Hej igen! Ville bara se att mejlet kom fram. Svara gärna här eller ring 076-702 44 91 om ni vill ha hjälpen."
 
 ## 7. Rapport till Charlie
-Kort lista: hur många granskade, hur många strukna och varför, och **ringlista sorterad efter hetast fynd** (namn, telefon om det finns på sidan, huvudfynd i en mening). Påminn: skicka utkasten måndag eller tisdag förmiddag, ring tis–tors kl. 14–16.
+Kort lista: hur många granskade, hur många strukna och varför, och **ringlista sorterad efter hetast fynd** (namn, telefon om det finns på sidan, huvudfynd i en mening). Påminn: skicka utkasten måndag eller tisdag förmiddag, DM:a på kvällen 19–20, ring på lunchen (före 11:30 eller efter 13:30). Charlie jobbar 08–17 och kan inte åka ut.
 
 ## Logg
 - 2026-12-06: manuell körning, 10 ställen (Sickla, Sundbyberg, Täby, Hägersten, Midsommarkransen, Årsta, Hammarby sjöstad) + Martas Café Lund.

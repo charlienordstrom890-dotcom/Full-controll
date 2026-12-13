@@ -28,6 +28,7 @@ head = f"""<!doctype html>
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{{"@context":"https://schema.org","@type":"ProfessionalService","name":"Fullt Hus","description":"Byrån för Stockholms bagerier och kaféer. Marknadsföring på abonnemang: Google-profil, recensioner och sociala medier.","url":"{WEBBADRESS}","image":"{WEBBADRESS}delning.png","telephone":"+46767024491","email":"{KONTAKT_EPOST}","areaServed":{{"@type":"City","name":"Stockholm"}},"founder":{{"@type":"Person","name":"Charlie Nordström"}},"priceRange":"1495–5495 kr/mån"}}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='12' cy='32' r='9' fill='%23C8322B'/%3E%3Ccircle cx='32' cy='32' r='9' fill='%23C8322B'/%3E%3Ccircle cx='52' cy='32' r='9' fill='%23C8322B'/%3E%3C/svg%3E">
 <style>:root{{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}}body{{margin:0}}img{{max-width:100%}}[hidden]{{display:none!important}}html{{scroll-behavior:smooth}}</style>
 """
@@ -62,4 +63,6 @@ out = HERE / "publicera" / "index.html"
 out.parent.mkdir(exist_ok=True)
 out.write_text(head + src + "\n</html>\n", encoding="utf-8")
 (out.parent / ".nojekyll").write_text("")
+(out.parent / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {WEBBADRESS}sitemap.xml\n")
+(out.parent / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>{WEBBADRESS}</loc></url></urlset>\n')
 print("Byggd:", out)

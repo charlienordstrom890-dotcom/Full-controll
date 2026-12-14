@@ -71,13 +71,13 @@ src = src.replace('<meta name="claude:viewport-fit-sides" content="cover">\n', "
 if "tally.so/r/" in FORMULAR_URL:
     import re
     tally_id = FORMULAR_URL.rstrip("/").split("/")[-1]
-    embed = ('<div class="card-form" style="background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:20px 16px;min-width:0">\n'
+    embed = ('<div class="card-form" style="background:#fff;color:#1d1d1f;border:1px solid #e5e2dc;border-radius:18px;padding:20px 16px;min-width:0;color-scheme:light">\n'
              '          <iframe data-tally-src="https://tally.so/embed/' + tally_id + '?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" '
              'loading="lazy" width="100%" height="620" frameborder="0" marginheight="0" marginwidth="0" title="Gratis granskning av ert ställe"></iframe>\n'
              '          <noscript><a class="btn btn-primary" href="' + FORMULAR_URL + '">Öppna formuläret</a></noscript>\n'
-             '          <p class="form-fine">Vi använder uppgifterna bara för att skicka granskningen och höra av oss en gång. Fungerar inte formuläret? <a href="' + FORMULAR_URL + '">Öppna det här</a>.</p>\n'
+             '          <p class="form-fine" style="color:#5a5a5a">Vi använder uppgifterna bara för att skicka granskningen och höra av oss en gång. Fungerar inte formuläret? <a href="' + FORMULAR_URL + '">Öppna det här</a>.</p>\n'
              '        </div>\n'
-             '        <script>var d=document,w="https://tally.so/widgets/embed.js",v=function(){"undefined"!=typeof Tally?Tally.loadEmbeds():d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach(function(e){e.src=e.dataset.tallySrc})};if("undefined"!=typeof Tally)v();else if(d.querySelector(\'script[src="\'+w+\'"]\')==null){var s=d.createElement("script");s.src=w,s.onload=v,s.onerror=v,d.body.appendChild(s)}</script>')
+             '        <script>var d=document,w="https://tally.so/widgets/embed.js",v=function(){"undefined"!=typeof Tally?Tally.loadEmbeds():d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach(function(e){e.src=e.dataset.tallySrc})};if("undefined"!=typeof Tally)v();else if(d.querySelector(\'script[src="\'+w+\'"]\')==null){var s=d.createElement("script");s.src=w,s.onload=v,s.onerror=v,d.body.appendChild(s)}window.addEventListener("message",function(e){if(e.origin!=="https://tally.so")return;var m=e.data;try{if(typeof m==="string")m=JSON.parse(m)}catch(x){return}if(m&&m.event==="Tally.FormSubmitted")window.location.href="/tack/"});</script>')
     src, n = re.subn(r'<form class="card-form" id="audit-form".*?</form>\s*<div class="thanks" id="thanks" hidden>.*?</div>', lambda m: embed, src, count=1, flags=re.S)
     assert n == 1, "hittade inte formuläret i index.html"
     src = src.replace("form.addEventListener('submit'", "if (form) form.addEventListener('submit'", 1)

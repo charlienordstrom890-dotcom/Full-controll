@@ -8,7 +8,7 @@ from pathlib import Path
 HERE = Path(__file__).parent
 KONTAKT_EPOST = "fullthus.se@gmail.com"   # ändra här om adressen blir en annan
 WEBBADRESS = "https://fullthusbyra.se/"
-FORMULAR_URL = ""                   # t.ex. Formspree/Tally-endpoint; tomt = öppna e-post med förifylld text
+FORMULAR_URL = "https://tally.so/r/jeB8OJ"  # Tally-länk (bäddas in) eller Formspree-endpoint; tomt = öppna e-post med förifylld text
 
 src = (HERE / "index.html").read_text(encoding="utf-8")
 
@@ -65,6 +65,23 @@ new = f"""    var data = new FormData(form);
 assert old in src, "formulärkoden har ändrats — uppdatera bygg.py"
 src = src.replace(old, new)
 src = src.replace('<meta name="claude:viewport-fit-sides" content="cover">\n', "")
+
+# Tally: byt hemsidans eget formulär mot det inbäddade Tally-formuläret.
+# Tally skickar besökaren till /tack/ efter inskick (inställt i Tally), där Google Ads räknar konverteringen.
+if "tally.so/r/" in FORMULAR_URL:
+    import re
+    tally_id = FORMULAR_URL.rstrip("/").split("/")[-1]
+    embed = ('<div class="card-form" style="background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:20px 16px;min-width:0">\n'
+             '          <iframe data-tally-src="https://tally.so/embed/' + tally_id + '?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" '
+             'loading="lazy" width="100%" height="620" frameborder="0" marginheight="0" marginwidth="0" title="Gratis granskning av ert ställe"></iframe>\n'
+             '          <noscript><a class="btn btn-primary" href="' + FORMULAR_URL + '">Öppna formuläret</a></noscript>\n'
+             '          <p class="form-fine">Vi använder uppgifterna bara för att skicka granskningen och höra av oss en gång. Fungerar inte formuläret? <a href="' + FORMULAR_URL + '">Öppna det här</a>.</p>\n'
+             '        </div>\n'
+             '        <script>var d=document,w="https://tally.so/widgets/embed.js",v=function(){"undefined"!=typeof Tally?Tally.loadEmbeds():d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach(function(e){e.src=e.dataset.tallySrc})};if("undefined"!=typeof Tally)v();else if(d.querySelector(\'script[src="\'+w+\'"]\')==null){var s=d.createElement("script");s.src=w,s.onload=v,s.onerror=v,d.body.appendChild(s)}</script>')
+    src, n = re.subn(r'<form class="card-form" id="audit-form".*?</form>\s*<div class="thanks" id="thanks" hidden>.*?</div>', lambda m: embed, src, count=1, flags=re.S)
+    assert n == 1, "hittade inte formuläret i index.html"
+    src = src.replace("form.addEventListener('submit'", "if (form) form.addEventListener('submit'", 1)
+
 
 out = HERE / "publicera" / "index.html"
 out.parent.mkdir(exist_ok=True)

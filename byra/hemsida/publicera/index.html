@@ -736,33 +736,12 @@ footer.site .wrap { display: flex; flex-wrap: wrap; justify-content: space-betwe
         </ul>
       </div>
       <div>
-        <form class="card-form" id="audit-form" novalidate>
-          <label class="f" for="f-name">Restaurangens eller kaféets namn
-            <input id="f-name" name="namn" required autocomplete="organization" placeholder="t.ex. Kafé Linden">
-          </label>
-          <div class="form-row">
-            <label class="f" for="f-city">Ort
-              <input id="f-city" name="ort" required autocomplete="address-level2" placeholder="t.ex. Södermalm">
-            </label>
-            <label class="f" for="f-type">Typ
-              <select id="f-type" name="typ">
-                <option>Kafé</option><option>Bageri</option><option>Konditori</option><option>Restaurang</option><option>Annat</option>
-              </select>
-            </label>
-          </div>
-          <label class="f" for="f-person">Ditt namn
-            <input id="f-person" name="kontakt" required autocomplete="name">
-          </label>
-          <label class="f" for="f-email">E-post
-            <input id="f-email" name="epost" type="email" required autocomplete="email" placeholder="namn@kafe.se">
-          </label>
-          <button class="btn btn-primary" type="submit">Skicka mig granskningen</button>
-          <p class="form-fine" id="form-msg" aria-live="polite">Vi använder uppgifterna bara för att skicka granskningen och höra av oss en gång.</p>
-        </form>
-        <div class="thanks" id="thanks" hidden>
-          <h3>Tack! Granskningen är på väg.</h3>
-          <p>Vi hör av oss till <b id="thanks-email"></b> inom två arbetsdagar.</p>
+        <div class="card-form" style="background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:20px 16px;min-width:0">
+          <iframe data-tally-src="https://tally.so/embed/jeB8OJ?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="620" frameborder="0" marginheight="0" marginwidth="0" title="Gratis granskning av ert ställe"></iframe>
+          <noscript><a class="btn btn-primary" href="https://tally.so/r/jeB8OJ">Öppna formuläret</a></noscript>
+          <p class="form-fine">Vi använder uppgifterna bara för att skicka granskningen och höra av oss en gång. Fungerar inte formuläret? <a href="https://tally.so/r/jeB8OJ">Öppna det här</a>.</p>
         </div>
+        <script>var d=document,w="https://tally.so/widgets/embed.js",v=function(){"undefined"!=typeof Tally?Tally.loadEmbeds():d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach(function(e){e.src=e.dataset.tallySrc})};if("undefined"!=typeof Tally)v();else if(d.querySelector('script[src="'+w+'"]')==null){var s=d.createElement("script");s.src=w,s.onload=v,s.onerror=v,d.body.appendChild(s)}</script>
       </div>
     </div>
   </section>
@@ -851,7 +830,7 @@ var OMDOMEN = [];
   // Formulär
   var form = document.getElementById('audit-form');
   var msg = document.getElementById('form-msg');
-  form.addEventListener('submit', function (e) {
+  if (form) form.addEventListener('submit', function (e) {
     e.preventDefault();
     var missing = Array.prototype.filter.call(form.querySelectorAll('[required]'), function (el) { return !el.value.trim(); });
     var email = document.getElementById('f-email');
@@ -863,7 +842,7 @@ var OMDOMEN = [];
       form.hidden = true;
       document.getElementById('thanks').hidden = false;
     };
-    var endpoint = '';
+    var endpoint = 'https://tally.so/r/jeB8OJ';
     if (endpoint) {
       fetch(endpoint, { method: 'POST', body: data, headers: { 'Accept': 'application/json' } })
         .then(function (r) { if (!r.ok) throw new Error(); done(); })

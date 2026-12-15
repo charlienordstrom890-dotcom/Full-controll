@@ -102,6 +102,23 @@ header.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; 
 .hero .wrap { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 56px; align-items: center; }
 .hero-copy { display: grid; gap: 24px; min-width: 0; }
 .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; }
+.proof { display: flex; align-items: center; gap: 12px; margin-top: 6px; font-size: 0.93rem; color: var(--muted); }
+.proof img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; object-position: center 20%; flex: none; border: 2px solid var(--surface); box-shadow: 0 0 0 1px var(--line); }
+.proof b { color: var(--ink); font-weight: 600; }
+.cta-band { margin-top: 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 28px; padding: 26px 28px; border-radius: 18px; background: var(--accent-soft); border: 1px solid var(--line); }
+.cta-band h3 { font: 700 1.35rem/1.25 var(--display); margin: 0 0 4px; }
+.cta-band p { margin: 0; color: var(--muted); }
+.numbers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 8px; }
+.numbers div { border-top: 2px solid var(--band-line); padding-top: 14px; }
+.numbers b { display: block; font: 800 clamp(2.2rem, 4vw, 3rem)/1 var(--display); color: var(--mustard); }
+.numbers span { color: var(--band-muted); font-size: 0.95rem; }
+@media (max-width: 760px) { .numbers { grid-template-columns: 1fr 1fr; } }
+.sticky-cta { position: fixed; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); z-index: 60; display: none; gap: 10px; padding: 10px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); box-shadow: 0 10px 30px rgba(0,0,0,.18); transform: translateY(140%); transition: transform .25s ease; }
+.sticky-cta.on { transform: none; }
+.sticky-cta .btn { padding: 12px 16px; font-size: 0.95rem; }
+.sticky-cta .btn-primary { flex: 1; }
+@media (max-width: 760px) { .sticky-cta { display: flex; } footer.site { padding-bottom: 96px; } }
+@media (prefers-reduced-motion: reduce) { .sticky-cta { transition: none; } }
 .trust { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px 22px; font-size: 0.93rem; color: var(--muted); }
 .trust li { display: inline-flex; gap: 8px; align-items: center; }
 .trust li::before { content: ""; width: 18px; height: 18px; border-radius: 50%; background: var(--ok); flex: none;
@@ -350,7 +367,7 @@ footer.site .wrap { display: flex; flex-wrap: wrap; justify-content: space-betwe
       <a class="navlink" href="#kalkyl">Räkna själv</a>
       <a class="navlink" href="#paket">Paket</a>
       <a class="navlink" href="#fragor">Frågor</a>
-      <a class="btn btn-primary" href="#julfix">Gratis julfix</a>
+      <a class="btn btn-primary" href="#granskning">Gratis granskning</a>
     </nav>
   </div>
 </header>
@@ -364,8 +381,8 @@ footer.site .wrap { display: flex; flex-wrap: wrap; justify-content: space-betwe
         <h1>Vi fyller era <span class="hl">bord</span>. Ni lagar maten.</h1>
         <p class="lead">Nästan alla nya gäster tittar på er Google-profil innan de kommer. Vi ser till att den, och era sociala medier, visar hur bra ni faktiskt är. Varje vecka, utan att ni behöver lämna köket.</p>
         <div class="hero-cta">
-          <a class="btn btn-primary" href="#julfix">Gratis julfix</a>
-          <a class="btn btn-ghost" href="#kalkyl">Räkna på om det lönar sig</a>
+          <a class="btn btn-primary" href="#granskning">Få en gratis granskning</a>
+          <a class="btn btn-ghost" id="hero-second" href="#julfix">Gratis julfix före 20/12</a>
         </div>
         <ul class="trust" aria-label="Våra löften">
           <li>Ingen bindningstid</li>
@@ -373,6 +390,10 @@ footer.site .wrap { display: flex; flex-wrap: wrap; justify-content: space-betwe
           <li>Ni godkänner allt</li>
           <li>Nöjd första månaden eller gratis</li>
         </ul>
+        <div class="proof">
+          <img src="charlie.jpg" alt="" width="44" height="44">
+          <span><b>57 kaféer, bagerier och restauranger granskade</b> sedan november. Charlie svarar själv inom en arbetsdag.</span>
+        </div>
       </div>
 
       <div class="phone-wrap">
@@ -480,6 +501,13 @@ footer.site .wrap { display: flex; flex-wrap: wrap; justify-content: space-betwe
           <div class="fixline"><b>Fix</b><span>Rätta länken och testa alla kontaktvägar på sidan en gång.</span></div>
           <span class="t">Gratis · 10 min</span>
         </article>
+      </div>
+      <div class="cta-band">
+        <div>
+          <h3>Vad skulle vi hitta hos er?</h3>
+          <p>Ni får fem konkreta fynd som de här, gratis och inom två arbetsdagar. Inget säljsamtal om ni inte vill.</p>
+        </div>
+        <a class="btn btn-primary" href="#granskning">Få en gratis granskning</a>
       </div>
     </div>
   </section>
@@ -669,9 +697,15 @@ footer.site .wrap { display: flex; flex-wrap: wrap; justify-content: space-betwe
   <section class="block band" id="omdomen" aria-labelledby="omdome-h">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow">Omdömen</p>
-        <h2 id="omdome-h">Vi är nya. De första omdömena kommer från julfixen.</h2>
-        <p class="lead">Vi visar bara riktiga omdömen från riktiga kunder. Ställena som får en gratis julfix i december blir de första vi frågar, och här visar vi vad de tyckte, även om det inte är bara beröm.</p>
+        <p class="eyebrow">Ny byrå, riktigt arbete</p>
+        <h2 id="omdome-h">Vi är nya. Därför visar vi arbetet i stället för omdömen.</h2>
+        <p class="lead">Varje granskning görs för hand. Vi öppnar er Google-profil, hemsida och Instagram i mobilen, precis som en gäst, och kontrollerar varje fynd innan vi skickar det. De första kundomdömena kommer upp här så fort vi har dem, även de som inte är bara beröm.</p>
+      </div>
+      <div class="numbers">
+        <div><b>57</b><span>ställen granskade sedan november</span></div>
+        <div><b>5</b><span>konkreta fynd i varje granskning</span></div>
+        <div><b>2</b><span>arbetsdagar tills ni har den</span></div>
+        <div><b>0 kr</b><span>och inget ni måste köpa efteråt</span></div>
       </div>
       <div class="reviews" id="reviews" hidden></div>
       <div class="pilot" id="pilot" style="color:var(--ink)" hidden>
@@ -683,7 +717,7 @@ footer.site .wrap { display: flex; flex-wrap: wrap; justify-content: space-betwe
             <li>Ett kort samtal i månaden om vad som fungerar</li>
             <li>Efter tre månader berättar ni ärligt vad ni tyckte, och vi får visa det här</li>
           </ul>
-          <a class="btn btn-primary" href="#julfix" style="justify-self:start">Ansök som pilotkund</a>
+          <a class="btn btn-primary" href="#granskning" style="justify-self:start">Ansök som pilotkund</a>
         </div>
         <div class="pilot-side">
           <span class="eyebrow">Växa som pilotkund</span>
@@ -767,6 +801,11 @@ footer.site .wrap { display: flex; flex-wrap: wrap; justify-content: space-betwe
   </section>
 </main>
 
+<div class="sticky-cta" id="sticky-cta" aria-hidden="true">
+  <a class="btn btn-primary" href="#granskning" tabindex="-1">Gratis granskning</a>
+  <a class="btn btn-ghost" href="tel:+46767024491" tabindex="-1" aria-label="Ring 076-702 44 91">Ring</a>
+</div>
+
 <footer class="site">
   <div class="wrap">
     <span>Fullt Hus · byrån för Stockholms bagerier och kaféer</span>
@@ -825,6 +864,25 @@ var OMDOMEN = [];
     });
     box.hidden = false;
     document.getElementById('omdome-h').textContent = 'Det säger våra kunder.';
+  }
+
+  // Julfixen gäller till och med 20 december 2026. Därefter göms den och knapparna pekar om.
+  if (Date.now() > Date.UTC(2026, 11, 20, 23, 0, 0)) {
+    var jf = document.getElementById('julfix'); if (jf) jf.hidden = true;
+    var hs = document.getElementById('hero-second'); if (hs) { hs.textContent = 'Räkna på om det lönar sig'; hs.setAttribute('href', '#kalkyl'); }
+  }
+
+  // Fast knapp i mobilen: syns efter hjälten, göms vid formuläret.
+  var sticky = document.getElementById('sticky-cta'), gr = document.getElementById('granskning');
+  if (sticky && gr) {
+    var upd = function () {
+      var r = gr.getBoundingClientRect();
+      var show = window.scrollY > 500 && !(r.top < window.innerHeight && r.bottom > 0);
+      sticky.classList.toggle('on', show);
+      sticky.setAttribute('aria-hidden', show ? 'false' : 'true');
+      Array.prototype.forEach.call(sticky.querySelectorAll('a'), function (a) { a.tabIndex = show ? 0 : -1; });
+    };
+    window.addEventListener('scroll', upd, { passive: true }); window.addEventListener('resize', upd); upd();
   }
 
   // Formulär

@@ -1,4 +1,4 @@
-# Bread & Buns Essingen – förkontroll 2026-12-15 (STRUKEN tills vidare)
+# Bread & Buns Essingen – förkontroll 2026-12-15 (UPPDATERAD: aktiva, granskning gjord)
 
 Charlie bad om en granskning och ett säljmejl. Jag stoppade innan granskningen: allt tyder på att stället inte är öppet just nu.
 
@@ -15,5 +15,8 @@ Charlie bad om en granskning och ett säljmejl. Jag stoppade innan granskningen:
 - **Google Maps:** öppet, telefon 08-10 87 25. Profilen visar "Gör anspråk på företaget", alltså att ingen har tagit hand om den.
 - **bonnefemme.se:** sidan visar "This site has been temporarily disabled".
 
-## Nästa steg
+## Uppdatering 15/12
+Charlie såg att de nyligen lagt ut ett erbjudande i en Stora Essingen-grupp, så de har öppet. Det betyder att Google-statusen "Tillfälligt stängt" är fel, och det blir huvudfyndet. Granskningen finns på https://fullthusbyra.se/g/bread-and-buns-essingen/
+
+## Nästa steg (gammalt)
 Charlie ringer 08-656 21 12 (före 11:30 eller efter 13:30) och frågar om de öppnar igen. Om ingen svarar ringer han Bonne Femme.

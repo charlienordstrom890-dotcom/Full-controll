@@ -1,0 +1,84 @@
+{
+ "namn": "Café Grindstugan",
+ "kort": "Grindstugan",
+ "adress": "Godtemplarvägen 2, Saltsjö-Boo",
+ "datum": "15 december 2026",
+ "rubrik": "Fler gäster till Grindstugan i vinter.",
+ "ingress": "En kort genomgång av hur Grindstugan syns på nätet i dag, fem saker ni kan fixa själva och en plan för jul, januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en bra grund.",
+ "styrkor": [
+  [
+   "Tydliga tider:",
+   "alla sju dagar med klockslag, och telefon och e-post flera gånger."
+  ],
+  [
+   "Fyra upplevelser:",
+   "café, bageri, stenugnspizza fredag-söndag och dryck, tydligt uppdelat."
+  ],
+  [
+   "Tydlig meny:",
+   "kaffe, smörgåsar, sallader, lunch och fika i egna flikar."
+  ],
+  [
+   "Ärligt besked:",
+   "sidan säger att de just nu inte tar bordsbokningar, så ingen blir förvånad."
+  ]
+ ],
+ "fixar": [
+  [
+   "Byt sommarrutorna",
+   "Bilderutorna visar \"#Matchasommar, Iced matcha coconut mango\" i december (kontrollerat 15 december). Byt mot kanelbullar, soppa eller vinterkaffe.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Skriv jul- och nyårstider",
+   "Ordet jul finns inte på sidan (kontrollerat 15 december). Skriv öppet eller stängt för 24-26 dec, 31 dec och 1 jan, och lägg samma i Google-profilen.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Lägg priser på lunch och fika",
+   "Flikarna Varma drycker, Smörgåsar och Lunch och fika visar namn utan pris (kontrollerat 15 december). Lägg in pris på dagens lunch, soppan och bullarna.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Skriv hur man förbeställer bakverk",
+   "Det enda man kan beställa är pizza på telefon (kontrollerat 15 december). Skriv hur man förbeställer bröd och bakverk till jul, till exempel via telefon eller mejl.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "En plan för säsongen",
+   "Ett inlägg i veckan: surdegsbröd, kanelbullar och pizzan i närbild. Visa maten och upplevelsen.",
+   "Löpande · det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att fylla matsalen.",
+ "tidslinje": [
+  [
+   "NU TILL 23 DEC",
+   "Jul",
+   "Tydliga jultider och förbeställning."
+  ],
+  [
+   "31 DEC",
+   "Nyår",
+   "Tydliga tider för nyårsafton."
+  ],
+  [
+   "JANUARI",
+   "Vardag",
+   "Berätta om surdegen och bullarna."
+  ],
+  [
+   "9 FEB",
+   "Fettisdagen",
+   "Semlor att förbeställa."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp inför julen?"
+}

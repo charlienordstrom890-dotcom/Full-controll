@@ -1,0 +1,84 @@
+{
+ "namn": "Lindeberg Bageri och Konditori",
+ "kort": "Lindeberg",
+ "adress": "Orminge Centrum, Saltsjö-Boo",
+ "datum": "15 december 2026",
+ "rubrik": "Fler gäster till Lindeberg i vinter.",
+ "ingress": "En kort genomgång av hur Lindeberg syns på nätet i dag, fem saker ni kan fixa själva och en plan för jul, januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en bra grund.",
+ "styrkor": [
+  [
+   "Egen konditori:",
+   "Jul Bûche (6 bitar, 399 kr) och julmackan finns redan på sajten."
+  ],
+  [
+   "Tydliga tider:",
+   "vardagar 07:30-19:00, lördagar 08:30-17:00 och söndagar 08:30-16:00 på varje sida."
+  ],
+  [
+   "Lunchmackor med pris:",
+   "129 kr, och en julmacka med brunkål och julskinka."
+  ],
+  [
+   "Lokal historia:",
+   "öppnade 2014, flyttade till större lokal 2020 och finns bara i Orminge."
+  ]
+ ],
+ "fixar": [
+  [
+   "Länka knappen Dagens lunchmacka",
+   "Knappen på startsidan har ingen länk, ett klick gör ingenting (kontrollerat 15 december). Länka den till menysidan med lunchmackorna, eller ta bort den.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Fyll eller ta bort sidan På gång",
+   "På gång (finns i menyn) har bara rubriken, ingen text (kontrollerat 15 december). Skriv tre rader om jul och nyår, eller ta bort sidan ur menyn tills den har innehåll.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Skriv jul- och nyårstider",
+   "Samma tider står för hela året och jul nämns bara som mackor och tårta (kontrollerat 15 december). Skriv vad som gäller 24-26 dec, 31 dec och 1 jan, och lägg samma i Google-profilen.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Rätta länken från Jul Bûche",
+   "Klickar man på Jul Bûche hamnar man på en sida som säger att butiken är under arbete (kontrollerat 15 december). Skriv i stället hur och hur långt i förväg man beställer, till exempel telefon eller mejl.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "En plan för säsongen",
+   "Ett inlägg i veckan: Jul Bûche, julmackan och bullarna i närbild. Visa maten och upplevelsen.",
+   "Löpande · det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att fylla matsalen.",
+ "tidslinje": [
+  [
+   "NU TILL 23 DEC",
+   "Jul",
+   "Jul Bûche och julmackan i fokus."
+  ],
+  [
+   "31 DEC",
+   "Nyår",
+   "Tydliga tider för nyårsafton."
+  ],
+  [
+   "JANUARI",
+   "Vardag",
+   "Berätta om brödet och veckans macka."
+  ],
+  [
+   "9 FEB",
+   "Fettisdagen",
+   "Semlor att förbeställa."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp inför julen?"
+}

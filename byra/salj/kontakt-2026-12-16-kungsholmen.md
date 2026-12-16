@@ -41,3 +41,8 @@ Instagram-kontona kommer från ställenas egna hemsidor. Kontona är inte öppna
 - **Instagram:** kontot @caffeugoespressobar, bara eftersom hemsidan själv länkar det (länk på hemsidan). Kontot är inte öppnat.
 - **DM-text:** Hej! Jag heter Charlie och hjälper kaféer och bagerier i Stockholm att synas på Google. Jag såg att menyn har "Lunch vardagar 11-14" med priset 99 men inte vad lunchen är, och priser som "18 | 36" utan förklaring. Jag har gjort en gratis genomgång åt er, vill ni att jag skickar länken?
 - **Ringrad:** 070-670 23 89: Menyn visar "Lunch vardagar 11-14 99" utan att säga vad lunchen är, och "18 | 36" utan förklaring.
+
+## 8. Brew & Vittles (Kungsholmen)
+- **Instagram:** inget IG hittat
+- **DM-text:** Hej! Jag heter Charlie och hjälper kaféer och bagerier i Stockholm att synas på Google. Jag såg att knappen "Lägg en beställning" på er hemsida leder till ett kontaktformulär med texten "Boka en gratis konsultation för personlig och affärsmässig framgång". Jag har gjort en gratis genomgång åt er, vill ni att jag skickar länken?
+- **Ringrad:** +46 76-242 86 45: Knappen "Lägg en beställning" leder till kontaktformuläret, där det på datorn står "Boka en gratis konsultation för personlig och affärsmässig framgång".

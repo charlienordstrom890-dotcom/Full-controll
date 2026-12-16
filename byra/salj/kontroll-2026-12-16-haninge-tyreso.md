@@ -32,3 +32,24 @@ Se lista-2026-12-16-haninge-tyreso.md.
 - Fredag 15 maj: stämmer. text efter uppfällning; 15 maj 2027 är en lördag.
 - Stängd 1 dec-3 jan: stämmer. uppfälld rad.
 - Inga sociala länkar: stämmer. inga instagram/facebook-länkar på fyra sidor.
+
+## Runda 2
+### Mums Freshfood & Cafe
+- Ingen meny och inga priser i text: stämmer. Crawl av fem sidor och sökning efter kr och meny, sedan ny körning i desktopbredd.
+- Inget om jul och nyår: stämmer. Sökte jul|nyår på alla sidor.
+- E-post info@mumsfreshfood.se: stämmer, text på /kontakt.
+### TM Bagarstuga
+- Bröd, Bullar, Smörgåstårtor "Under uppbyggnad": stämmer. Öppnade ShowProducts 1-7 och matchade flikarnas namn mot länkarna.
+- Hemgjord glass ger fel: stämmer. ShowProducts/7 visar "An error occurred".
+- Veckans meny tomma rader och ©2017: stämmer. Ny körning i desktopbredd.
+- E-post info@tmbagarstuga.se: ENDAST mailto-länk ("Skicka E-Post"), inte synlig text. Kolla om det räcker.
+### Caféet i Tyresta By
+- Meny utan priser och rätter: stämmer. Inga kr-belopp på /meny/.
+- "Vissa öppettider kan ändras vid storhelger" utan datum: stämmer, /kontakta-oss/.
+- Öppettider saknas på startsidan: stämmer.
+- E-post cafeetityrestaby@gmail.com: stämmer, text.
+### Jossans Bistro
+- LOREM IPSUM på Sommarmeny: stämmer, synlig text i webbläsaren.
+- "TISDAG den 15 december öppnar vi senare 12:30" på startsidan: stämmer.
+- Julbord-sidans "9: och 1;e December": stämmer.
+- E-post info@jossans.com: stämmer, text.

@@ -13,7 +13,7 @@ Därför tar vi in fem pilotkunder. Till och med 20 december fixar vi er Google-
 ✔️ ett julinlägg
 ✔️ svar på era senaste recensioner
 
-Ni godkänner allt innan något publiceras. Vill ni fortsätta efter det kostar det 1 495 kr/mån utan bindningstid. Annars har ni fått det gratis.
+Ni godkänner allt innan något publiceras. Vill ni fortsätta efter det kostar det 1 195 kr/mån (grundarpris för de fem första) utan bindningstid. Annars har ni fått det gratis.
 
 👉 Skicka ett DM med ordet JUL, eller boka en gratis granskning via länken i bion.
 

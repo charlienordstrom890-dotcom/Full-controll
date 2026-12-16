@@ -16,9 +16,10 @@ Bygger vidare på affärsplanen *AI-hemsidebyggare för restauranger & caféer* 
 ## Paket (exkl. moms, ingen bindningstid, 1 månads uppsägning)
 | Paket | Pris/mån | Ingår |
 |---|---|---|
-| **Synas** | 1 495 kr | Google-profil (1 inlägg/vecka, nya bilder, svar på alla recensioner) + 8 inlägg Instagram/Facebook + månadsrapport |
-| **Växa** | 2 995 kr | Allt i Synas + 12 inlägg + 4 reels-manus + nyhetsbrev 1/mån + säsongskampanj |
-| **Fullt hus** | 5 495 kr | Allt i Växa + Meta-annonser lokalt (annonsbudget betalas av kunden, rekommenderat från 1 500 kr/mån) + kvartalsmöte |
+| **Google-fix** (engång) | 1 995 kr | Ta över Google-profilen (utan kundens lösenord), rätt öppettider inkl. helger, upp till 10 bilder, bättre beskrivning, svar på senaste recensionerna. Inget abonnemang. |
+| **Synas** | 1 495 kr (grundarpris 1 195 kr för de 5 första kunderna, så länge de är kvar) | Google-profil (1 inlägg/vecka, nya bilder, svar på alla recensioner) + 4 inlägg Instagram/Facebook + månadsrapport |
+| **Växa** | 2 995 kr | Allt i Synas + 8 inlägg + 4 reels-manus + nyhetsbrev 1/mån + säsongskampanj |
+| ~~Fullt hus~~ | ~~5 495 kr~~ | **Pausat 16 dec 2026** (annonser + kvartalsmöte kräver dagtid). Tas upp igen vid ca 10 kunder. |
 | Tillägg: Hemsida | 299 kr | Enligt affärsplanen för AI-hemsidebyggaren |
 
 Årsbetalning: 2 månader gratis. Startavgift: 0 kr (gör det lätt att säga ja).

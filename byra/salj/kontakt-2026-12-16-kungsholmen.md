@@ -9,8 +9,8 @@ Instagram-kontona kommer från ställenas egna hemsidor. Kontona är inte öppna
 
 ## 1. Café Blåbär (Kungsholmen)
 - **Instagram:** inget IG hittat
-- **DM-text:** Hej! Jag heter Charlie och hjälper kaféer och bagerier i Stockholm att synas på Google. Jag såg att Kontakt-sidan på er hemsida visar fortfarande "Sommartider T.o.m. 6/8-23, Mån-Fre 9-16" medan sidhuvudet säger Mån-Fre 8-17. Jag har gjort en gratis genomgång åt er, vill ni att jag skickar länken?
-- **Ringrad:** 08-653 83 58: Kontakt-sidan visar "Sommartider T.o.m. 6/8-23, Mån-Fre 9-16" medan sidhuvudet säger Mån-Fre 8-17.
+- **DM-text:** Hej! Jag heter Charlie och hjälper kaféer och bagerier i Stockholm att synas på Google. Jag såg att Kontakt-sidan på er hemsida visar fortfarande "Sommartider T.o.m. 6/8-23, Mån-Fre 9-16" medan öppettiderna i sidhuvudet (datorvy) säger Mån-Fre 8-17. Jag har gjort en gratis genomgång åt er, vill ni att jag skickar länken?
+- **Ringrad:** 08-653 83 58: Kontakt-sidan visar "Sommartider T.o.m. 6/8-23, Mån-Fre 9-16" medan öppettiderna i sidhuvudet (datorvy) säger Mån-Fre 8-17.
 
 ## 2. Café Fix (Fridhemsplan)
 - **Instagram:** kontot @fixcafe.se, bara eftersom hemsidan själv länkar det (länk i sidfoten på hemsidan). Kontot är inte öppnat.

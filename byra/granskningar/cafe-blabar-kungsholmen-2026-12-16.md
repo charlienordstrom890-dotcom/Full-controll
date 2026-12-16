@@ -30,11 +30,11 @@ Preliminärt = underlaget kunde inte öppnas, betyget är ett neutralt mittvärd
 - **Hittbart läge:** Fleminggatan 53 med karta och telefon på Kontakt.
 
 ## Det jag själv har sett (kontrollerat 16 december, 2026-12-16)
-- Huvudfynd: Kontakt-sidan visar "Sommartider T.o.m. 6/8-23, Mån-Fre 9-16" medan sidhuvudet säger Mån-Fre 8-17.
+- Huvudfynd: Kontakt-sidan visar "Sommartider T.o.m. 6/8-23, Mån-Fre 9-16" medan öppettiderna i sidhuvudet (datorvy) säger Mån-Fre 8-17.
 
 ## 5 förbättringar (effekt/insats)
 
-1. **Ta bort gamla sommartider** (Gratis · 10 min). Kontakt-sidan visar "Sommartider T.o.m. 6/8-23, Mån-Fre 9-16" medan sidhuvudet säger Mån-Fre 8-17 (kontrollerat 16 december). Behåll en uppgift som stämmer.
+1. **Ta bort gamla sommartider** (Gratis · 10 min). Kontakt-sidan visar "Sommartider T.o.m. 6/8-23, Mån-Fre 9-16" medan öppettiderna i sidhuvudet (datorvy) säger Mån-Fre 8-17 (kontrollerat 16 december). Behåll en uppgift som stämmer.
 2. **Skriv jul- och nyårstider** (Gratis · 10 min). Ingen av sidorna (Hem, Frukost, Lunch, Kontakt) nämner jul eller nyår (kontrollerat 16 december). Skriv vilka dagar ni har öppet 23 dec-2 jan, och lägg samma i Google-profilen.
 3. **Visa catering på sidan** (Gratis · 30 min). Startsidan säger "Vi har catering och avhämtning", men det finns ingen cateringsida eller meny, bara "kontakta oss per telefon" (kontrollerat 16 december). Råd: tre rader om vad ni erbjuder och ett startpris.
 4. **Svara på Google-recensioner** (Gratis · 20 min). Råd: svara kort på de senaste recensionerna i Google-profilen, en mening räcker. Det syns för alla som googlar er. Profilen gick inte att öppna härifrån.
@@ -57,7 +57,7 @@ Hej!
 
 Jag heter Charlie Nordström och driver Fullt Hus, där jag hjälper kaféer och bagerier i Stockholm att synas på nätet.
 
-När jag tittade på cafeblabar.se såg jag att Kontakt-sidan fortfarande visar "Sommartider T.o.m. 6/8-23, Mån-Fre 9-16", medan sidhuvudet säger Mån-Fre 8-17. Då vet inte en gäst som googlar om ni öppnar 8 eller 9, och det är lätt att vända vid dörren.
+När jag tittade på cafeblabar.se såg jag att Kontakt-sidan fortfarande visar "Sommartider T.o.m. 6/8-23, Mån-Fre 9-16", medan öppettiderna i sidhuvudet (datorvy) säger Mån-Fre 8-17. Då vet inte en gäst som googlar om ni öppnar 8 eller 9, och det är lätt att vända vid dörren.
 
 Jag har skrivit en kort granskning med fyra saker till: https://fullthusbyra.se/g/cafe-blabar-kungsholmen/
 

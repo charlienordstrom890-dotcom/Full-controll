@@ -51,3 +51,16 @@ Andra kontrollrunda: alla sidor öppnades på nytt i Chromium (Playwright) och v
 | Lunch 139 kr mot meny 135-142 kr | stämmer | /lunch: Pris 139 SEK, ink. läsk och kaffe. /menu: Cevapcici 142, kyckling 138, zucchini 138, pirog 135. |
 | E-post info@cafenytorp.com, Instagram @nyacafenytorp | stämmer | Sidfot och kontaktsida, instagram-länk i sidfot. |
 | Enhet, ingen kedja | stämmer | Om oss och sidan visar bara ett café. |
+
+## Alfreds Café
+
+| Påstående | Status | Hur kontrollerat |
+|---|---|---|
+| Varm choklad 52:- och 48:-, Smakis päron 20 och 18:- | stämmer | Öppnade /dryck/kaffe-dryck/ i Chromium 16 december: fyra synliga rader (visible). |
+| Mackorna Lina/Alfred/Ida/Emil saknas på Kalla mackor | stämmer | Synlig text på /meny/ och /meny/kalla-mackor/: inga av namnen på den senare. |
+| Dagens husman utan angiven rätt | stämmer | Synlig text på /meny/huvudraetter/, ingen sida nämner en rätt. |
+| Inget om jul/nyår | stämmer | Sökte i synlig text på 15 sidor: noll träffar. |
+| RSS-länk till mallsida | stämmer | Öppnade /blog/rss/: titeln uSkinned.net RSS Feed, inlägg från 2013-2014. |
+| E-post alfred@alfredscafe.se | stämmer | Synlig på /kontakt/, 301x57 px. |
+| Öppet mån-sön 11.00-22.00 | stämmer | Synlig på /kontakt/ och startsidan. |
+| Instagram @Alfredscafe | stämmer | Instagram-länk i sidfoten (instagram.com/Alfredscafe). |

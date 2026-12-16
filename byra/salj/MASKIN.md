@@ -84,3 +84,4 @@ Kort lista: hur många granskade, hur många strukna och varför, och **ringlist
 - 2026-12-07: vecka 1 (Vasastan + Solna/Sundbyberg), 12 ställen, 84 påståenden kontrollerade, 2 rättade.
 - 2026-12-14: vecka 2 (Östermalm/Gärdet + Bromma), 15 ställen, ~100 påståenden kontrollerade, 3 rättade/förtydligade.
 - 2026-12-15: extra körning på Charlies begäran, vecka 3-områdena (Södermalm + Nacka), 16 granskade, 13 kontaktade, 3 strukna, 2 fixar rättade.
+- 2026-12-16: storkörning på Charlies begäran ("100 företag"), 10 områden, ~95 kandidater, 63 granskade + publicerade + Gmail-utkast, 5 strukna efter egen kontroll (Blåbär, Matildas, Lövhagen, Kaman, Sempre). Utskick spritt över 16–18 dec, se ikvall-2026-12-16.md.

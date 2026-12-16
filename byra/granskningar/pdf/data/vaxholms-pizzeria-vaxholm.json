@@ -1,0 +1,84 @@
+{
+ "namn": "Vaxholms Pizzeria",
+ "kort": "Vaxholms Pizzeria",
+ "adress": "Kungsgatan 30, Vaxholm",
+ "datum": "16 december 2026",
+ "rubrik": "Ta tillbaka Google inför jul och nyår.",
+ "ingress": "En kort genomgång av hur Vaxholms Pizzeria syns på nätet i dag, fem saker ni kan fixa själva och en plan för jul, januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en bra grund.",
+ "styrkor": [
+  [
+   "Stor meny:",
+   "över 70 pizzor, kebab, sallader, rullar och falafel."
+  ],
+  [
+   "Lunch:",
+   "måndag–fredag 11.00–14.00 (enligt startsidan)."
+  ],
+  [
+   "Familjepizza:",
+   "stor dricka och pizzasallad ingår (enligt menyn)."
+  ],
+  [
+   "Gott betyg:",
+   "4,2 stjärnor på Google (kontrollerat 16 december)."
+  ]
+ ],
+ "fixar": [
+  [
+   "Ta över Google-profilen",
+   "Google visar 'Gör anspråk på företaget' på er profil (kontrollerat 16 december). Ingen sköter den, så ni kan inte lägga in jultider eller svara på recensioner. Gör anspråk via business.google.com.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Gör öppettiderna lika",
+   "Startsidan: mån–ons 11–20, tors–fre 11–21, lör 12–21, sön 12–20. Hitta oss: mån–fre 11–21, lör–sön 12–21 (kontrollerat 16 december). Välj en version, och lägg samma i Google.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Skriv ut priserna",
+   "Ingen av menysidorna (pizzor, kebab, sallader, rullar, falafel) visar priser (kontrollerat 16 december). Den som jämför pizzerior i Vaxholm vet inte vad det kostar.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Städa pizzamenyn",
+   "Diavala, Choriza, Carnivona och Gyrospizza står två gånger, både bland nyheterna och i den numrerade listan (kontrollerat 16 december). Sidfoten säger © 2015.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Jul- och nyårstider",
+   "Sidan och Google säger inget om 24–26 december eller nyår (kontrollerat 16 december). Det är just då folk söker 'pizza Vaxholm'.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att få fler beställningar.",
+ "tidslinje": [
+  [
+   "NU TILL 23 DEC",
+   "Jul",
+   "Google-profilen och jultiderna på plats."
+  ],
+  [
+   "31 DEC",
+   "Nyår",
+   "Tider och familjepizza till nyårskvällen."
+  ],
+  [
+   "JANUARI",
+   "Vardag",
+   "Lunchen och nyheterna i Google-inlägg."
+  ],
+  [
+   "VÅR",
+   "Säsong",
+   "Sommargäster i Vaxholm hittar er först."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp inför julen?"
+}

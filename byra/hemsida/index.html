@@ -331,6 +331,10 @@ details p { margin-top: 10px; color: var(--muted); max-width: 60ch; }
 
 footer.site { border-top: 1px solid var(--line); padding-block: 36px; color: var(--muted); font-size: 0.9rem; }
 footer.site .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; }
+.social { display: flex; gap: 10px; align-items: center; }
+.social a { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); color: inherit; transition: color .15s, border-color .15s; }
+.social a:hover, .social a:focus-visible { color: var(--ink, #17181C); border-color: currentColor; }
+.social svg { width: 18px; height: 18px; fill: currentColor; }
 @media (prefers-reduced-motion: reduce) { .btn { transition: none; } }
 </style>
 
@@ -807,6 +811,11 @@ footer.site .wrap { display: flex; flex-wrap: wrap; justify-content: space-betwe
   <div class="wrap">
     <span>Fullt Hus · byrån för Stockholms bagerier och kaféer</span>
     <span><a style="color:inherit" href="tel:+46767024491">076-702 44 91</a> · <a style="color:inherit" href="mailto:fullthus.se@gmail.com">fullthus.se@gmail.com</a> · <a style="color:inherit" href="https://share.google/qEhesSbXQq4eIwOu8" rel="noopener">Fullt Hus på Google</a></span>
+    <nav class="social" aria-label="Fullt Hus i sociala medier">
+      <a href="https://www.instagram.com/fullthus.se/" rel="noopener" target="_blank" aria-label="Instagram @fullthus.se"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 4.8a5 5 0 100 10 5 5 0 000-10zm0 8.2a3.2 3.2 0 110-6.4 3.2 3.2 0 010 6.4zm5.2-9.6a1.2 1.2 0 100 2.4 1.2 1.2 0 000-2.4z"/></svg></a>
+      <a href="https://www.facebook.com/profile.php?id=61597881172169" rel="noopener" target="_blank" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.2h2.8V22h3.4z"/></svg></a>
+      <a href="https://www.tiktok.com/@fullt.hus2" rel="noopener" target="_blank" aria-label="TikTok @fullt.hus2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 2h-3.3v13.4a2.9 2.9 0 11-2.1-2.8V9.2a6.2 6.2 0 105.4 6.2V8.6a7.8 7.8 0 004.4 1.4V6.7a4.5 4.5 0 01-4.4-4.7z"/></svg></a>
+    </nav>
   </div>
 </footer>
 

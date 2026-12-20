@@ -1,0 +1,84 @@
+{
+ "namn": "Waxholm Mathantverk",
+ "kort": "Waxholm Mathantverk",
+ "adress": "Söderhamnsplan 1, Vaxholm",
+ "datum": "20 december 2026",
+ "rubrik": "Gör det lätt att hitta butiken.",
+ "ingress": "En kort genomgång av hur Waxholm Mathantverk och butiken Mathantverkstan syns på nätet i dag, fem saker ni kan fixa själva och en plan för nyår, januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Tydliga priser:",
+   "alla tolv kombuchasorter, granola, knäcke och fika har pris på sidan."
+  ],
+  [
+   "En bra historia:",
+   "egenplockade bär, retursystem för flaskorna och inga tillsatser."
+  ],
+  [
+   "Många kanaler:",
+   "butik i Vaxholm, 21 REKO-ringar och 21 återförsäljare."
+  ],
+  [
+   "Nöjda kunder:",
+   "4,7 stjärnor på Google för Mathantverkstan (kontrollerat 20 december)."
+  ]
+ ],
+ "fixar": [
+  [
+   "Laga REKO-länkarna",
+   "10 av 21 REKO-ringar på Beställa-sidan leder ingenstans, till exempel Vasastan, Liljeholmen, Hammarby och Lidingö (kontrollerat 20 december). Länken är ringens namn i stället för adressen till Facebook-gruppen.",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Skriv butikens öppettider",
+   "Ingen sida på hemsidan visar när Mathantverkstan har öppet eller ett telefonnummer (kontrollerat 20 december). Den som vill handla vet inte när det går.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Telefonnummer på Google",
+   "Google-profilen för Mathantverkstan i Skärgården visar 'Lägg till ett telefonnummer' (kontrollerat 20 december). Lägg in numret, så kan kunder ringa direkt från kartan.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Länka till Instagram",
+   "Kontakt-sidan ber kunder skriva via Instagram eller Facebook, men bara Facebook är en länk (kontrollerat 20 december). Startsidan nämner inte butiken alls.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Visa säsongen",
+   "Nordan med glöggkryddor står på sidan, men inget nämner jul, nyår eller vad som är nytt (kontrollerat 20 december). Alkoholfri kombucha till nyår är ett perfekt inlägg.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "NU TILL 31 DEC",
+   "Nyår",
+   "Alkoholfri kombucha till nyår."
+  ],
+  [
+   "JANUARI",
+   "Nystart",
+   "Granola och superbröd för nya vanor."
+  ],
+  [
+   "FEB–MARS",
+   "Vardag",
+   "REKO-datum och butikens nyheter."
+  ],
+  [
+   "VÅR",
+   "Säsong",
+   "Båtturister hittar butiken först."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

@@ -1,0 +1,84 @@
+{
+ "namn": "KJ's Cookies",
+ "kort": "KJ's Cookies",
+ "adress": "Kungsholms strand 167, Stockholm",
+ "datum": "21 december 2026",
+ "rubrik": "Gör det lätt att nå och handla.",
+ "ingress": "En kort genomgång av hur KJ's Cookies syns på nätet i dag, fem saker ni kan fixa själva och en plan för nyår, januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra start.",
+ "styrkor": [
+  [
+   "En tydlig historia:",
+   "Mr. K bakar själv och varje deg vilar i minst 72 timmar."
+  ],
+  [
+   "Nöjda gäster:",
+   "4,9 stjärnor på Google (kontrollerat 21 december)."
+  ],
+  [
+   "Tydliga tider:",
+   "öppettiderna står på flera sidor, mån–lör 12–18 och sön 12–17."
+  ],
+  [
+   "Flera sätt att köpa:",
+   "kafé, webbshop, catering och företagsbeställning."
+  ]
+ ],
+ "fixar": [
+  [
+   "Dölj sidor som inte är klara",
+   "Presentkort ('Presentkorten är snart här'), Shop ('Vår shop är snart klar') och Kalender ('Kalendern fylls på snart') ligger i huvudmenyn (kontrollerat 21 december). Dölj dem tills de fungerar.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Lägg in ett telefonnummer",
+   "Varken hemsidan eller Google-profilen visar ett telefonnummer; Google visar 'Lägg till ett telefonnummer till platsen' (kontrollerat 21 december). Då kan gäster ringa direkt från kartan.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Skriv vad en cookie kostar",
+   "Priser står bara för beställning av minst 10 eller 20 cookies. Vad en cookie kostar i caféet syns ingenstans på sidan (kontrollerat 21 december).",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Nytt inlägg på Google",
+   "Senaste inlägget från ägaren på Google är på engelska och handlar om öppningen 28 november (kontrollerat 21 december). Ett nytt inlägg på svenska syns bättre för grannarna.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Visa säsongen",
+   "Hemsidan har ingen säsongssida, och det enda om semlor är en rad om cookie-dagen 28 mars (kontrollerat 21 december). Ett inlägg inför fettisdagen 9 februari och våren når nya gäster.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "NU TILL 31 DEC",
+   "Nyår",
+   "Cookies att ta med till nyårsfesten."
+  ],
+  [
+   "JANUARI",
+   "Nystart",
+   "Presentkort och en ny smak i caféet."
+  ],
+  [
+   "FEB–MARS",
+   "Fettisdagen",
+   "Fettisdagen 9 februari och cookie-dagen 28 mars."
+  ],
+  [
+   "VÅR",
+   "Promenaden",
+   "Cookie och kaffe vid vattnet."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

@@ -1,0 +1,84 @@
+{
+ "namn": "Tingstorget Bageri",
+ "kort": "Tingstorget Bageri",
+ "adress": "Tingstorget 2a, Norsborg (Botkyrka)",
+ "datum": "21 december 2026",
+ "rubrik": "Visa vad ni bakar.",
+ "ingress": "En kort genomgång av hur Tingstorget Bageri syns på nätet i dag, fem saker ni kan fixa själva och en plan för nyår, januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Riktigt bra betyg:",
+   "4,8 stjärnor på Google (kontrollerat 21 december)."
+  ],
+  [
+   "Långa öppettider:",
+   "06.00–18.00 på vardagar och 09.00–16.00 på helger."
+  ],
+  [
+   "Lätt att nå er:",
+   "klickbart nummer och e-post, plus länkar till Facebook och Instagram."
+  ],
+  [
+   "Fina bilder:",
+   "bröd, tårtor och kondisbitar syns tydligt på Meny och Galleri."
+  ]
+ ],
+ "fixar": [
+  [
+   "Visa vad ni bakar",
+   "Menysidan har fem bilder och en mening var, men inga produkter och inga priser (kontrollerat 21 december).",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Laga \"Gör en reservation\"",
+   "Länkarna \"Gör en reservation\" och \"Hitta det i vår butik\" på Meny leder alla till Kontakt-sidan, som bara har ett vanligt formulär (kontrollerat 21 december).",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Förklara siffrorna",
+   "Startsidan visar 22000 \"Antal mottagare\", 2350 \"Glada Kunder\" och 25 \"Leveranskunder\" utan förklaring. Byt gärna mot något som gästerna bryr sig om (kontrollerat 21 december).",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Råd: skriv ut jul- och nyårstider",
+   "Ingen sida nämner jul eller nyår. Skriv gärna ut tiderna och när tårtbeställningar för nyår senast tas emot (kontrollerat 21 december).",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Det kan vi göra",
+   "Ett inlägg i veckan: nybakat bröd, veckans kondisbit och tårtor att beställa. Semlor inför fettisdagen 9 februari.",
+   "Löpande · det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "NU TILL 31 DEC",
+   "Nyår",
+   "Tårtor och bakelser till nyårsfesten."
+  ],
+  [
+   "JANUARI",
+   "Nystart",
+   "Surdegsbröd och fika till vardagen."
+  ],
+  [
+   "FEB–MARS",
+   "Semlor",
+   "Fettisdagen 9 februari, förbeställning."
+  ],
+  [
+   "VÅR",
+   "Säsong",
+   "Tårtor till studenter, dop och kalas."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

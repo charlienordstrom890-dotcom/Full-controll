@@ -1,0 +1,84 @@
+{
+ "namn": "Vretastugan",
+ "kort": "Vretastugan",
+ "adress": "Kottestigen 2, Vretarna (Tumba)",
+ "datum": "21 december 2026",
+ "rubrik": "Visa lunchen och få ikonerna att fungera.",
+ "ingress": "En kort genomgång av hur Vretastugan syns på nätet i dag, fem saker ni kan fixa själva och en plan för nyår, januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Hela menyn med pris:",
+   "förrätter, pasta, kött, fisk och barnmeny har pris på sidan."
+  ],
+  [
+   "Egen pizzameny:",
+   "tjugotre pizzor med innehåll, pris och barnpizzor."
+  ],
+  [
+   "Öppettider överallt:",
+   "samma tider på startsidan, Om oss och Kontakt."
+  ],
+  [
+   "Nöjda gäster:",
+   "4,4 stjärnor på Google (kontrollerat 21 december)."
+  ]
+ ],
+ "fixar": [
+  [
+   "Gör ikonerna till länkar",
+   "Sidfoten visar ikoner för Facebook, Google+ och Twitter, men ingen går att klicka på. Google+ finns inte längre (kontrollerat 21 december).",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Visa lunchen",
+   "Ni har lunchöppet måndag–fredag 09.00–14.00, men sidan visar ingen lunchmeny eller något lunchpris, bara à la carte (kontrollerat 21 december).",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Flytta Friterad Camembert",
+   "På Meny-sidan står Friterad Camembert under Desserter. Den hör hemma bland förrätterna (kontrollerat 21 december).",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Gör telefonnumret klickbart",
+   "08-530 350 25 är vanlig text på alla fem sidor, inte en ringlänk. Från mobilen kan gäster inte trycka för att ringa (kontrollerat 21 december).",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Det kan vi göra",
+   "Ett inlägg i veckan: lunchen, pizza på fredagen och en bild från stugan en vinterdag.",
+   "Löpande · det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "NU TILL 31 DEC",
+   "Nyår",
+   "Öppettider över helgen och nyårsmeny."
+  ],
+  [
+   "JANUARI",
+   "Nystart",
+   "Lunch måndag–fredag som fast inlägg."
+  ],
+  [
+   "FEB–MARS",
+   "Semlor",
+   "Fettisdagen 9 februari till kaffet."
+  ],
+  [
+   "VÅR",
+   "Säsong",
+   "Trädgården runt stugan och uteservering."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

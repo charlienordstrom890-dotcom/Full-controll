@@ -1,0 +1,84 @@
+{
+ "namn": "Hang Chow",
+ "kort": "Hang Chow",
+ "adress": "Drottningholmsvägen 21, Stockholm",
+ "datum": "21 december 2026",
+ "rubrik": "Gör lunchbuffén lätt att hitta.",
+ "ingress": "En kort genomgång av hur Hang Chow syns på nätet i dag, fem saker ni kan fixa själva och en plan för nyår, januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Stor meny:",
+   "kinesisk, thailändsk och sushi, plus desserter."
+  ],
+  [
+   "Tydliga priser:",
+   "alla rätter har pris på menysidorna."
+  ],
+  [
+   "Lunchbuffé:",
+   "145 kr varje vardag, på startsidan."
+  ],
+  [
+   "Paketerbjudanden:",
+   "fyra paket från 170 till 228 kr på Erbjudanden-sidan."
+  ]
+ ],
+ "fixar": [
+  [
+   "Ta över Google-profilen",
+   "Google-profilen visar 'Gör anspråk på företaget' (kontrollerat 21 december). Ta över den, så kan ni själva lägga in inlägg, bilder och tider.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Råd: samma tider överallt",
+   "Hemsidans sidfot säger söndag 12.00–22.00. Kolla att Google visar exakt samma tider, särskilt inför nyår, och lägg in avvikande helgtider.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Berätta om lunchbuffén",
+   "Startsidan visar bara '145 Kr Lunchbuffé vardagar', ingen tid och inget om vad som ingår (kontrollerat 21 december).",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Rätta stavfelen",
+   "Sidfoten skriver 'Drottningsholmsvägen 21' i stället för Drottningholmsvägen, och dessertsidan heter 'Dessärer' (kontrollerat 21 december).",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Visa säsongen",
+   "Följ oss leder bara till en Facebook-sida, och sidan nämner inte nyår eller vårens rätter (kontrollerat 21 december). Ett nyårs- och januariinlägg når fler.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "NU TILL 31 DEC",
+   "Nyår",
+   "Take away till nyårsfesten."
+  ],
+  [
+   "JANUARI",
+   "Nystart",
+   "Lunchbuffé för kontoren vid Fridhemsplan."
+  ],
+  [
+   "FEB–MARS",
+   "Vinter",
+   "Varm soppa och wok en kall dag."
+  ],
+  [
+   "VÅR",
+   "Sushi",
+   "Sushi och take away på våren."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

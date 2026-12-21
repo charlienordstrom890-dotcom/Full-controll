@@ -1,0 +1,84 @@
+{
+ "namn": "Mormors Pastabageri",
+ "kort": "Mormors Pastabageri",
+ "adress": "Lindhagensgatan 90, Stockholm",
+ "datum": "21 december 2026",
+ "rubrik": "Gör menyerna lätta att läsa.",
+ "ingress": "En kort genomgång av hur Mormors Pastabageri syns på nätet i dag, fem saker ni kan fixa själva och en plan för nyår, januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Egen pasta:",
+   "all pasta görs i pastabageriet på Kungsholmen."
+  ],
+  [
+   "Öppet hela dagen:",
+   "frukost från 07, lunch och middag, deli och take away."
+  ],
+  [
+   "Tydliga priser:",
+   "frukostpaket 85, 110 och 145 kr och dagens rätt 165 kr."
+  ],
+  [
+   "Mer än mat:",
+   "pastakurser, event, catering och chambre séparée."
+  ]
+ ],
+ "fixar": [
+  [
+   "Lunchmenyn som text",
+   "Sidan 'Lunch vecka 52' visar menyn som en bild, ingen text (kontrollerat 21 december). Google och mobilen kan inte läsa den, och den ska bytas varje vecka.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Middagsmenyn som text",
+   "Knappen 'SE MENY' på Middag-sidan öppnar en PDF som heter Meny-host-2026 (kontrollerat 21 december). Lägg menyn som text på sidan.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Priser på pastan",
+   "Pastabageri-sidan beskriver varje pasta men har inga priser, och 'Beställ pasta' är en e-postlänk (kontrollerat 21 december). Skriv kilopris eller pris per förpackning.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "En e-postadress",
+   "Sidfoten säger booking@mormorspasta.se, men 'Boka rum' på startsidan går till bokning@mormorspasta.se (kontrollerat 21 december). Välj en, så hamnar inget mejl fel.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Visa säsongen",
+   "Ingen sida nämner nyår, januari eller fettisdagen (kontrollerat 21 december). Färsk pasta och en semla-fika fyller bordet i vinter.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "NU TILL 31 DEC",
+   "Nyår",
+   "Färsk pasta och deli till nyårsmiddagen."
+  ],
+  [
+   "JANUARI",
+   "Nystart",
+   "Pastakurs och middag en vardagskväll."
+  ],
+  [
+   "FEB–MARS",
+   "Fettisdagen",
+   "Semlor 9 februari och vinprovning."
+  ],
+  [
+   "VÅR",
+   "Terrass",
+   "Lunch och aperitivo i ljuset."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

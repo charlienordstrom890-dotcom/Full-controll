@@ -1,0 +1,84 @@
+{
+ "namn": "Restaurang Löwenbräu",
+ "kort": "Restaurang Löwenbräu",
+ "adress": "Fridhemsplan 29, Stockholm",
+ "datum": "21 december 2026",
+ "rubrik": "Laga länkarna längst ner på sidan.",
+ "ingress": "En kort genomgång av hur Restaurang Löwenbräu syns på nätet i dag, fem saker ni kan fixa själva och en plan för nyår, januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Tydliga priser:",
+   "alla rätter på menysidan har pris i kronor."
+  ],
+  [
+   "Två språk:",
+   "menyn finns på svenska och engelska."
+  ],
+  [
+   "Långa tider:",
+   "öppet från 11:00 varje dag enligt startsidan."
+  ],
+  [
+   "Lätt att boka:",
+   "telefon och WhatsApp-knapp för bordsbokning."
+  ]
+ ],
+ "fixar": [
+  [
+   "Laga ikonerna för sociala medier",
+   "Instagram- och Facebook-ikonerna i sidfoten länkar bara tillbaka till startsidan (restauranglowenbrau.se/#) (kontrollerat 21 december).",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Laga sidfotens länkar",
+   "'Integritetspolicy' och 'Cookies' i sidfoten leder till sidor som visar 404 (kontrollerat 21 december).",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Ge sidan en titel",
+   "Sidans titel är tom (fliken och Googles träff saknar rubrik) (kontrollerat 21 december). Skriv t.ex. 'Löwenbräu Fridhemsplan, restaurang'.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Visa lunchen",
+   "Texten nämner 'en snabb lunch', men ingen lunchmeny, lunchtid eller lunchpris syns på sidan (kontrollerat 21 december).",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Visa säsongen",
+   "Inget på sidan nämner nyår eller vinterns rätter (kontrollerat 21 december). Ett inlägg om nyår och januari hjälper på Fridhemsplan.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "NU TILL 31 DEC",
+   "Nyår",
+   "Boka bord inför nyår."
+  ],
+  [
+   "JANUARI",
+   "Nystart",
+   "Vardagslunch för kontoren."
+  ],
+  [
+   "FEB–MARS",
+   "Vinter",
+   "Schnitzel en kall kväll."
+  ],
+  [
+   "VÅR",
+   "Terrass",
+   "Middag när kvällarna ljusnar."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

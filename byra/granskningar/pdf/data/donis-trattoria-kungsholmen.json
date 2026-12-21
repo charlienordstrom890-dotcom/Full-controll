@@ -1,0 +1,84 @@
+{
+ "namn": "Doni's Trattoria",
+ "kort": "Doni's Trattoria",
+ "adress": "Hornsbergs Strand 77, Stockholm",
+ "datum": "21 december 2026",
+ "rubrik": "Laga länkarna till menyn och bokningen.",
+ "ingress": "En kort genomgång av hur Doni's Trattoria syns på nätet i dag, fem saker ni kan fixa själva och en plan för nyår, januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Erfarenhet:",
+   "sidan berättar om över 20 års erfarenhet i branschen."
+  ],
+  [
+   "Lätt att ringa:",
+   "telefon, adress och e-post står överst på varje sida."
+  ],
+  [
+   "Beställ online:",
+   "en knapp leder till onlinebeställning."
+  ],
+  [
+   "Egna matbilder:",
+   "pasta och vegetariska rätter visas med egna foton."
+  ]
+ ],
+ "fixar": [
+  [
+   "Laga Meny och Boka bord",
+   "Knapparna Meny och Boka bord leder till donitrattoria.se, som inte svarar (kontrollerat 21 december). Den som vill se menyn eller boka kommer ingenstans.",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Skriv öppettider och lunch",
+   "Ingen sida visar öppettider eller om ni serverar lunch (kontrollerat 21 december). Google visar att ni öppnar 10:30.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Pris på rätterna",
+   "Startsidan listar rättnamn som Tagliatelle al Ragu och Carbonara utan pris eller beskrivning (kontrollerat 21 december).",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Länka Instagram och Facebook",
+   "Inga länkar till sociala medier finns på sidan (kontrollerat 21 december). Länka kontona, om ni har dem.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Visa säsongen",
+   "Sidan nämner varken nyår eller vinterns rätter (kontrollerat 21 december). En nyårs- och januarimeny kan locka grannar vid Hornsbergs Strand.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "NU TILL 31 DEC",
+   "Nyår",
+   "Nyårsmiddag och take away."
+  ],
+  [
+   "JANUARI",
+   "Nystart",
+   "Vardagslunch för nya vanor."
+  ],
+  [
+   "FEB–MARS",
+   "Vinter",
+   "Pasta och pizza en kall kväll."
+  ],
+  [
+   "VÅR",
+   "Terrass",
+   "Middag vid vattnet i Hornsbergs Strand."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

@@ -1,0 +1,84 @@
+{
+ "namn": "Smista Bistro",
+ "kort": "Smista Bistro",
+ "adress": "Smista allé 34, Segeltorp (Huddinge)",
+ "datum": "21 december 2026",
+ "rubrik": "Håll lunchmenyn fräsch.",
+ "ingress": "En kort genomgång av hur Smista Bistro syns på nätet i dag, fem saker ni kan fixa själva och en plan för nyår, januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Tydligt pris:",
+   "dagens lunch 135 kr, med salladsbuffé, bröd, kaffe och efterrätt."
+  ],
+  [
+   "Husmanskost från grunden:",
+   "wallenbergare, raggmunk och skomakarlåda står på menyn."
+  ],
+  [
+   "Tre val varje dag:",
+   "två rätter, en fisk och veckans vegetariska."
+  ],
+  [
+   "Allt på en sida:",
+   "öppettider, adress, telefon och e-post."
+  ]
+ ],
+ "fixar": [
+  [
+   "Uppdatera lunchmenyn",
+   "Menyn på startsidan är märkt \"Vecka 48\", men det är vecka 52. Den som kollar lunchen ser en meny från november (kontrollerat 21 december).",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "En profil på Google",
+   "Google visar både Smista Bistro och Luncheriet på Smista allé 34. Luncheriets profil länkar till luncheriet.se, som svarar \"This site has been temporarily disabled\". Be Google ta bort eller slå ihop den gamla profilen (kontrollerat 21 december).",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Länka till sociala medier",
+   "Sidan länkar inte till Instagram eller Facebook. Lunchbilder och veckans meny når fler där (kontrollerat 21 december).",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Råd: skriv ut jul- och nyårstider",
+   "Sidan nämner inga jul- eller nyårstider. Skriv gärna ut när ni stänger och när ni öppnar igen, så slipper gäster stå utanför dörren (kontrollerat 21 december).",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Det kan vi göra",
+   "Ett inlägg i veckan: veckans meny på måndagen och en bild på hembakad dessert.",
+   "Löpande · det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "NU TILL 31 DEC",
+   "Nyår",
+   "Tider över helgen och när lunchen startar igen."
+  ],
+  [
+   "JANUARI",
+   "Nystart",
+   "Veckans meny som ett inlägg varje måndag."
+  ],
+  [
+   "FEB–MARS",
+   "Semlor",
+   "Fettisdagen 9 februari som hembakad dessert."
+  ],
+  [
+   "VÅR",
+   "Säsong",
+   "Uteluncher och veckans gryta."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

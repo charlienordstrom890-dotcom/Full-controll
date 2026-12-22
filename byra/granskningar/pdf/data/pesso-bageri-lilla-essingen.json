@@ -1,0 +1,84 @@
+{
+ "namn": "Pesso Bageri & Café",
+ "kort": "Pesso",
+ "adress": "Patentgatan 7, Lilla Essingen",
+ "datum": "22 december 2026",
+ "rubrik": "Tre sidor har fel nummer bakom länken.",
+ "ingress": "En kort genomgång av hur Pesso syns på nätet i dag, fyra saker ni kan fixa själva och en plan för de närmaste månaderna.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en bra grund.",
+ "styrkor": [
+  [
+   "Prisad semla:",
+   "ni berättar att ni vann Thatsups blindtest om Stockholms bästa semla 2024."
+  ],
+  [
+   "Ni använder Google:",
+   "ni har skrivit inlägg i er Google-profil, det senaste från 23 september."
+  ],
+  [
+   "Lätt att beställa hem:",
+   "hemsidan länkar till Foodora."
+  ],
+  [
+   "Öppet från 07 varje dag:",
+   "det står tydligt på hemsidan."
+  ]
+ ],
+ "fixar": [
+  [
+   "Rätta telefonlänkarna",
+   "Längst ner på Bageriet och Tårtor står 079-000 68 29, men trycker man på numret ringer det 08-650 03 88. På Caféet saknas en siffra i länken (kontrollerat 22 december). Den som vill beställa tårta kan alltså hamna fel.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Skriv pris på tårtorna",
+   "Tårtsidan visar många tårtor med namn och bild men inga priser (kontrollerat 22 december). Ett \"från-pris\" räcker långt.",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Lyft semlan redan i januari",
+   "Ett råd: gör en egen ruta på startsidan om hur man förbeställer semlor till fettisdagen 9 februari.",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Skriv på Google igen",
+   "Det senaste inlägget vi såg är från 23 september (kontrollerat 22 december). Ett kort inlägg i veckan räcker.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Det kan vi göra",
+   "Semlor, tårtor och frukost på Google och Instagram varje vecka fram till fettisdagen.",
+   "Löpande · det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att synas mer.",
+ "tidslinje": [
+  [
+   "NU TILL 6 JAN",
+   "Helgerna",
+   "Rätt tider på Google för nyår och trettondagen."
+  ],
+  [
+   "JANUARI",
+   "Vardag",
+   "Visa vad ni serverar varje vecka."
+  ],
+  [
+   "9 FEB",
+   "Fettisdagen",
+   "Semlor att förbeställa."
+  ],
+  [
+   "VÅR",
+   "Promenader",
+   "Fler går runt öarna när det blir varmare."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

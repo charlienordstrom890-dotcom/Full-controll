@@ -1,0 +1,84 @@
+{
+ "namn": "Café Pantouf",
+ "kort": "Pantouf",
+ "adress": "Strålgatan 2, Lilla Essingen",
+ "datum": "22 december 2026",
+ "rubrik": "Ett kafé utan en enda recension.",
+ "ingress": "En kort genomgång av hur Pantouf syns på nätet i dag, fyra saker ni kan fixa själva och en plan för de närmaste månaderna.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en bra grund.",
+ "styrkor": [
+  [
+   "Ni finns på Google:",
+   "adress och öppettider är på plats."
+  ],
+  [
+   "Egen Facebook-sida:",
+   "Google länkar till er sida."
+  ],
+  [
+   "Lätt att ringa:",
+   "numret 070-344 97 20 står på Google."
+  ],
+  [
+   "Nära hem för många:",
+   "ni ligger mitt bland bostäderna på Lilla Essingen."
+  ]
+ ],
+ "fixar": [
+  [
+   "Få de första recensionerna",
+   "Google visar inga recensioner (kontrollerat 22 december). Ett råd: sätt en liten skylt vid kassan med en QR-kod och be alla gäster om ett omdöme.",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Ta över Google-profilen",
+   "Google visar \"Gör anspråk på företaget\" (kontrollerat 22 december). Det betyder att ingen har tagit över profilen. När ni har gjort det kan ni svara på recensioner, ändra tider och lägga in bilder.",
+   "Gratis · 15 min + verifiering",
+   true
+  ],
+  [
+   "Lägg in fem nya bilder",
+   "Ett råd: ta bilder på maten, lokalen och skylten med mobilen och lägg upp dem på Google. Då vet gästen vad som väntar.",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Lägg in helgens tider på Google",
+   "Ett råd inför nyår och trettondagen: lägg in särskilda öppettider i Google-profilen, så att ingen går i onödan.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Det kan vi göra",
+   "Fika och nyheter på Google, Instagram och Facebook varje vecka.",
+   "Löpande · det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att synas mer.",
+ "tidslinje": [
+  [
+   "NU TILL 6 JAN",
+   "Helgerna",
+   "Rätt tider på Google för nyår och trettondagen."
+  ],
+  [
+   "JANUARI",
+   "Vardag",
+   "Visa vad ni serverar varje vecka."
+  ],
+  [
+   "14 FEB",
+   "Alla hjärtans dag",
+   "Öppettider och meny ute i god tid."
+  ],
+  [
+   "VÅR",
+   "Promenader",
+   "Fler går runt öarna när det blir varmare."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

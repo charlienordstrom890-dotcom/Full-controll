@@ -1,1 +1,84 @@
-{"namn": "Bread & Buns Essingen", "kort": "Bread & Buns", "adress": "Essingetorget 46, Stora Essingen", "datum": "15 december 2026", "rubrik": "Välkomna tillbaka. Nu behöver Google få veta.", "ingress": "Bread & Buns öppnade igen den 15 december. En kort genomgång av vad gästerna ser på nätet i dag, fyra saker ni kan fixa själva och en plan för jul, januari och våren.", "gratis": 4, "styrkerubrik": "Ni har en bra grund.", "styrkor": [["Nöjda gäster:", "4,4 i betyg på Google Maps och 9,0 på Wolt (kontrollerat 15 december)."], ["Bred meny:", "frukost, smörgåsar, varma mackor, fluffy pancakes, fikabröd, bakelser och barnmeny på Wolt."], ["Engagerade grannar:", "återöppningen i Stora Essingen-gruppen fick över 80 gillamarkeringar på ett dygn."], ["Eget Instagram:", "@breadandbunsessingen, som kaféguiderna redan länkar till."]], "fixar": [["Ta bort \"Tillfälligt stängt\"", "Ni öppnade igen den 15 december, men Google Maps visar fortfarande \"Tillfälligt stängt\" för Bread & Buns Essingen (kontrollerat 15 december kl. 08). Den som söker kafé på Essingen tror då att ni har stängt. Ändra i Google-profilen: Redigera profil, Öppettider, \"Öppet med vanliga tider\".", "Gratis · 5 min", true], ["Lägg in öppettider och julens tider", "Profilen visar inga öppettider, bara \"Lägg till öppettider\" (kontrollerat 15 december). Fyll i vardag och helg, och lägg särskilda tider för 24-26 dec och 31 dec-1 jan.", "Gratis · 15 min", true], ["Slå på Wolt igen", "Wolt-sidan visar \"Stängt\" och inga öppettider för någon veckodag, samtidigt som en 40-procentsrabatt ligger ute (kontrollerat 15 december kl. 07-08). Råd: lägg in tiderna i Wolts partnerverktyg så att rabatten ger beställningar från första dagen.", "Gratis · 10 min", true], ["Lägg till en länk i Google-profilen", "Profilen visar \"Lägg till webbplats\" (kontrollerat 15 december) och vi hittade ingen egen hemsida. Råd: länka till Instagram eller Wolt-sidan tills vidare, så att gästerna kan se meny och bilder.", "Gratis · 5 min", true], ["En plan för säsongen", "Ett Google-inlägg i veckan med det ni säljer: frukost, tårtor att beställa, semlor. Bilderna finns redan på Instagram.", "Löpande · det kan vi göra", false]], "tidsrubrik": "Fyra tillfällen att fylla kaféet.", "tidslinje": [["NU TILL 23 DEC", "Jul", "Rätt status och julens tider på Google."], ["31 DEC", "Nyår", "Tydliga tider och tårtbeställning."], ["JANUARI", "Vardag", "Frukost och lunch varje vecka."], ["9 FEB", "Fettisdagen", "Semlor att förbeställa."]], "cta": "Vill ni ha hjälp inför julen?"}
+{
+ "namn": "Bread & Buns Essingen",
+ "kort": "Bread & Buns",
+ "adress": "Essingetorget 46, Stora Essingen",
+ "datum": "22 december 2026",
+ "rubrik": "Google är rättat. Nu saknas menyn.",
+ "ingress": "En kort genomgång av hur Bread & Buns syns på nätet i dag, fyra saker ni kan fixa själva och en plan för de närmaste månaderna.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en bra grund.",
+ "styrkor": [
+  [
+   "Öppet igen:",
+   "Google visar inte längre \"Tillfälligt stängt\" (kontrollerat 22 december)."
+  ],
+  [
+   "Bra betyg:",
+   "4,4 på Google (kontrollerat 22 december)."
+  ],
+  [
+   "Bred meny:",
+   "frukost, smörgåsar, pancakes, fikabröd och bakelser."
+  ],
+  [
+   "Engagerade grannar:",
+   "återöppningen fick över 80 gillamarkeringar i ögruppen på ett dygn."
+  ]
+ ],
+ "fixar": [
+  [
+   "Lägg till en länk på Google",
+   "Google-profilen visar \"Lägg till webbplats\" (kontrollerat 22 december). Den som vill se menyn kommer inte vidare. Har ni ingen hemsida går det bra att länka till Instagram eller Facebook.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Lägg upp menyn på Google",
+   "Ett råd: fotografera menyn så att priserna går att läsa, och lägg in den i profilen.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Lägg in fem nya bilder",
+   "Ett råd: ta bilder på maten, lokalen och skylten med mobilen och lägg upp dem på Google. Då vet gästen vad som väntar.",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Lägg in helgens tider på Google",
+   "Ett råd inför nyår och trettondagen: lägg in särskilda öppettider i Google-profilen, så att ingen går i onödan.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Det kan vi göra",
+   "Frukost, tårtor och semlor på Google och Instagram varje vecka.",
+   "Löpande · det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att synas mer.",
+ "tidslinje": [
+  [
+   "NU TILL 6 JAN",
+   "Helgerna",
+   "Rätt tider på Google för nyår och trettondagen."
+  ],
+  [
+   "JANUARI",
+   "Vardag",
+   "Visa vad ni serverar varje vecka."
+  ],
+  [
+   "9 FEB",
+   "Fettisdagen",
+   "Semlor att förbeställa."
+  ],
+  [
+   "VÅR",
+   "Promenader",
+   "Fler går runt öarna när det blir varmare."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

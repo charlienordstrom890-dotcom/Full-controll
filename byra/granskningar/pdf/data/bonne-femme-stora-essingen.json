@@ -1,0 +1,84 @@
+{
+ "namn": "Bonne Femme",
+ "kort": "Bonne Femme",
+ "adress": "Badstrandsvägen 30, Stora Essingen",
+ "datum": "22 december 2026",
+ "rubrik": "Er hemsida ligger nere.",
+ "ingress": "En kort genomgång av hur Bonne Femme syns på nätet i dag, fyra saker ni kan fixa själva och en plan för de närmaste månaderna.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en bra grund.",
+ "styrkor": [
+  [
+   "Bra betyg:",
+   "4,4 på Google (kontrollerat 22 december)."
+  ],
+  [
+   "Öppet tidigt:",
+   "Google visade 07–18 tisdagen den 22 december."
+  ],
+  [
+   "Lätt att ringa:",
+   "numret 08-10 87 25 står på Google."
+  ],
+  [
+   "Ett lokalt bageri:",
+   "ni ligger nära dem som bor på ön."
+  ]
+ ],
+ "fixar": [
+  [
+   "Få igång eller byt länken",
+   "Google länkar till bonnefemme.se, där det bara står att sidan är tillfälligt avstängd (kontrollerat 22 december). Länka till Instagram tills den fungerar.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Ta över Google-profilen",
+   "Google visar \"Gör anspråk på företaget\" (kontrollerat 22 december). Det betyder att ingen har tagit över profilen. När ni har gjort det kan ni svara på recensioner, ändra tider och lägga in bilder.",
+   "Gratis · 15 min + verifiering",
+   true
+  ],
+  [
+   "Lägg in fem nya bilder",
+   "Ett råd: ta bilder på maten, lokalen och skylten med mobilen och lägg upp dem på Google. Då vet gästen vad som väntar.",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Lägg in helgens tider på Google",
+   "Ett råd inför nyår och trettondagen: lägg in särskilda öppettider i Google-profilen, så att ingen går i onödan.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Det kan vi göra",
+   "Bröd, frukost och semlor på Google och Instagram varje vecka.",
+   "Löpande · det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att synas mer.",
+ "tidslinje": [
+  [
+   "NU TILL 6 JAN",
+   "Helgerna",
+   "Rätt tider på Google för nyår och trettondagen."
+  ],
+  [
+   "JANUARI",
+   "Vardag",
+   "Visa vad ni serverar varje vecka."
+  ],
+  [
+   "9 FEB",
+   "Fettisdagen",
+   "Semlor att förbeställa."
+  ],
+  [
+   "VÅR",
+   "Promenader",
+   "Fler går runt öarna när det blir varmare."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

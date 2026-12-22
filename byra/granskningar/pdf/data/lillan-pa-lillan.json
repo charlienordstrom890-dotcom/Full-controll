@@ -1,0 +1,84 @@
+{
+ "namn": "Lillan på Lillan",
+ "kort": "Lillan",
+ "adress": "Primusgatan 63, Lilla Essingen",
+ "datum": "22 december 2026",
+ "rubrik": "Två sidor, två olika öppettider.",
+ "ingress": "En kort genomgång av hur Lillan syns på nätet i dag, fyra saker ni kan fixa själva och en plan för de närmaste månaderna.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en bra grund.",
+ "styrkor": [
+  [
+   "Mycket högt betyg:",
+   "4,7 på Google (kontrollerat 22 december)."
+  ],
+  [
+   "Julens tider på plats:",
+   "startsidan visar varje dag från 22 december till 1 januari."
+  ],
+  [
+   "Boka direkt:",
+   "bokningsknappen finns högst upp på alla sidor."
+  ],
+  [
+   "Levande Instagram:",
+   "hemsidan länkar till @lillanpalillan."
+  ]
+ ],
+ "fixar": [
+  [
+   "Rätta tiderna på Om Lillan",
+   "Sidan säger 12–21 måndag till söndag. Startsidan säger måndag från 16, tisdag till fredag från 11.30 och söndag från 13 (kontrollerat 22 december). En måndagsgäst kan komma fyra timmar för tidigt.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Byt den engelska menyn",
+   "Länken för engelska gäster öppnar en fil med namnet \"meny 2024 juli\" (kontrollerat 22 december). Lägg upp en ny eller ta bort länken.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Fyll eventkalendern",
+   "Startsidan säger att det alltid händer något, men kalendern visar \"Inga kommande event just nu\" (kontrollerat 22 december). Lägg in nästa quiz eller vinprovning.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Skriv vad sidan handlar om",
+   "Startsidan saknar beskrivning för Google (kontrollerat 22 december). Skriv en mening om restaurangen, vattnet och Lilla Essingen.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Det kan vi göra",
+   "Quiz, event och månadens rätt på Google och Instagram i god tid.",
+   "Löpande · det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att synas mer.",
+ "tidslinje": [
+  [
+   "NU TILL 6 JAN",
+   "Helgerna",
+   "Rätt tider på Google för nyår och trettondagen."
+  ],
+  [
+   "JANUARI",
+   "Vardag",
+   "Visa vad ni serverar varje vecka."
+  ],
+  [
+   "14 FEB",
+   "Alla hjärtans dag",
+   "Öppettider och meny ute i god tid."
+  ],
+  [
+   "VÅR",
+   "Promenader",
+   "Fler går runt öarna när det blir varmare."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

@@ -1,0 +1,84 @@
+{
+ "namn": "St Thai Food Restaurant",
+ "kort": "St Thai Food",
+ "adress": "Essinge Brogata 39, Lilla Essingen",
+ "datum": "22 december 2026",
+ "rubrik": "Ni har stängt. Google säger öppet.",
+ "ingress": "En kort genomgång av hur St Thai Food syns på nätet i dag, fyra saker ni kan fixa själva och en plan för de närmaste månaderna.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en bra grund.",
+ "styrkor": [
+  [
+   "Bra betyg:",
+   "4,2 på Google (kontrollerat 22 december)."
+  ],
+  [
+   "Hela menyn med priser:",
+   "rätterna står som text på hemsidan."
+  ],
+  [
+   "Tydliga öppettider:",
+   "tiderna står på varje sida, även att ni har stängt 19 december till 3 januari."
+  ],
+  [
+   "Lätt att ringa:",
+   "numret 08-656 50 25 står på Google."
+  ]
+ ],
+ "fixar": [
+  [
+   "Lägg in ledigheten på Google",
+   "Hemsidan säger att ni har stängt 19 december till 3 januari, men på kvällen den 22 december visade Google \"Öppnar ons kl. 11\". Gäster kan gå till en stängd dörr.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Ta över Google-profilen",
+   "Google visar \"Gör anspråk på företaget\" (kontrollerat 22 december). Det betyder att ingen har tagit över profilen. När ni har gjort det kan ni svara på recensioner, ändra tider och lägga in bilder.",
+   "Gratis · 15 min + verifiering",
+   true
+  ],
+  [
+   "Gör numret klickbart",
+   "Telefonnumret på hemsidan är bara text (kontrollerat 22 december). Gör det till en länk, så ringer mobilen direkt.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Lägg in fem nya bilder",
+   "Ett råd: ta bilder på maten, lokalen och skylten med mobilen och lägg upp dem på Google. Då vet gästen vad som väntar.",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Det kan vi göra",
+   "En rätt i veckan på Google, och helgtider som alltid stämmer.",
+   "Löpande · det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att synas mer.",
+ "tidslinje": [
+  [
+   "NU TILL 6 JAN",
+   "Helgerna",
+   "Rätt tider på Google för nyår och trettondagen."
+  ],
+  [
+   "JANUARI",
+   "Vardag",
+   "Visa vad ni serverar varje vecka."
+  ],
+  [
+   "14 FEB",
+   "Alla hjärtans dag",
+   "Öppettider och meny ute i god tid."
+  ],
+  [
+   "VÅR",
+   "Promenader",
+   "Fler går runt öarna när det blir varmare."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

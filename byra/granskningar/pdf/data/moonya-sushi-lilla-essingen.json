@@ -1,0 +1,84 @@
+{
+ "namn": "Moonya Sushi",
+ "kort": "Moonya",
+ "adress": "Primusgatan 93, Lilla Essingen",
+ "datum": "22 december 2026",
+ "rubrik": "Menyn går inte att öppna.",
+ "ingress": "En kort genomgång av hur Moonya syns på nätet i dag, fyra saker ni kan fixa själva och en plan för de närmaste månaderna.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en bra grund.",
+ "styrkor": [
+  [
+   "Egen adress på nätet:",
+   "moonyasushi.se är lätt att komma ihåg."
+  ],
+  [
+   "Tydliga tider:",
+   "Google visade 11–21 tisdagen den 22 december."
+  ],
+  [
+   "Beställ online:",
+   "knappen finns på er Google-profil."
+  ],
+  [
+   "Lätt att ringa:",
+   "numret 076-169 92 81 står på Google."
+  ]
+ ],
+ "fixar": [
+  [
+   "Laga hemsidan",
+   "När vi öppnade moonyasushi.se kom \"404 - Hittade inte sidan\" där menyn och beställningen ska vara (kontrollerat 22 december). Be Qopla om rätt länk.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Be alla gäster om ett omdöme",
+   "Ni har 3,0 på Google (kontrollerat 22 december). Ett råd: be varje gäst om ett omdöme, nöjd eller inte, och svara på alla.",
+   "Gratis · löpande",
+   true
+  ],
+  [
+   "Lägg in fem nya bilder",
+   "Ett råd: ta bilder på maten, lokalen och skylten med mobilen och lägg upp dem på Google. Då vet gästen vad som väntar.",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Lägg in helgens tider på Google",
+   "Ett råd inför nyår och trettondagen: lägg in särskilda öppettider i Google-profilen, så att ingen går i onödan.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Det kan vi göra",
+   "Bilder på sushin och en Google-profil som hålls uppdaterad varje vecka.",
+   "Löpande · det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att synas mer.",
+ "tidslinje": [
+  [
+   "NU TILL 6 JAN",
+   "Helgerna",
+   "Rätt tider på Google för nyår och trettondagen."
+  ],
+  [
+   "JANUARI",
+   "Vardag",
+   "Visa vad ni serverar varje vecka."
+  ],
+  [
+   "14 FEB",
+   "Alla hjärtans dag",
+   "Öppettider och meny ute i god tid."
+  ],
+  [
+   "VÅR",
+   "Promenader",
+   "Fler går runt öarna när det blir varmare."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

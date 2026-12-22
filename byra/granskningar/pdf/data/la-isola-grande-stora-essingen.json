@@ -1,0 +1,84 @@
+{
+ "namn": "La Isola Grande",
+ "kort": "La Isola Grande",
+ "adress": "Badstrandsvägen 25, Stora Essingen",
+ "datum": "22 december 2026",
+ "rubrik": "Stänger ni 22 eller 23?",
+ "ingress": "En kort genomgång av hur La Isola Grande syns på nätet i dag, fyra saker ni kan fixa själva och en plan för de närmaste månaderna.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en bra grund.",
+ "styrkor": [
+  [
+   "Bra betyg:",
+   "4,2 på Google (kontrollerat 22 december)."
+  ],
+  [
+   "Meny med priser:",
+   "rätterna står som text på hemsidan."
+  ],
+  [
+   "Lätt att ringa:",
+   "numret går att trycka på direkt i mobilen."
+  ],
+  [
+   "En personlig ton:",
+   "välkomsttexten är skriven av Alexandra och Thomas."
+  ]
+ ],
+ "fixar": [
+  [
+   "Samma tider överallt",
+   "Hemsidan säger att ni stänger 22 tisdag till fredag, men Google visade 23 tisdagen den 22 december. Rätta den som är fel.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Sätt svenskan först",
+   "Hemsidan börjar på engelska och har rubriken \"Our Restaurant\". Den svenska texten ligger långt ner (kontrollerat 22 december). De flesta grannar söker på svenska.",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Välj ett Instagram",
+   "Hemsidan länkar till två olika konton, @laisolagrande och @laisolagrande.sthlm (kontrollerat 22 december). Behåll det ni använder.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Lägg in helgens tider på Google",
+   "Ett råd inför nyår och trettondagen: lägg in särskilda öppettider i Google-profilen, så att ingen går i onödan.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Det kan vi göra",
+   "En rätt i veckan på Instagram och Google, och tider som stämmer på båda.",
+   "Löpande · det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att synas mer.",
+ "tidslinje": [
+  [
+   "NU TILL 6 JAN",
+   "Helgerna",
+   "Rätt tider på Google för nyår och trettondagen."
+  ],
+  [
+   "JANUARI",
+   "Vardag",
+   "Visa vad ni serverar varje vecka."
+  ],
+  [
+   "14 FEB",
+   "Alla hjärtans dag",
+   "Öppettider och meny ute i god tid."
+  ],
+  [
+   "VÅR",
+   "Promenader",
+   "Fler går runt öarna när det blir varmare."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

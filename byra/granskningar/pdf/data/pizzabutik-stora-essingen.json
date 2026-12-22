@@ -1,0 +1,84 @@
+{
+ "namn": "Pizzabutik Stora Essingen",
+ "kort": "Pizzabutiken",
+ "adress": "Badstrandsvägen 27, Stora Essingen",
+ "datum": "22 december 2026",
+ "rubrik": "Var kan gästen läsa menyn?",
+ "ingress": "En kort genomgång av hur Pizzabutiken syns på nätet i dag, fyra saker ni kan fixa själva och en plan för de närmaste månaderna.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en bra grund.",
+ "styrkor": [
+  [
+   "Bra betyg:",
+   "4,2 på Google (kontrollerat 22 december)."
+  ],
+  [
+   "Öppet hela dagen:",
+   "Google visade 10–21 tisdagen den 22 december."
+  ],
+  [
+   "Beställ online:",
+   "knappen finns på er Google-profil."
+  ],
+  [
+   "Lätt att ringa:",
+   "numret 08-656 41 03 står på Google."
+  ]
+ ],
+ "fixar": [
+  [
+   "Lägg till en länk på Google",
+   "Google-profilen visar \"Lägg till webbplats\" (kontrollerat 22 december). Den som vill se menyn kommer inte vidare. Har ni ingen hemsida går det bra att länka till Instagram eller Facebook.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Lägg upp menyn på Google",
+   "Ett råd: fotografera menyn så att priserna går att läsa, och lägg in den i profilen.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Lägg in fem nya bilder",
+   "Ett råd: ta bilder på maten, lokalen och skylten med mobilen och lägg upp dem på Google. Då vet gästen vad som väntar.",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Lägg in helgens tider på Google",
+   "Ett råd inför nyår och trettondagen: lägg in särskilda öppettider i Google-profilen, så att ingen går i onödan.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Det kan vi göra",
+   "En enkel sida med meny, priser och tider, och nya bilder varje månad.",
+   "Löpande · det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att synas mer.",
+ "tidslinje": [
+  [
+   "NU TILL 6 JAN",
+   "Helgerna",
+   "Rätt tider på Google för nyår och trettondagen."
+  ],
+  [
+   "JANUARI",
+   "Vardag",
+   "Visa vad ni serverar varje vecka."
+  ],
+  [
+   "14 FEB",
+   "Alla hjärtans dag",
+   "Öppettider och meny ute i god tid."
+  ],
+  [
+   "VÅR",
+   "Promenader",
+   "Fler går runt öarna när det blir varmare."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

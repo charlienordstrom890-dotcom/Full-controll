@@ -1,0 +1,84 @@
+{
+ "namn": "Lilla Mamsens Bageri",
+ "kort": "Lilla Mamsens",
+ "adress": "Essinge Brogata 15, Lilla Essingen",
+ "datum": "22 december 2026",
+ "rubrik": "Gästerna hittar er, men inte vad ni bakar.",
+ "ingress": "En kort genomgång av hur Lilla Mamsens syns på nätet i dag, fyra saker ni kan fixa själva och en plan för de närmaste månaderna.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en bra grund.",
+ "styrkor": [
+  [
+   "Bra betyg:",
+   "4,3 på Google (kontrollerat 22 december)."
+  ],
+  [
+   "Öppet tidigt:",
+   "Google visade att ni öppnar klockan 06."
+  ],
+  [
+   "Lätt att ringa:",
+   "numret 08-737 02 11 står på Google."
+  ],
+  [
+   "Ett riktigt kvartersbageri:",
+   "ni ligger mitt på Essinge Brogata."
+  ]
+ ],
+ "fixar": [
+  [
+   "Lägg till en länk på Google",
+   "Google-profilen visar \"Lägg till webbplats\" (kontrollerat 22 december). Den som vill se menyn kommer inte vidare. Har ni ingen hemsida går det bra att länka till Instagram eller Facebook.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Lägg in fem nya bilder",
+   "Ett råd: ta bilder på maten, lokalen och skylten med mobilen och lägg upp dem på Google. Då vet gästen vad som väntar.",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Ta emot semlor i förväg",
+   "Ett råd: skriv på Google hur man beställer semlor och tårtor, med telefonnummer och sista dag. Fettisdagen är 9 februari.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Lägg in helgens tider på Google",
+   "Ett råd inför nyår och trettondagen: lägg in särskilda öppettider i Google-profilen, så att ingen går i onödan.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Det kan vi göra",
+   "En enkel sida med bröd, tårtor, priser och tider, och ett Google-inlägg i veckan.",
+   "Löpande · det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att synas mer.",
+ "tidslinje": [
+  [
+   "NU TILL 6 JAN",
+   "Helgerna",
+   "Rätt tider på Google för nyår och trettondagen."
+  ],
+  [
+   "JANUARI",
+   "Vardag",
+   "Visa vad ni serverar varje vecka."
+  ],
+  [
+   "9 FEB",
+   "Fettisdagen",
+   "Semlor att förbeställa."
+  ],
+  [
+   "VÅR",
+   "Promenader",
+   "Fler går runt öarna när det blir varmare."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

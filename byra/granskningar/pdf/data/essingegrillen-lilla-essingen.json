@@ -1,0 +1,84 @@
+{
+ "namn": "Essingegrillen",
+ "kort": "Essingegrillen",
+ "adress": "Strålgatan 4, Lilla Essingen",
+ "datum": "22 december 2026",
+ "rubrik": "Google länkar till Solna Korv.",
+ "ingress": "En kort genomgång av hur Essingegrillen syns på nätet i dag, fyra saker ni kan fixa själva och en plan för de närmaste månaderna.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en bra grund.",
+ "styrkor": [
+  [
+   "Bra betyg:",
+   "4,0 på Google (kontrollerat 22 december)."
+  ],
+  [
+   "Långa öppettider:",
+   "Google visade 10–21:45 tisdagen den 22 december."
+  ],
+  [
+   "Beställ online:",
+   "knappen finns på er Google-profil."
+  ],
+  [
+   "Lätt att ringa:",
+   "numret 073-657 42 60 står på Google."
+  ]
+ ],
+ "fixar": [
+  [
+   "Byt länken på Google",
+   "Webbplatsen på er profil är solnakorv.se. Där hittade vi varken er meny, era tider eller er adress (kontrollerat 22 december). Länka till er egen beställningssida i stället.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Lägg upp menyn på Google",
+   "Ett råd: fotografera menytavlan så att priserna går att läsa, och lägg in bilden i profilen.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Lägg in fem nya bilder",
+   "Ett råd: ta bilder på maten, lokalen och skylten med mobilen och lägg upp dem på Google. Då vet gästen vad som väntar.",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Lägg in helgens tider på Google",
+   "Ett råd inför nyår och trettondagen: lägg in särskilda öppettider i Google-profilen, så att ingen går i onödan.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Det kan vi göra",
+   "En enkel sida med meny, priser och tider, och nya bilder varje månad.",
+   "Löpande · det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att synas mer.",
+ "tidslinje": [
+  [
+   "NU TILL 6 JAN",
+   "Helgerna",
+   "Rätt tider på Google för nyår och trettondagen."
+  ],
+  [
+   "JANUARI",
+   "Vardag",
+   "Visa vad ni serverar varje vecka."
+  ],
+  [
+   "14 FEB",
+   "Alla hjärtans dag",
+   "Öppettider och meny ute i god tid."
+  ],
+  [
+   "VÅR",
+   "Promenader",
+   "Fler går runt öarna när det blir varmare."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

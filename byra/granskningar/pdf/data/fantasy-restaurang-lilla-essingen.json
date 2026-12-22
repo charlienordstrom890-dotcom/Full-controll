@@ -1,0 +1,84 @@
+{
+ "namn": "Fantasy Restaurang",
+ "kort": "Fantasy",
+ "adress": "Essinge Brogata 5, Lilla Essingen",
+ "datum": "22 december 2026",
+ "rubrik": "Högt betyg, men ingen meny att läsa.",
+ "ingress": "En kort genomgång av hur Fantasy syns på nätet i dag, fyra saker ni kan fixa själva och en plan för de närmaste månaderna.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en bra grund.",
+ "styrkor": [
+  [
+   "Bra betyg:",
+   "4,6 på Google (kontrollerat 22 december)."
+  ],
+  [
+   "Öppet sent:",
+   "Google visade 15–00 tisdagen den 22 december."
+  ],
+  [
+   "Lätt att ringa:",
+   "numret 076-014 18 04 står på Google."
+  ],
+  [
+   "Med i Thatsups guide:",
+   "ni finns med bland tipsen på Lilla Essingen."
+  ]
+ ],
+ "fixar": [
+  [
+   "Lägg till en länk på Google",
+   "Google-profilen visar \"Lägg till webbplats\" (kontrollerat 22 december). Den som vill se menyn kommer inte vidare. Har ni ingen hemsida går det bra att länka till Instagram eller Facebook.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Lägg upp menyn på Google",
+   "Ett råd: fotografera menyn eller skriv de populäraste rätterna med pris, och lägg in det i profilen.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Kolla kategorin",
+   "Google kallar er \"Shawarmarestaurang\" (kontrollerat 22 december). Stämmer det med vad ni vill synas för? Annars går det att byta.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Lägg in fem nya bilder",
+   "Ett råd: ta bilder på maten, lokalen och skylten med mobilen och lägg upp dem på Google. Då vet gästen vad som väntar.",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Det kan vi göra",
+   "En enkel sida med meny och tider, och en rätt i veckan på Google.",
+   "Löpande · det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att synas mer.",
+ "tidslinje": [
+  [
+   "NU TILL 6 JAN",
+   "Helgerna",
+   "Rätt tider på Google för nyår och trettondagen."
+  ],
+  [
+   "JANUARI",
+   "Vardag",
+   "Visa vad ni serverar varje vecka."
+  ],
+  [
+   "14 FEB",
+   "Alla hjärtans dag",
+   "Öppettider och meny ute i god tid."
+  ],
+  [
+   "VÅR",
+   "Promenader",
+   "Fler går runt öarna när det blir varmare."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

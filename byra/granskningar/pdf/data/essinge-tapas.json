@@ -1,0 +1,84 @@
+{
+ "namn": "Essinge Tapas",
+ "kort": "Essinge Tapas",
+ "adress": "Disponentgatan 3, Lilla Essingen",
+ "datum": "22 december 2026",
+ "rubrik": "Bokningen ringer fel nummer.",
+ "ingress": "En kort genomgång av hur Essinge Tapas syns på nätet i dag, fyra saker ni kan fixa själva och en plan för de närmaste månaderna.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en bra grund.",
+ "styrkor": [
+  [
+   "Mycket högt betyg:",
+   "4,8 på Google (kontrollerat 22 december)."
+  ],
+  [
+   "En personlig historia:",
+   "sidan Om oss berättar om Eva och Benny Brangö."
+  ],
+  [
+   "Hela menyn som text:",
+   "gästen kan läsa rätterna direkt i mobilen."
+  ],
+  [
+   "Tydlig adress:",
+   "adress, mejl och öppettider står längst ner på varje sida."
+  ]
+ ],
+ "fixar": [
+  [
+   "Rätta telefonlänken",
+   "Längst ner på sidorna står 0708 13 33 18, men trycker man på numret i mobilen ringer det 0708 13 30 18 (kontrollerat 22 december). Den som vill boka bord kommer fel. Länken högre upp på startsidan är rätt.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Skriv pris på maten",
+   "Menysidan visar pris på dryckerna men inte på tapasrätterna (kontrollerat 22 december). Många vill veta ungefär vad kvällen kostar innan de bokar.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Skriv ut när ni stänger",
+   "Hemsidan säger \"från 16 till Sent\" (kontrollerat 22 december). Skriv en tid, så vet gästen om det går att komma klockan nio.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Lägg in helgens tider på Google",
+   "Ett råd inför nyår och trettondagen: lägg in särskilda öppettider i Google-profilen, så att ingen går i onödan.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Det kan vi göra",
+   "Ett inlägg i veckan med en rätt i taget, och en Google-profil som alltid stämmer.",
+   "Löpande · det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att synas mer.",
+ "tidslinje": [
+  [
+   "NU TILL 6 JAN",
+   "Helgerna",
+   "Rätt tider på Google för nyår och trettondagen."
+  ],
+  [
+   "JANUARI",
+   "Vardag",
+   "Visa vad ni serverar varje vecka."
+  ],
+  [
+   "14 FEB",
+   "Alla hjärtans dag",
+   "Öppettider och meny ute i god tid."
+  ],
+  [
+   "VÅR",
+   "Promenader",
+   "Fler går runt öarna när det blir varmare."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

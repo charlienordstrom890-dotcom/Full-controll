@@ -1,0 +1,84 @@
+{
+ "namn": "Rosa Drömmar",
+ "kort": "Rosa Drömmar",
+ "adress": "Essinge Brogata 5, Lilla Essingen",
+ "datum": "22 december 2026",
+ "rubrik": "Är ståuppen den 29 eller 30 december?",
+ "ingress": "En kort genomgång av hur Rosa Drömmar syns på nätet i dag, fyra saker ni kan fixa själva och en plan för de närmaste månaderna.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en bra grund.",
+ "styrkor": [
+  [
+   "Bra betyg:",
+   "4,1 på Google (kontrollerat 22 december)."
+  ],
+  [
+   "Snygg hemsida:",
+   "den är lätt att läsa i mobilen, med knapp för bokning högst upp."
+  ],
+  [
+   "Ni ordnar event:",
+   "ståupp till ett lågt pris ger fler skäl att komma."
+  ],
+  [
+   "Eget Instagram:",
+   "hemsidan länkar till @rosadrommar."
+  ]
+ ],
+ "fixar": [
+  [
+   "Rätta datumet för ståuppen",
+   "Rubriken säger 29 december 2026, men texten säger onsdag 30 december kl. 19.30 (kontrollerat 22 december). Gäster kan komma fel kväll.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Lägg menyn som text",
+   "Menysidan visar bara en länk till en PDF (kontrollerat 22 december). Skriv åtminstone de populäraste rätterna och priserna direkt på sidan.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Se över ordet lunch",
+   "Texten lovar \"middagar, luncher\", men ni öppnar 15 på vardagar och 13 på helger (kontrollerat 22 december). Ta bort lunch eller skriv vilka dagar det gäller.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Lägg in helgens tider på Google",
+   "Ett råd inför nyår och trettondagen: lägg in särskilda öppettider i Google-profilen, så att ingen går i onödan.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Det kan vi göra",
+   "Varje event på Google, Instagram och Facebook i god tid, med rätt datum överallt.",
+   "Löpande · det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att synas mer.",
+ "tidslinje": [
+  [
+   "NU TILL 6 JAN",
+   "Helgerna",
+   "Rätt tider på Google för nyår och trettondagen."
+  ],
+  [
+   "JANUARI",
+   "Vardag",
+   "Visa vad ni serverar varje vecka."
+  ],
+  [
+   "14 FEB",
+   "Alla hjärtans dag",
+   "Öppettider och meny ute i god tid."
+  ],
+  [
+   "VÅR",
+   "Promenader",
+   "Fler går runt öarna när det blir varmare."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

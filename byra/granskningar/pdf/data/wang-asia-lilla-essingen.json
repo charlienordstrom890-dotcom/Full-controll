@@ -1,0 +1,84 @@
+{
+ "namn": "Wang Asia",
+ "kort": "Wang Asia",
+ "adress": "Essinge Brogata 5, Lilla Essingen",
+ "datum": "22 december 2026",
+ "rubrik": "Stänger ni 21 eller 21:30?",
+ "ingress": "En kort genomgång av hur Wang Asia syns på nätet i dag, fyra saker ni kan fixa själva och en plan för de närmaste månaderna.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en bra grund.",
+ "styrkor": [
+  [
+   "Bra betyg:",
+   "4,1 på Google (kontrollerat 22 december)."
+  ],
+  [
+   "Modern hemsida:",
+   "den är snabb att förstå och fungerar bra i mobilen."
+  ],
+  [
+   "Hela menyn med priser:",
+   "sushi, poké bowls och ramen står som text."
+  ],
+  [
+   "Ring och beställ:",
+   "knappen ringer rätt nummer direkt."
+  ]
+ ],
+ "fixar": [
+  [
+   "Samma tider överallt",
+   "Hemsidan säger 10:30–21:30 måndag till fredag, men Google visade 10:30–21 tisdagen den 22 december. En halvtimme kan betyda flera beställningar.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Länka till sociala medier",
+   "Hemsidan har ingen länk till Instagram eller Facebook (kontrollerat 22 december). Har ni ett konto är det värt att visa.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Lägg in fem nya bilder",
+   "Ett råd: ta bilder på maten, lokalen och skylten med mobilen och lägg upp dem på Google. Då vet gästen vad som väntar.",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Lägg in helgens tider på Google",
+   "Ett råd inför nyår och trettondagen: lägg in särskilda öppettider i Google-profilen, så att ingen går i onödan.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Det kan vi göra",
+   "Veckans rulle eller ramen på Google och Instagram, med bild och pris.",
+   "Löpande · det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att synas mer.",
+ "tidslinje": [
+  [
+   "NU TILL 6 JAN",
+   "Helgerna",
+   "Rätt tider på Google för nyår och trettondagen."
+  ],
+  [
+   "JANUARI",
+   "Vardag",
+   "Visa vad ni serverar varje vecka."
+  ],
+  [
+   "14 FEB",
+   "Alla hjärtans dag",
+   "Öppettider och meny ute i god tid."
+  ],
+  [
+   "VÅR",
+   "Promenader",
+   "Fler går runt öarna när det blir varmare."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

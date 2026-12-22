@@ -1,0 +1,84 @@
+{
+ "namn": "Pappas Deli",
+ "kort": "Pappas Deli",
+ "adress": "Primusgatan 79, Lilla Essingen",
+ "datum": "22 december 2026",
+ "rubrik": "Samma pizza har två priser.",
+ "ingress": "En kort genomgång av hur Pappas Deli syns på nätet i dag, fyra saker ni kan fixa själva och en plan för de närmaste månaderna.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en bra grund.",
+ "styrkor": [
+  [
+   "Meny med priser:",
+   "hela menyn går att läsa på hemsidan."
+  ],
+  [
+   "Beställ online:",
+   "knappen ligger högst upp på startsidan."
+  ],
+  [
+   "Ett fint läge:",
+   "ni berättar om kvarterskaféet vid vattnet."
+  ],
+  [
+   "Mat hela dagen:",
+   "frukost, lunch från elva och sedan pizza, pasta och sallader."
+  ]
+ ],
+ "fixar": [
+  [
+   "Samma pris överallt",
+   "Startsidan säger 159 kr för Hawaii och Kebabpizza, men menysidan säger 149 kr (kontrollerat 22 december). Bestäm vilket som gäller och rätta den andra sidan.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Rätta stavfelen i menyn",
+   "Menysidan skriver ruccola på flera sätt, till exempel \"roccula\" och \"ochruccola\" (kontrollerat 22 december).",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Svara på recensionerna",
+   "Ni har 3,5 på Google (kontrollerat 22 december). Ett råd: svara vänligt på de senaste och be alla gäster om ett omdöme, inte bara de nöjda.",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Lägg in helgens tider på Google",
+   "Ett råd inför nyår och trettondagen: lägg in särskilda öppettider i Google-profilen, så att ingen går i onödan.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Det kan vi göra",
+   "Frukost, lunch och pizza på Google varje vecka, med samma priser överallt.",
+   "Löpande · det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att synas mer.",
+ "tidslinje": [
+  [
+   "NU TILL 6 JAN",
+   "Helgerna",
+   "Rätt tider på Google för nyår och trettondagen."
+  ],
+  [
+   "JANUARI",
+   "Vardag",
+   "Visa vad ni serverar varje vecka."
+  ],
+  [
+   "14 FEB",
+   "Alla hjärtans dag",
+   "Öppettider och meny ute i god tid."
+  ],
+  [
+   "VÅR",
+   "Promenader",
+   "Fler går runt öarna när det blir varmare."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

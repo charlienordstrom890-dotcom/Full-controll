@@ -59,7 +59,6 @@ Charlie Nordström
 Fullt Hus · fullthusbyra.se
 ```
 **Aktuellt erbjudande:**
-- Till och med 20 december: gratis julfix (se `byra/erbjudande-julfix.md`).
 - Efter 20 december: fråga Charlie vilket erbjudande som gäller (förslag: gratis semlefix av Google-profilen inför fettisdagen 9 februari) och skriv in det här innan mejlen skapas.
 
 ## 5b. Instagram-DM och samtalsmanus (Charlie jobbar 08–17)

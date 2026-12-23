@@ -230,6 +230,24 @@ input[type=range] { width: 100%; accent-color: var(--accent); }
 .pay-grid span { color: var(--muted); font-size: 0.93rem; }
 @media (max-width: 760px) { .pay-grid { grid-template-columns: 1fr; } }
 
+/* Prisjämförelse */
+.cmp { width: 100%; border-collapse: separate; border-spacing: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; }
+.cmp th, .cmp td { text-align: left; padding: 16px 18px; border-top: 1px solid var(--line); vertical-align: top; font-size: .96rem; }
+.cmp thead th { border-top: 0; font: 600 .75rem var(--mono); color: var(--muted); text-transform: uppercase; letter-spacing: .05em; }
+.cmp tbody th { font-weight: 600; width: 27%; }
+.cmp .kr { white-space: nowrap; font: 700 1.2rem var(--display); font-variant-numeric: tabular-nums; }
+.cmp .us th, .cmp .us td { background: var(--accent-soft); }
+.cmp .us .kr { font-size: 1.6rem; color: var(--accent); }
+.cmp small { display: block; color: var(--muted); font: 400 .85rem/1.4 var(--body); white-space: normal; }
+@media (max-width: 760px) {
+  .cmp, .cmp tbody, .cmp tr, .cmp th, .cmp td { display: block; width: auto; }
+  .cmp thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .cmp tbody th { width: auto; padding: 16px 18px 2px; }
+  .cmp td { border-top: 0; padding: 2px 18px; }
+  .cmp td:last-child { padding-bottom: 16px; }
+  .cmp td[data-l]::before { content: attr(data-l) ": "; color: var(--muted); }
+}
+
 /* Recensioner / pilot */
 .reviews { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
 @media (max-width: 920px) { .reviews { grid-template-columns: 1fr; } }
@@ -361,9 +379,10 @@ footer.site .wrap { display: flex; flex-wrap: wrap; justify-content: space-betwe
         <p class="lead">Nästan alla nya gäster tittar på er Google-profil innan de kommer. Vi ser till att den, och era sociala medier, visar hur bra ni faktiskt är. Varje vecka, utan att ni behöver lämna köket.</p>
         <div class="hero-cta">
           <a class="btn btn-primary" href="#granskning">Få en gratis granskning</a>
-          <a class="btn btn-ghost" id="hero-second" href="#kalkyl">Räkna på om det lönar sig</a>
+          <a class="btn btn-ghost" href="#jamfor">Jämför våra priser</a>
         </div>
         <ul class="trust" aria-label="Våra löften">
+          <li>Från 1 195 kr i månaden</li>
           <li>Ingen bindningstid</li>
           <li>Inga lösenord</li>
           <li>Ni godkänner allt</li>
@@ -393,7 +412,7 @@ footer.site .wrap { display: flex; flex-wrap: wrap; justify-content: space-betwe
               <div class="row"><b data-after="86 bilder" data-before="4 bilder">86 bilder</b><span class="note" data-after="· senaste i går" data-before="· senaste 2021">· senaste i går</span></div>
               <div class="post">
                 <span class="meta" data-after="Nytt inlägg · 2 dagar sedan" data-before="Senaste inlägg · för 3 år sedan">Nytt inlägg · 2 dagar sedan</span>
-                <span data-after="Lussebullar till lucia! Förbeställ senast 11 dec." data-before="Vi har öppet i sommar!">Lussebullar till lucia! Förbeställ senast 11 dec.</span>
+                <span data-after="Semlor till fettisdagen! Förbeställ senast 7 feb." data-before="Vi har öppet i sommar!">Semlor till fettisdagen! Förbeställ senast 7 feb.</span>
               </div>
               <div class="review">
                 <span><span class="stars" aria-hidden="true">★★★☆☆</span> ”Goda bullar men lång kö i lördags.”</span>
@@ -403,36 +422,6 @@ footer.site .wrap { display: flex; flex-wrap: wrap; justify-content: space-betwe
           </div>
         </div>
         <p class="cap">Exempel på ett påhittat kafé. Tryck på Före och Efter för att se skillnaden.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Gratis julfix -->
-  <section class="block band" id="julfix" aria-labelledby="julfix-h" hidden>
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Gratis julfix · fem platser före 20 december</p>
-        <h2 id="julfix-h">Vi fixar er Google-profil inför jul. Gratis.</h2>
-        <p class="lead">Ni behöver inte bestämma er för något först. Vi gör jobbet, ni ser resultatet, sedan väljer ni.</p>
-      </div>
-      <div class="pilot" style="color:var(--ink)">
-        <div class="pilot-main">
-          <h3>Det här gör vi</h3>
-          <ul>
-            <li>Lägger in era jul- och nyårstider så att ingen står vid stängd dörr</li>
-            <li>Skriver ett julinlägg om det ni vill sälja: julbord, lussebullar, presentkort</li>
-            <li>Laddar upp högst tio bilder som ni skickar oss</li>
-            <li>Svarar på era senaste recensioner i er ton</li>
-            <li>Ni godkänner allt innan det syns, och ni bjuder in oss som ansvarig, så vi behöver aldrig ert lösenord</li>
-          </ul>
-          <div style="display:flex;flex-wrap:wrap;gap:10px;justify-self:start"><a class="btn btn-primary" href="#granskning">Ta en av platserna</a><a class="btn btn-ghost" href="tel:+46767024491">Ring 076-702 44 91</a></div>
-        </div>
-        <div class="pilot-side">
-          <span class="eyebrow">Julfix</span>
-          <p class="price">0 kr</p>
-          <p class="note">Gillar ni resultatet fortsätter vi med Synas för grundarpriset 1 195 kr i månaden exkl. moms, utan bindningstid. Annars har ni fått det gratis.</p>
-          <div class="seats" aria-label="Fem platser"><i></i><i></i><i></i><i></i><i></i></div>
-        </div>
       </div>
     </div>
   </section>
@@ -561,12 +550,12 @@ footer.site .wrap { display: flex; flex-wrap: wrap; justify-content: space-betwe
       </div>
       <div class="cal" role="table" aria-label="Exempel på innehållskalender för januari">
         <div class="cal-head" role="row"><span role="columnheader">Januari</span><span role="columnheader">Kafé Exempel</span></div>
-        <div class="cal-row" role="row"><span class="cal-date" role="cell">Mån 5/1</span><span class="chip g" role="cell">Google</span><div class="cal-text" role="cell"><b>Veckans soppa och nybakat bröd, 115 kr</b><small>Inlägg med knappen "Ring" och nytagen bild</small></div></div>
-        <div class="cal-row" role="row"><span class="cal-date" role="cell">Ons 7/1</span><span class="chip r" role="cell">Reels</span><div class="cal-text" role="cell"><b>"Klockan 06:10 i vårt bageri"</b><small>20 sekunder, filmas med mobil vid ugnen. Manus ingår</small></div></div>
-        <div class="cal-row" role="row"><span class="cal-date" role="cell">Fre 9/1</span><span class="chip" role="cell">Instagram</span><div class="cal-text" role="cell"><b>Stämpelkort för lunch: var tionde lunch bjuder vi på</b><small>Karusell med tre bilder och en bildtext för kontorsgäster</small></div></div>
-        <div class="cal-row" role="row"><span class="cal-date" role="cell">Tis 13/1</span><span class="chip" role="cell">Recensioner</span><div class="cal-text" role="cell"><b>Svar på alla nya Google-recensioner</b><small>Personliga svar, även på den om kön i lördags</small></div></div>
-        <div class="cal-row" role="row"><span class="cal-date" role="cell">Tor 15/1</span><span class="chip" role="cell">Nyhetsbrev</span><div class="cal-text" role="cell"><b>Förbeställ semlor till fettisdagen</b><small>Tre ämnesrader att välja mellan</small></div></div>
-        <div class="cal-row" role="row"><span class="cal-date" role="cell">Mån 2/2</span><span class="chip" role="cell">Rapport</span><div class="cal-text" role="cell"><b>Januari i siffror</b><small>Visningar, vägbeskrivningar och samtal via Google, räckvidd och nästa månads fokus</small></div></div>
+        <div class="cal-row" role="row"><span class="cal-date" role="cell">Mån 4/1</span><span class="chip g" role="cell">Google</span><div class="cal-text" role="cell"><b>Veckans soppa och nybakat bröd, 115 kr</b><small>Inlägg med knappen "Ring" och nytagen bild</small></div></div>
+        <div class="cal-row" role="row"><span class="cal-date" role="cell">Tor 7/1</span><span class="chip r" role="cell">Reels</span><div class="cal-text" role="cell"><b>"Klockan 06:10 i vårt bageri"</b><small>20 sekunder, filmas med mobil vid ugnen. Manus ingår</small></div></div>
+        <div class="cal-row" role="row"><span class="cal-date" role="cell">Fre 8/1</span><span class="chip" role="cell">Instagram</span><div class="cal-text" role="cell"><b>Stämpelkort för lunch: var tionde lunch bjuder vi på</b><small>Karusell med tre bilder och en bildtext för kontorsgäster</small></div></div>
+        <div class="cal-row" role="row"><span class="cal-date" role="cell">Tis 12/1</span><span class="chip" role="cell">Recensioner</span><div class="cal-text" role="cell"><b>Svar på alla nya Google-recensioner</b><small>Personliga svar, även på den om kön i lördags</small></div></div>
+        <div class="cal-row" role="row"><span class="cal-date" role="cell">Tor 14/1</span><span class="chip" role="cell">Nyhetsbrev</span><div class="cal-text" role="cell"><b>Förbeställ semlor till fettisdagen</b><small>Tre ämnesrader att välja mellan</small></div></div>
+        <div class="cal-row" role="row"><span class="cal-date" role="cell">Mån 1/2</span><span class="chip" role="cell">Rapport</span><div class="cal-text" role="cell"><b>Januari i siffror</b><small>Visningar, vägbeskrivningar och samtal via Google, räckvidd och nästa månads fokus</small></div></div>
       </div>
     </div>
   </section>
@@ -634,7 +623,8 @@ footer.site .wrap { display: flex; flex-wrap: wrap; justify-content: space-betwe
           <p class="note"><s>1 495 kr</s> Grundarpris för de fem första kunderna, så länge ni är kvar.</p>
           <ul>
             <li>Google-profil: inlägg varje vecka och nya bilder</li>
-            <li>Svar på alla Google-recensioner</li>
+            <li>Svar på alla Google-recensioner, förslag inom två arbetsdagar</li>
+            <li>QR-skylt till kassan så att fler gäster lämnar en recension</li>
             <li>4 inlägg på Instagram och Facebook</li>
             <li>Månadsrapport</li>
           </ul>
@@ -673,13 +663,35 @@ footer.site .wrap { display: flex; flex-wrap: wrap; justify-content: space-betwe
     </div>
   </section>
 
+  <!-- Prisjämförelse. Källor och datum: byra/salj/prisjamforelse-2026-12-23.md. Kontrollera priserna var tredje månad. -->
+  <section class="block" id="jamfor" aria-labelledby="jamfor-h" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Jämför priser</p>
+        <h2 id="jamfor-h">Google och sociala medier. Ett lågt pris.</h2>
+        <p class="lead">Så här mycket tar andra svenska byråer i månaden, enligt deras egna hemsidor.</p>
+      </div>
+      <table class="cmp">
+        <thead><tr><th scope="col">Byrå</th><th scope="col">Pris per månad</th><th scope="col">Det här ingår</th><th scope="col">Bindningstid</th></tr></thead>
+        <tbody>
+          <tr class="us"><th scope="row">Fullt Hus, Synas</th><td class="kr">1 195 kr<small>Grundarpris för de fem första. Sedan 1 495 kr.</small></td><td>Google varje vecka, svar på recensioner, QR-skylt och 4 inlägg i månaden</td><td data-l="Bindningstid">Ingen</td></tr>
+          <tr><th scope="row">Restaurangbyrå, två tjänster var för sig</th><td class="kr">1 490 kr<small>495 kr för Google och 995 kr för sociala medier.</small></td><td>Google-profil, Facebook och Instagram. Antal inlägg står inte.</td><td data-l="Bindningstid">Står inte</td></tr>
+          <tr><th scope="row">Sociala medier-byrå i Stockholm</th><td class="kr">2 500 kr<small>Plus 1 500 kr i startkostnad.</small></td><td>3 inlägg i veckan. Google ingår inte i paketet.</td><td data-l="Bindningstid">3 månader</td></tr>
+          <tr><th scope="row">Webbyrå för småföretag</th><td class="kr">2 990 kr</td><td>4 inlägg i månaden. Google ingår inte i paketet.</td><td data-l="Bindningstid">Ingen</td></tr>
+          <tr><th scope="row">Filmbyrå för restauranger</th><td class="kr">7 500 kr</td><td>2 videor och 6 bilder i månaden, inspelning på plats en gång i kvartalet</td><td data-l="Bindningstid">3 månader</td></tr>
+        </tbody>
+      </table>
+      <p class="price-note">Priser från byråernas hemsidor den 23 december 2026. Våra priser är exkl. moms. Alla byråer skriver inte ut om momsen ingår. Paketen är olika stora, så jämför innehållet också. Behöver ni även hemsida och beställningssystem finns det byråer som säljer allt i ett paket från 1 495 kr. Det gör inte vi.</p>
+    </div>
+  </section>
+
   <!-- Recensioner / pilot -->
   <section class="block band" id="omdomen" aria-labelledby="omdome-h">
     <div class="wrap">
       <div class="section-head">
         <p class="eyebrow">Ny byrå, riktigt arbete</p>
         <h2 id="omdome-h">Vi är nya. Därför visar vi arbetet i stället för omdömen.</h2>
-        <p class="lead">Varje granskning görs för hand. Vi öppnar er Google-profil, hemsida och Instagram i mobilen, precis som en gäst, och kontrollerar varje fynd innan vi skickar det. De första kundomdömena kommer upp här så fort vi har dem, även de som inte är bara beröm.</p>
+        <p class="lead">Vi granskar med hjälp av AI: er Google-profil, hemsida och Instagram, så som en gäst ser dem i mobilen. Varje fynd kontrolleras innan ni får det. De första kundomdömena kommer upp här så fort vi har dem, även de som inte är bara beröm.</p>
       </div>
       <div class="numbers">
         <div><b>100+</b><span>ställen granskade sedan november</span></div>
@@ -794,6 +806,9 @@ footer.site .wrap { display: flex; flex-wrap: wrap; justify-content: space-betwe
         <details><summary>Hur fungerar garantin?</summary><p>Är ni inte nöjda efter första månaden säger ni till inom 30 dagar, så betalar ni ingenting för den månaden. Materialet vi har gjort får ni behålla.</p></details>
         <details><summary>Hur betalar vi?</summary><p>Med faktura varje månad i förskott, 30 dagar att betala, eller med kort där beloppet dras automatiskt via Stripe. Ingen startavgift och ingen bindningstid. Priserna är exkl. moms.</p></details>
         <details><summary>Behöver ni våra lösenord?</summary><p>Nej. Ni bjuder in oss som partner i Meta Business och som ansvarig i Google-profilen. Ni har kvar full kontroll och kan ta bort oss när ni vill.</p></details>
+        <details><summary>Använder ni AI?</summary><p>Ja, som hjälp när vi granskar och skriver. Det är en av anledningarna till att vi kan hålla låga priser. Ni godkänner alltid allt innan det syns.</p></details>
+        <details><summary>Hur fungerar QR-skylten?</summary><p>Ni får en färdig skylt att skriva ut och ställa vid kassan. Gästen skannar den och kommer direkt till er recensionssida på Google. Alla gäster får samma skylt, och vi lovar aldrig rabatt för en recension, eftersom Google inte tillåter det.</p></details>
+        <details><summary>Finns det billigare alternativ?</summary><p>Ja, om ni bara vill ha hjälp med Google. Det finns verktyg från 395 kr i månaden. Hos oss ingår även Instagram, Facebook och en person ni kan ringa.</p></details>
         <details><summary>Vem tar bilderna?</summary><p>Era egna bilder och korta mobilklipp blir bäst, eftersom gästerna vill se den riktiga maten. Vi skickar en enkel lista över vad som ska fotas.</p></details>
         <details><summary>Vi har serveringstillstånd. Får ni marknadsföra drinkarna?</summary><p>Vi följer alkohollagens regler för reklam. I praktiken fokuserar vi på maten och upplevelsen och nämner drycken sakligt.</p></details>
         <details><summary>Vem äger materialet?</summary><p>Ni. Bilder, texter och följare är era, även om ni slutar hos oss.</p></details>
@@ -870,12 +885,6 @@ var OMDOMEN = [];
     });
     box.hidden = false;
     document.getElementById('omdome-h').textContent = 'Det säger våra kunder.';
-  }
-
-  // Julfixen gäller till och med 20 december 2026. Därefter göms den och knapparna pekar om.
-  if (Date.now() > Date.UTC(2026, 11, 20, 23, 0, 0)) {
-    var jf = document.getElementById('julfix'); if (jf) jf.hidden = true;
-    var hs = document.getElementById('hero-second'); if (hs) { hs.textContent = 'Räkna på om det lönar sig'; hs.setAttribute('href', '#kalkyl'); }
   }
 
   // Fast knapp i mobilen: syns efter hjälten, göms vid formuläret.

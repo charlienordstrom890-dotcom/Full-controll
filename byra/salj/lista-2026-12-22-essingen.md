@@ -29,3 +29,11 @@ Länk: https://fullthusbyra.se/g/<slug>/
 - Essinge Wok (08-656 33 10): Qopla-sidan gav fel 500 hos oss, kan bero på vår uppkoppling.
 - Essinge Kiosk & Grill: kiosk.
 - Permanent stängda: Miss Goa, Bobs Kök.
+
+## Mejlutkast skapade 23 december (12 st, inget skickat)
+Essingen: Rosa Drömmar, Essinge Tapas, Pesso, Pappas Deli, Lillan på Lillan.
+Från 21 december: Hang Chow, Mormors Pastabageri, KJ's Cookies, Novum Kitchen, Smista Bistro, Vretastugan, Tingstorget Bageri.
+- Donis Trattoria: inget mejl. Knapparna går nu till Qopla och telefon, huvudfyndet stämmer inte längre.
+- Sundby Gård: inget mejl. Cafémenyn visar rätter och priser som text, huvudfyndet stämmer inte. Stängt 23 dec–11 jan.
+- Övriga 13 på Essingen: ingen e-postadress hittad på hemsidorna (eller ingen hemsida), ringlistan gäller. Bread & Buns och Bonne Femme är redan kontaktade.
+- Erbjudande i mejlen: Synas från 1 195 kr i månaden, samma som på hemsidan.

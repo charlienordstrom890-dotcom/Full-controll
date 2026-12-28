@@ -1,0 +1,84 @@
+{
+ "namn": "P2 Kök",
+ "kort": "P2 Kök",
+ "adress": "Vendevägen 85A, Danderyd",
+ "datum": "28 december 2026",
+ "rubrik": "Gör det lätt att beställa igen.",
+ "ingress": "En kort genomgång av hur P2 Kök syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Familjeföretag:",
+   "buffé i Sverige i 20 år, står det på Om oss."
+  ],
+  [
+   "Två kök i ett:",
+   "husmanskost och asiatiskt i samma buffé."
+  ],
+  [
+   "Allt ingår:",
+   "sallad, bröd, kaffe, kakor och glass för 145 kr."
+  ],
+  [
+   "Menyn som text:",
+   "veckans rätter dag för dag."
+  ]
+ ],
+ "fixar": [
+  [
+   "Formuläret fungerar inte",
+   "På Catering står 'This form is currently undergoing maintenance. Please try again later.' (kontrollerat 28 december). Byt tills vidare till telefon och mejl.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Kontakt på startsidan",
+   "Startsidan ber företag kontakta er 'via mail eller telefon' men visar varken nummer eller adress till mejlen (kontrollerat 28 december). Skriv ut båda.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Öppettider längst fram",
+   "Tiden mån-fre 09-14 står på Kontakta oss men inte på startsidan (kontrollerat 28 december). Lägg tid och pris överst.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Pris för catering",
+   "Cateringsidan säger 'minst 24 timmar innan' men har inga priser eller exempel (kontrollerat 28 december). Skriv pris per portion och minsta antal.",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Fler företagsluncher",
+   "Vi kan göra en enkel beställningssida och ett utskick till företagen runt Mörby.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Lunchleverans till kontoren i Mörby."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semla till lunchbuffén."
+  ],
+  [
+   "MARS–APRIL",
+   "Påsk",
+   "Påskrätter i buffén veckan före."
+  ],
+  [
+   "VÅR",
+   "Student",
+   "Catering till studentfesten."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

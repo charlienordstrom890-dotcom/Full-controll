@@ -1,0 +1,84 @@
+{
+ "namn": "Slingerbulten",
+ "kort": "Slingerbulten",
+ "adress": "Stora Nygatan 24, Stockholm",
+ "datum": "28 december 2026",
+ "rubrik": "Gör menyn lätt att hitta.",
+ "ingress": "En kort genomgång av hur Slingerbulten syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari, februari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Allt i lunchen:",
+   "sallad, bröd, lingonjuice och kaffe/te ingår."
+  ],
+  [
+   "Husmanskost:",
+   "köttbullar och stekt strömming hela veckan."
+  ],
+  [
+   "Tydliga priser:",
+   "lunch från 155 kr och pris på varje rätt i menyn."
+  ],
+  [
+   "Lätt att boka:",
+   "bokning på sidan och tydliga tider under Contact."
+  ]
+ ],
+ "fixar": [
+  [
+   "Menyn som text",
+   "Menu-sidan visar menyn som en bild, utan text (kontrollerat 28 december). Skriv rätter och priser, så att Google kan läsa dem.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Lunchmenyn till 18 januari",
+   "Lunchen är tillbaka 18 januari, men rubriken 'LUNCH v.' saknar vecka (kontrollerat 28 december). Fyll i den innan ni öppnar.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Vegetariska rätten",
+   "Raden 'Vegetarisk:' på lunchsidan är tom (kontrollerat 28 december). Fyll i den inför 18 januari, eller ta bort raden.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Öppettider på förstasidan",
+   "Startsidan har adress men inga öppettider, de finns under Contact (kontrollerat 28 december). Lägg dem även först.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Lunch som syns varje vecka",
+   "En fast rutin för veckans lunch på sidan, Google och Instagram, med bilder på maten.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Lunchen är tillbaka 18 januari."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semla efter lunchen."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffla och påsk",
+   "Våfflor och påsklunch i Gamla stan."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Sommar",
+   "Husmanskost till besökare, på engelska."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

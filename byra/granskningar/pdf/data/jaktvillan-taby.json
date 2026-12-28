@@ -1,0 +1,84 @@
+{
+ "namn": "Jaktvillan",
+ "kort": "Jaktvillan",
+ "adress": "Leverantörsvägen 9, Täby",
+ "datum": "28 december 2026",
+ "rubrik": "Byt ut den gamla lunchmenyn.",
+ "ingress": "En kort genomgång av hur Jaktvillan syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Bred catering:",
+   "bufféer, smörgåstårtor och landgångar från 20 personer."
+  ],
+  [
+   "Tydliga lunchtider:",
+   "vardagar 10-14 står på startsidan."
+  ],
+  [
+   "Tydliga priser:",
+   "studentbuffé från 325 kr per person, minst 20 personer."
+  ],
+  [
+   "Mer än lunch:",
+   "konferens, begravningsservering och hyrgods."
+  ]
+ ],
+ "fixar": [
+  [
+   "Gammal lunchmeny",
+   "Sidan Lunchcatering visar 'Bond omelette Gäller 12-18 maj' och rätter för 12-18 maj (kontrollerat 28 december). Byt meny eller ta bort den gamla.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Veckans lunch är tom",
+   "Sidan Veckans Lunch visar ingen meny, och utskriften för vecka 53 har pris 150 kr men inga rätter (kontrollerat 28 december). Skriv rätterna eller att lunchen har paus.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Tom Helgmeny-sida",
+   "Länken Helgmeny i lunchmenyn öppnar en sida med bara rubriken och en liten filknapp (kontrollerat 28 december). Fyll den eller ta bort länken.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Studentmenyn som text",
+   "Student erbjudande öppnar en PDF som bara är en bild (kontrollerat 28 december). Google kan inte läsa rätterna eller priset 325 kr. Skriv dem på sidan.",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Lunch som syns",
+   "Vi kan sätta en enkel rutin för veckomenyn och lyfta catering för student och företag inför våren.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Lunch och konferens för företagen."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semlor till lunchen och catering."
+  ],
+  [
+   "MARS–APRIL",
+   "Påsk",
+   "Påskbuffé, beställning senast veckan före."
+  ],
+  [
+   "VÅR",
+   "Student",
+   "Studentcatering bokas tidigt."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

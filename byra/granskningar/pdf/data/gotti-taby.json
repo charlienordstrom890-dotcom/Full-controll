@@ -1,0 +1,84 @@
+{
+ "namn": "Gotti",
+ "kort": "Gotti",
+ "adress": "Hantverkarvägen 1, Täby",
+ "datum": "28 december 2026",
+ "rubrik": "Få knapparna att fungera.",
+ "ingress": "En kort genomgång av hur Gotti syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Menyn som text:",
+   "veckans rätter dag för dag direkt på startsidan."
+  ],
+  [
+   "Mycket ingår:",
+   "salladsbuffé, måltidsdryck och kaffe."
+  ],
+  [
+   "Tydliga priser:",
+   "150 kr, pensionär 135 kr och barn 90 kr."
+  ],
+  [
+   "Även helger:",
+   "buffé lördag och söndag 11-16."
+  ]
+ ],
+ "fixar": [
+  [
+   "Döda knappar",
+   "'Dagens meny' och 'Om oss' överst är länkar till '#', inget händer vid klick (kontrollerat 28 december). Länka till menyn och en kort text om er.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Döda ikoner",
+   "Ikonerna för Facebook, Instagram, LinkedIn och X går ingenstans (kontrollerat 28 december). Länka era konton eller ta bort ikonerna.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Två telefonnummer",
+   "Hemsidan säger 073-642 60 62 men Google-kortet visar 08-756 31 25 (kontrollerat 28 december). Välj ett huvudnummer och skriv samma på båda.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Stavfel i menyn",
+   "Menyn har 'Bouef', 'doft avv rödvin' och 'ost och skicka' i stället för skinka (kontrollerat 28 december). Rätta i veckans mall.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Fler lunchgäster",
+   "Vi kan bygga en veckorutin för meny och inlägg så att företagen i Arninge hittar buffén.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Lunchbuffén för företagen i Arninge."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semla till kaffet efter lunchen."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffeldag, påsk",
+   "Våfflor 25 mars, påskbuffé."
+  ],
+  [
+   "VÅR",
+   "Student",
+   "Catering till studentfesten."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

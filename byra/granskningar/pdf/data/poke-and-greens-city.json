@@ -1,0 +1,84 @@
+{
+ "namn": "Poke and Greens",
+ "kort": "Poke and Greens",
+ "adress": "Kungsbron 21, Stockholm",
+ "datum": "28 december 2026",
+ "rubrik": "Gör det lätt att beställa.",
+ "ingress": "En kort genomgång av hur Poke and Greens syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari, februari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Tydliga priser:",
+   "minibowl 89 kr och regular 125 kr."
+  ],
+  [
+   "Frukost:",
+   "paket för 74 och 119 kr till kontoret eller på stan."
+  ],
+  [
+   "Catering:",
+   "företagslunch och catering till möten och event."
+  ],
+  [
+   "Val för fler:",
+   "flera rätter har ett veganskt alternativ."
+  ]
+ ],
+ "fixar": [
+  [
+   "Bokningssidan",
+   "Sidan 'Reservar ahora' säger 'This page is still in progress' (kontrollerat 28 december). Ta bort länken i menyn tills bokningen fungerar.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Riktigt telefonnummer",
+   "Sidfoten visar +46 123 456 78 90 (kontrollerat 28 december). Byt till ert nummer eller ta bort raden, och lägg samma nummer på Google.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Länka ikonerna",
+   "Ikonerna för Facebook, X och Instagram går inte att klicka, de saknar länk (kontrollerat 28 december).",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Menyn som text",
+   "Knappen 'Meny bowls' öppnar en PDF på cirka 25 MB (kontrollerat 28 december). Skriv rätter och priser direkt på sidan.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Sälj mer lunch till kontor",
+   "En enkel beställningssida för företag med paket, priser och sista tid att beställa, plus inlägg på Google.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Kontorslunch när alla är tillbaka."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Catering med något sött till kontoret."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffla och påsk",
+   "Vårbowls och påsklunch för företag."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Sommar",
+   "Take away och bowls att ta med ut."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

@@ -1,0 +1,84 @@
+{
+ "namn": "Dr Mat",
+ "kort": "Dr Mat",
+ "adress": "Tegnérgatan 5, Stockholm",
+ "datum": "28 december 2026",
+ "rubrik": "Samla allt på en adress.",
+ "ingress": "En kort genomgång av hur Dr Mat syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari, februari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Tydlig meny:",
+   "rätter som text med pris, lax 190 kr."
+  ],
+  [
+   "Från grunden:",
+   "all mat lagas i eget kök."
+  ],
+  [
+   "Lite extra:",
+   "hälsoshot till alla som köper lunch."
+  ],
+  [
+   "Fler sätt att köpa:",
+   "på plats, förbeställning, catering och matlådor."
+  ]
+ ],
+ "fixar": [
+  [
+   "En e-postadress",
+   "Sidfoten säger info@drmat.se, men företag och catering hänvisas till @doktormat.se (kontrollerat 28 december). Byt till en.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Hela meningen",
+   "Startsidan säger 'förbeställ i.' och slutar där (kontrollerat 28 december). Skriv var man förbeställer.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Rätta två rader",
+   "Startsidan har 'La enkelt på faktura' och 'Sammarbetspartners' (kontrollerat 28 december). Rätta båda.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Cateringpris med moms",
+   "Cateringsidan säger att priserna är utan moms (kontrollerat 28 december). Privatpersoner ska se pris med moms.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Fler företagskunder",
+   "En företagssida med lunchpaket och priser, plus inlägg på Google och Instagram varje vecka.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Nystart: lunch och matlådor på jobbet."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Något sött till fikat för företag."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffla och påsk",
+   "Påskbuffé som catering."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Sommar",
+   "Sommarbuffé och picknickpåsar."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

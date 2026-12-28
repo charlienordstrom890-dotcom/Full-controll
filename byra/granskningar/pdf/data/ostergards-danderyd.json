@@ -1,0 +1,84 @@
+{
+ "namn": "Östergårds",
+ "kort": "Östergårds",
+ "adress": "Danderydsvägen 144, Danderyd",
+ "datum": "28 december 2026",
+ "rubrik": "Byt ut höstkampanjen.",
+ "ingress": "En kort genomgång av hur Östergårds syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Unik miljö:",
+   "1700-talsgård med lada, park och festsal."
+  ],
+  [
+   "Lagat från grunden:",
+   "egna kockar och säsongens råvaror."
+  ],
+  [
+   "Tydlig lunchpaus:",
+   "sidan säger att lunchen är tillbaka 11 januari."
+  ],
+  [
+   "Lätt att ta sig dit:",
+   "gratis parkering och buss från Mörby."
+  ]
+ ],
+ "fixar": [
+  [
+   "Gammal höstkampanj",
+   "Startsidan visar 'Höstkampanj curling & middag, oktober - november' (kontrollerat 28 december). Ta bort den eller byt till en för vintern.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Julbord i sidtitlarna",
+   "Sidorna för fest, bröllop och mottagning har titeln 'Julbord Danderyd 2026' (kontrollerat 28 december). Google visar ofta titeln. Ge varje sida en egen.",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Priser utan moms",
+   "Middag visar '531 kr ex moms/kuvert' (kontrollerat 28 december). Privatpersoner ska se pris inklusive moms, så skriv båda.",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Visa vad lunchen kostar",
+   "Lunchsidan säger att ni öppnar 11 januari men visar varken pris eller exempelrätter (kontrollerat 28 december). Lägg till båda.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Fyll lunchen igen",
+   "Vi kan planera omstarten den 11 januari med inlägg, Google och utskick till företagen nära.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "11 JANUARI",
+   "Lunchstart",
+   "Berätta att lunchen är tillbaka."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semlor till lunch och konferensfika."
+  ],
+  [
+   "MARS–APRIL",
+   "Påsk",
+   "Påsklunch och catering."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Fest",
+   "Bröllop, student och sommarfest."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

@@ -1,0 +1,84 @@
+{
+ "namn": "La Choupette",
+ "kort": "La Choupette",
+ "adress": "Svärdvägen 23, Danderyd",
+ "datum": "28 december 2026",
+ "rubrik": "Gör lunchtiderna tydliga.",
+ "ingress": "En kort genomgång av hur La Choupette syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Menyn som text:",
+   "rätter och priser går att läsa direkt i mobilen."
+  ],
+  [
+   "Mycket ingår:",
+   "bröd, salladsbuffé, vatten, kaffe och kaka."
+  ],
+  [
+   "Egen berättelse:",
+   "grundat av en familj med flera generationers matlagning."
+  ],
+  [
+   "Plats för sällskap:",
+   "avskild matsal för upp till 50 gäster."
+  ]
+ ],
+ "fixar": [
+  [
+   "Olika lunchtider",
+   "Överst står helgfria vardagar 11-14, längre ned att fredagar har 11-15 (kontrollerat 28 december). Skriv samma tid på båda ställena.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Två fredagar",
+   "Lunchmenyn har 'FREDAG' två gånger med olika rätter, och kalv tri tip kostar 185 kr i den ena och 180 kr i den andra (kontrollerat 28 december).",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Sommarmeny på vintern",
+   "Cateringsidan visar 'Sommarens läckerheter' och 'Sommarbuffé' med stavfelet 'stundent' (kontrollerat 28 december). Byt till vintermeny.",
+   "Gratis · 25 min",
+   true
+  ],
+  [
+   "När öppnar lunchen igen?",
+   "Lunchsidan visar 'Lunch v. 2' men inget datum (kontrollerat 28 december). Skriv 'från 11 januari', så vet gästen vad som gäller.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Fler lunchgäster",
+   "Vi kan sätta en veckorutin för lunchmenyn på hemsidan, Google och sociala medier.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Lunchen tillbaka, tipsa företagen."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semla till kaffet efter lunchen."
+  ],
+  [
+   "MARS–APRIL",
+   "Påsk",
+   "Påsklunch och catering."
+  ],
+  [
+   "VÅR",
+   "Fest",
+   "Student och bröllop i matsalen."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

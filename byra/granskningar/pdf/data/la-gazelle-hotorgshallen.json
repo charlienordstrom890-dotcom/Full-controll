@@ -1,0 +1,84 @@
+{
+ "namn": "La Gazelle",
+ "kort": "La Gazelle",
+ "adress": "Hötorgshallen 40, Stockholm",
+ "datum": "28 december 2026",
+ "rubrik": "Säg när ni har öppet.",
+ "ingress": "En kort genomgång av hur La Gazelle syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari, februari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Eget sätt:",
+   "nordafrikanska smaker mitt i Hötorgshallen."
+  ],
+  [
+   "Stort utbud:",
+   "många varmrätter, sallader och röror."
+  ],
+  [
+   "Kött och korv:",
+   "egen disk med merguez, lamm och färs."
+  ],
+  [
+   "Catering:",
+   "välj rätter och pris från 80 till 200 kr per person."
+  ]
+ ],
+ "fixar": [
+  [
+   "Skriv öppettiderna",
+   "Varken startsidan, Meny eller Kontakt har några öppettider (kontrollerat 28 december). Skriv dem överst, och samma på Google.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Samma telefonnummer",
+   "Hemsidan har 08-21 24 55, Google-kortet 076-291 26 12 (kontrollerat 28 december). Visa vilket nummer gästen ska ringa.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Postnumret",
+   "Sidfoten säger 111 11 Stockholm, Google 111 57 (kontrollerat 28 december). Rätta till samma överallt.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "En e-postadress",
+   "Sidfoten har info@, Kontakt-sidan kontakt@lagazelle.se (kontrollerat 28 december). Välj en.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Ny, enkel hemsida",
+   "En sida för mobilen med öppettider, dagens lunch, catering med priser och vägen till disken.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Lunchlåda till jobbet på Hötorget."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Catering med något sött till kontoret."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffla och påsk",
+   "Påskbordet med lamm och meze."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Sommar",
+   "Grillkorv och sallader att ta med."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

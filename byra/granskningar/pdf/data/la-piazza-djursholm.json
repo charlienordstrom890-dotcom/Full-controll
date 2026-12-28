@@ -1,0 +1,84 @@
+{
+ "namn": "La Piazza",
+ "kort": "La Piazza",
+ "adress": "Vendevägen 16, Djursholm",
+ "datum": "28 december 2026",
+ "rubrik": "Visa lunchmenyn på er sida.",
+ "ingress": "En kort genomgång av hur La Piazza syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Tre luncher:",
+   "kött, fisk och pasta, med bröd, kaffe och sötsak."
+  ],
+  [
+   "Hantverk:",
+   "vedeldad ugn och deg som kalljäser i 48 timmar."
+  ],
+  [
+   "Bra bilder:",
+   "maten och rummet syns direkt på sidan."
+  ],
+  [
+   "Catering med pris:",
+   "375 kr per person, minst 10 personer."
+  ]
+ ],
+ "fixar": [
+  [
+   "Lunchmenyn bakom Facebook",
+   "Texten säger 'Se veckans lunchmeny nedan' men knappen går till Facebook, där jag möttes av inloggning (kontrollerat 28 december). Skriv menyn på sidan.",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Gammal semestertext",
+   "Längst ned står 'Semester stängt 20 juli - 2 agusti, öppnar igen 3 augusti' (kontrollerat 28 december). Ta bort den.",
+   "Gratis · 2 min",
+   true
+  ],
+  [
+   "'basilika test' i menyn",
+   "På à la carte står 'Skinka, mozzarella, champinjoner, basilika test' under Capricciosa (kontrollerat 28 december). Ta bort 'test'.",
+   "Gratis · 2 min",
+   true
+  ],
+  [
+   "Stavfel",
+   "'20+ års erfarnhet' på startsidan, 'Margherita de lux' och 'frittered grönkäl' i menyn (kontrollerat 28 december). Rätta dem i samma veva.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Fler lunchgäster",
+   "Vi kan lägga upp lunchen som text varje vecka och spegla den på Google och sociala medier.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Lunchen synlig för företag i Djursholm."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semla som dolce till lunchen."
+  ],
+  [
+   "MARS–APRIL",
+   "Påsk",
+   "Påskmeny och catering."
+  ],
+  [
+   "VÅR",
+   "Fest",
+   "Student och sällskap i separat rum."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

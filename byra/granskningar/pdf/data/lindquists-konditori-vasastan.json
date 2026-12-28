@@ -1,0 +1,84 @@
+{
+ "namn": "Lindquists Konditori",
+ "kort": "Lindquists Konditori",
+ "adress": "Odengatan 27, Stockholm",
+ "datum": "28 december 2026",
+ "rubrik": "Ge en tid att lita på.",
+ "ingress": "En kort genomgång av hur Lindquists Konditori syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari, februari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Stort sortiment:",
+   "tårtor, bröd, smörgåstårtor och sallader."
+  ],
+  [
+   "Beställ online:",
+   "tårtor med leverans i Stockholm."
+  ],
+  [
+   "Företag:",
+   "fika och lunch mot faktura en gång i månaden."
+  ],
+  [
+   "Hela dagen:",
+   "frukost och lunch med veganska alternativ."
+  ]
+ ],
+ "fixar": [
+  [
+   "Samma helgtider",
+   "Vid kaféet står lördag–söndag 09:30, längst ned 09:00 (kontrollerat 28 december). Välj rätt tid, även på Google.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Telefonlänken",
+   "En telefonlänk går till +46 084115955, med en nolla för mycket (kontrollerat 28 december). Rätt är +46 8 411 59 55.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Engelska raden överst",
+   "Överst står 'Our Store is here!' (kontrollerat 28 december). Stäng av raden eller skriv något ni vill säga.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Städa butiken",
+   "Butiken visar kategorin 'Halloween dekoration' i december (kontrollerat 28 december). Dölj den till hösten.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Sälj säsongen i tid",
+   "En plan för semlor, påsk och student med sidor, bilder och inlägg på Google.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Frukost och lunchsallader på Odengatan."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semlor att förbeställa till jobbet."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffla och påsk",
+   "Påskbakverk och våffla till fikat."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Sommar",
+   "Studenttårtor med leverans."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

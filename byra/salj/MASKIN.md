@@ -86,3 +86,4 @@ Kort lista: hur många granskade, hur många strukna och varför, och **ringlist
 - 2026-12-16: storkörning på Charlies begäran ("100 företag"), 10 områden, ~95 kandidater, 63 granskade + publicerade + Gmail-utkast, 5 strukna efter egen kontroll (Blåbär, Matildas, Lövhagen, Kaman, Sempre). Utskick spritt över 16–18 dec, se ikvall-2026-12-16.md.
 - 2026-12-21: vecka 4 (Kungsholmen + Huddinge/Flemingsberg/Tumba), 11 granskade, 9 publicerade, 2 strukna, 2 fixar rättade. Inga mejlutkast: väntar på Charlies beslut om erbjudande efter 20 dec. Förslag: skicka 4 januari.
 - 2026-12-22: extra körning på Charlies begäran, Lilla och Stora Essingen, 18 granskade och publicerade (17 nya). Ringtider i kalendern, inga mejlutkast.
+- 2026-12-28: vecka 5 (Gamla stan/Norrmalm + Täby/Danderyd/Vallentuna), 16 granskade, 15 publicerade, 1 struken (Agaton), 5 rättade. Inga mejlutkast och ingen kalenderuppföljning: väntar på Charlies beslut om erbjudande. Nästa: vecka 6.

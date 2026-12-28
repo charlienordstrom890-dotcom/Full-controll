@@ -1,0 +1,84 @@
+{
+ "namn": "Wester och Wester (Trimbles matsal)",
+ "kort": "Wester och Wester",
+ "adress": "Rinkebyvägen 17, Danderyd",
+ "datum": "28 december 2026",
+ "rubrik": "Visa priserna med moms.",
+ "ingress": "En kort genomgång av hur Wester och Wester syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Personlig historia:",
+   "två bröder berättar hur de tog över matsalen."
+  ],
+  [
+   "Menyn som text:",
+   "veckans lunch med tre rätter och allergimärkning."
+  ],
+  [
+   "Tydligt lunchpris:",
+   "125 kr med sallad, bröd, dryck och kaffe."
+  ],
+  [
+   "Rik catering:",
+   "frukost, kallskuret och fem sorters buffé med priser."
+  ]
+ ],
+ "fixar": [
+  [
+   "Priser utan moms",
+   "Catering säger 'priserna inte inkluderar 12% moms' och riktar sig även till privatpersoner (kontrollerat 28 december). Visa pris inklusive moms för dem.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Adress på Hitta oss",
+   "Hitta oss har en karta men ingen adress eller tid i text (kontrollerat 28 december). Skriv Rinkebyvägen 17 och lunchtiden 10.30-13.30.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Tre namn på samma ställe",
+   "Ni heter Wester och Wester, W&W Kök och Trimbles matsal på sidan (kontrollerat 28 december). Förklara överst hur de hänger ihop.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Fel i Om oss",
+   "Det står 'Vi skiljer oss inte bra åt i vår matlagning utan också' (kontrollerat 28 december). Det ska vara 'inte bara åt'.",
+   "Gratis · 2 min",
+   true
+  ],
+  [
+   "Fler beställningar",
+   "Vi kan göra en tydlig cateringsida för företag och privat, och synas på Google i Danderyd.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Frukost och lunch till kickoffen."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semlor att förbeställa till kontoret."
+  ],
+  [
+   "MARS–APRIL",
+   "Påsk",
+   "Påskbuffé att hämta."
+  ],
+  [
+   "VÅR",
+   "Student",
+   "Buffé till studentfesten."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

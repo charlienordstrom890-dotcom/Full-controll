@@ -1,0 +1,84 @@
+{
+ "namn": "Bistro Tartine",
+ "kort": "Bistro Tartine",
+ "adress": "Malmskillnadsgatan 42, Stockholm",
+ "datum": "28 december 2026",
+ "rubrik": "Gör lunchen lätt att läsa.",
+ "ingress": "En kort genomgång av hur Bistro Tartine syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari, februari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Dagens lunch:",
+   "en rätt för varje vardag, de flesta 185 kr."
+  ],
+  [
+   "Priser syns:",
+   "alla rätter i lunchbladet har pris."
+  ],
+  [
+   "Tydliga tider:",
+   "öppettiderna står på varje sida."
+  ],
+  [
+   "Lätt att nå:",
+   "bokningsknapp, telefon och e-post överallt."
+  ]
+ ],
+ "fixar": [
+  [
+   "Lunchen som text",
+   "Lunchmenyn är en bild, sidan har ingen text om rätterna (kontrollerat 28 december). Skriv dem, så hittar Google dem.",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Rätta stavningen",
+   "På lunchbilden står 'MÄNDAG' och 'houung' (kontrollerat 28 december). Ska vara måndag och honung.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Vilken vecka?",
+   "Lunchbladet har veckodagar men inget veckonummer eller datum (kontrollerat 28 december). Skriv veckan överst.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "À la carte",
+   "Menyraden stavar 'Á la carte' (kontrollerat 28 december). Rätt tecken är À.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Fler lunchgäster",
+   "Veckans lunch ut på Google och Instagram varje måndag, med bild och pris.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Dagens lunch för kontoren runt om."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Något sött efter lunchen."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffla och påsk",
+   "Påskmeny och fransk vårlunch."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Sommar",
+   "Lunch för besökare i city."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

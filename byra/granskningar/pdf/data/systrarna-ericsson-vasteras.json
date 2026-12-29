@@ -1,0 +1,84 @@
+{
+ "namn": "Systrarna Ericsson",
+ "kort": "Systrarna Ericsson",
+ "adress": "Vasagatan 25, Västerås",
+ "datum": "29 december 2026",
+ "rubrik": "Uppdatera det som gäller i år.",
+ "ingress": "En kort genomgång av hur Systrarna Ericsson syns på nätet i dag, fem saker ni kan fixa och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Lång historia:",
+   "grundat 1930 och drivet av Anna och Maria sedan 1994."
+  ],
+  [
+   "Konditormästare:",
+   "hantverket syns i sortimentet."
+  ],
+  [
+   "Allergener:",
+   "varje vara i menyn har allergener utskrivna."
+  ],
+  [
+   "Öppet alla dagar:",
+   "även söndagar 11–16."
+  ]
+ ],
+ "fixar": [
+  [
+   "Årets stängda dagar",
+   "Kontakt visar \"Stängda dagar under 2024\" (kontrollerat 29 december). Byt till 2027 års dagar, med påsken och midsommar.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Studentårtans år",
+   "Menyn säger \"Text: Student 2026\" (kontrollerat 29 december). Byt till 2027 innan studentbeställningarna börjar.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Tider på startsidan",
+   "Startsidan visar inga öppettider (kontrollerat 29 december). Skriv dem överst, så slipper gästen leta på Kontakt.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Två textfel",
+   "Menyn har \"potsatis\", och Vaniljbulle beskrivs med pistage (kontrollerat 29 december). Kontrollera och rätta.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Säsongen på sajten",
+   "Vi kan lyfta semlor, påsk och studenttårtor på startsidan och Google i god tid före varje helg.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Lunch och fika",
+   "Räksmörgås och sallad i fokus."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Förbeställning av semlor."
+  ],
+  [
+   "MARS–APRIL",
+   "Påsk",
+   "Tårtor till 28 mars, våfflor 25 mars."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Student",
+   "Studenttårtor med 2027 på."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

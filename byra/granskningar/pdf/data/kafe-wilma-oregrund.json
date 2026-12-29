@@ -1,0 +1,84 @@
+{
+ "namn": "Kafé Wilma",
+ "kort": "Kafé Wilma",
+ "adress": "Kyrkogatan 10, Öregrund",
+ "datum": "29 december 2026",
+ "rubrik": "Sätt priser på menyn.",
+ "ingress": "En kort genomgång av hur Kafé Wilma syns på nätet i dag, fem saker att rätta och en plan för vintern och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en bra grund.",
+ "styrkor": [
+  [
+   "Öppet året om:",
+   "alla dagar 8–17, tydligt skrivet."
+  ],
+  [
+   "Hembakat:",
+   "fikabröd och bakverk bakas på plats."
+  ],
+  [
+   "Bred meny:",
+   "frukost, lunch, pinsa och barnmeny."
+  ],
+  [
+   "Tårtbeställning:",
+   "mejl och telefon direkt från sidan."
+  ]
+ ],
+ "fixar": [
+  [
+   "Priser på menyn",
+   "Inga priser visas när man öppnar någon av menyrubrikerna (kontrollerat 29 december). Börja med lunchrätterna och frukostpaketet.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Lunchen på sidan",
+   "Dagens lunch finns bara på Facebook och Instagram (kontrollerat 29 december). Lägg veckans lunch som text på hemsidan också.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Tårtpriser",
+   "Under 'Tårtor på beställning' står inga sorter eller priser (kontrollerat 29 december). Lista några med från-pris.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Uppdatera årtalet",
+   "Sidfoten säger © 2025 (kontrollerat 29 december). Byt till 2027 så att sidan inte ser övergiven ut.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Visa säsongen",
+   "Planera inlägg och sida för januari, fettisdagen, våffeldagen och påsken, så att gästerna har en anledning att komma.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Visa lunchen när vardagen börjar igen."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Berätta om semlor eller dessert."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffeldag och påsk",
+   "Våfflor 25 mars och påsk 28 mars."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Uteservering",
+   "Visa platsen och sommarens meny."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

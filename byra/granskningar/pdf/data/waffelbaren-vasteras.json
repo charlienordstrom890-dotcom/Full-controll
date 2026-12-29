@@ -1,0 +1,84 @@
+{
+ "namn": "Wåffelbaren",
+ "kort": "Wåffelbaren",
+ "adress": "Gäddeholms gård 3C, Västerås",
+ "datum": "29 december 2026",
+ "rubrik": "En sanning om öppettiderna.",
+ "ingress": "En kort genomgång av hur Wåffelbaren syns på nätet i dag, fem saker ni kan fixa och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Egen smet:",
+   "ni rör smeten själva varje dag av färska råvaror."
+  ],
+  [
+   "Tydliga priser:",
+   "menyn finns som text med pris på rätterna."
+  ],
+  [
+   "Allergener:",
+   "en egen samlad information om smeter och fyllningar."
+  ],
+  [
+   "Mer än café:",
+   "konferens för upp till 80 personer med mat på plats."
+  ]
+ ],
+ "fixar": [
+  [
+   "En öppettid",
+   "Startsidan säger \"11-17 TIS-SÖN\", Historia \"11-17 VARJE DAG\" och tidslistan till exempel tisdag 11–15 (kontrollerat 29 december). Välj en sanning.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Menyns förord",
+   "Menysidan säger \"Menyn fylls på när resterande underlag är klart\" (kontrollerat 29 december). Ta bort meningen eller lägg in det som saknas.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Pris på konferensen",
+   "Företag & Konferens beskriver lokal och aktiviteter men anger inget pris (kontrollerat 29 december). Skriv ett från-pris för halvdag och heldag.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Rätta två stavfel",
+   "Menyn har \"Blåbärdsdipp\" och \"jordgubskompott\" (kontrollerat 29 december). Rätta, så ser menyn genomarbetad ut.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Fyll vardagarna",
+   "Utflyktsmål på vardagar behöver skäl att åka dit. Inlägg om matvåffla till lunch och konferens kan fylla tisdag till torsdag.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Vintervåffla",
+   "Varm matvåffla efter en promenad."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "En semmelvåffla som nyhet."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffeldagen",
+   "25 mars och påsk 28 mars."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Utflykt",
+   "Glass, Mälaren och konferens på gården."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

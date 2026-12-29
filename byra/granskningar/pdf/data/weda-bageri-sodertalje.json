@@ -1,0 +1,84 @@
+{
+ "namn": "Weda Bageri & Konditori",
+ "kort": "Weda Bageri & Konditori",
+ "adress": "Wedavägen 2A, Södertälje",
+ "datum": "29 december 2026",
+ "rubrik": "Uppdatera katalogen.",
+ "ingress": "En kort genomgång av hur Weda Bageri & Konditori syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Lång erfarenhet:",
+   "ni har bakat sedan 1996."
+  ],
+  [
+   "Öppet hela veckan:",
+   "konditoriet har öppet även lör och sön."
+  ],
+  [
+   "Brett sortiment:",
+   "från matbröd till tårtor och pajer."
+  ],
+  [
+   "Innehåll:",
+   "produktsidor med innehållsförteckning."
+  ]
+ ],
+ "fixar": [
+  [
+   "Ny produktkatalog",
+   "Länken 'Produktkatalog' öppnar en PDF skapad i maj 2017 (kontrollerat 29 december).",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Priser på det populära",
+   "Produktsidorna har inga priser. Börja med tårtor, semlor och bullar (kontrollerat 29 december).",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Så beställer man",
+   "Produktsidorna för bakverk säger inte hur man beställer. Lägg in telefon och e-post (kontrollerat 29 december).",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Tider på kontaktsidan",
+   "Kontaktsidan har adress och telefon men inga öppettider (kontrollerat 29 december).",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Visa säsongen",
+   "Semlorna finns i sortimentet, men startsidan lyfter inte fettisdagen eller påsken (kontrollerat 29 december).",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Fikapaket till företag efter helgerna."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Förbeställ semlor till jobbet."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffel och påsk",
+   "Påsktårtor att beställa."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Studenttårtor",
+   "Tårtbeställningar till student och dop."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

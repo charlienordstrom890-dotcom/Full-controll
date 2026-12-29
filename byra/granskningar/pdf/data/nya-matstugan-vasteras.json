@@ -1,0 +1,84 @@
+{
+ "namn": "Nya Matstugan",
+ "kort": "Nya Matstugan",
+ "adress": "Slakterigatan 9, Västerås",
+ "datum": "29 december 2026",
+ "rubrik": "Datera om cateringpriserna.",
+ "ingress": "En kort genomgång av hur Nya Matstugan syns på nätet i dag, fem saker ni kan fixa och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Lång historia:",
+   "restaurangen har funnits på Slakterigatan sedan 70-talet."
+  ],
+  [
+   "Allt ingår:",
+   "lunchbuffé 135 kr med dryck, bröd, sallad, kaffe och kaka."
+  ],
+  [
+   "Egen lokal:",
+   "catering hemma hos kunden eller i lokal för cirka 80 personer."
+  ],
+  [
+   "Bredd:",
+   "numrerade förrätter, varmrätter och bufféer med pris."
+  ]
+ ],
+ "fixar": [
+  [
+   "Daterade priser",
+   "Sidorna Vegetariska rätter och Bufféer säger \"Priserna gäller per den 151101\" (kontrollerat 29 december). Kontrollera priserna och skriv årets datum.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Stavfel i menyn",
+   "Cateringmenyn har \"beraisesås\", \"daimrädde\" och \"Championfärserad\" (kontrollerat 29 december). Rätta, så ser menyn genomarbetad ut.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Lunchpriset först",
+   "Priserna 135 kr och matlåda 99 kr syns på Lunch men inte på startsidan (kontrollerat 29 december). Skriv dem överst på startsidan.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Samma namn överallt",
+   "Google visar \"Matstugan - Lunch Västerås\", sajten \"Nya Matstugan\" (kontrollerat 29 december). Välj ett namn och använd det på båda.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "En ny cateringsida",
+   "Cateringmenyn är lång och svår att överblicka. Vi kan göra den kort, med paket, aktuella priser och en tydlig beställning.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Kontorslunch",
+   "Matlådor till företag i närheten."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semla som tillägg till lunchen."
+  ],
+  [
+   "MARS–APRIL",
+   "Påsk",
+   "Påskbuffé med aktuellt pris."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Student",
+   "Studentbuffén överst på sajten."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

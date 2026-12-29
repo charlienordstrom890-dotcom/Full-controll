@@ -1,0 +1,84 @@
+{
+ "namn": "NK-villan",
+ "kort": "NK-villan",
+ "adress": "Behmbrogatan 3, Nyköping",
+ "datum": "29 december 2026",
+ "rubrik": "Visa caféet, inte en tom sida.",
+ "ingress": "En kort genomgång av hur NK-villan syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Unikt läge:",
+   "vid Nyköpingsån med Nyköpingshus som granne."
+  ],
+  [
+   "Tydlig lunch:",
+   "11.00–13.30 vardagar, 140 kr med kaffe."
+  ],
+  [
+   "Besked om uppehållet:",
+   "lunchsidan säger att ni öppnar 4/1."
+  ],
+  [
+   "Bred catering:",
+   "flera bufféer med egna sidor."
+  ]
+ ],
+ "fixar": [
+  [
+   "Fyll cafésidan",
+   "Sidan 'Café' har bara rubriken och en bild. Skriv vad ni har till fikat, några priser och öppettiderna (kontrollerat 29 december).",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Passerade datum",
+   "Startsidan bjuder fortfarande in till 4/12 och 10/12. Ta bort det, så att det aktuella syns först (kontrollerat 29 december).",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Länka era konton",
+   "Ni skriver att gäster ska följa er på Facebook och Instagram, men inget går att trycka på. Lägg in länkar (kontrollerat 29 december).",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Klickbart telefonnummer",
+   "073-632 91 79 på Kontakt-sidan är vanlig text. Gör det till en ringlänk för mobilen (kontrollerat 29 december).",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "En startsida för gästen",
+   "Överst: dagens lunch, pris, fika och öppettider. Catering och buffér längre ner.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Visa lunch, fika och tider tydligt."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Lägg upp semlor i god tid."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffeldag och påsk",
+   "25 mars och påsk 28 mars."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Uteliv",
+   "Visa sommartider och uteplats."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

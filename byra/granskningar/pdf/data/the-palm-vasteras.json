@@ -1,0 +1,84 @@
+{
+ "namn": "The Palm",
+ "kort": "The Palm",
+ "adress": "Ateljégatan 2, Västerås",
+ "datum": "29 december 2026",
+ "rubrik": "Visa vad det blir till lunch.",
+ "ingress": "En kort genomgång av hur The Palm syns på nätet i dag, fem saker ni kan fixa och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Tydligt lunchpris:",
+   "138 kr med salladsbuffé, bröd, saft och kaffe."
+  ],
+  [
+   "Långa öppettider:",
+   "öppet alla dagar från 11.00."
+  ],
+  [
+   "Bra läge:",
+   "nära Erikslunds shoppingområde."
+  ],
+  [
+   "Gäster skriver:",
+   "sajten visar recensioner med beröm för maten."
+  ]
+ ],
+ "fixar": [
+  [
+   "Veckans rätter",
+   "\"Veckans lunch\" anger tid och pris men inga rätter, inte heller i PDF:en (kontrollerat 29 december). Lägg upp dagens rätter varje vecka.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Stryk dubbletten",
+   "Meningen \"Det går även att beställa från ordinarie meny under lunchtid.\" står två gånger (kontrollerat 29 december). Ta bort den ena.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Menyn som text",
+   "Sidan Meny är en stor bild utan text (kontrollerat 29 december). Skriv rätter och priser som text, så går de att läsa i mobilen och hittas på Google.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Nya omdömen",
+   "Den senaste recensionen på sajten är daterad 2026-01-14 (kontrollerat 29 december). Be alla gäster skriva ett omdöme, till exempel med en skylt.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Lunch i sociala medier",
+   "Vi kan sätta upp veckans lunch som inlägg på Instagram och Google, så att den syns utan att någon behöver leta.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Lunchen",
+   "Veckans rätter varje måndag."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semla som dessert till lunchen."
+  ],
+  [
+   "MARS–APRIL",
+   "Påsk",
+   "Familjelunch kring 28 mars."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Student",
+   "Sällskap och mocktails till firandet."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

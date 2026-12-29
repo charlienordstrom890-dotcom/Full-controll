@@ -1,0 +1,84 @@
+{
+ "namn": "Kali's",
+ "kort": "Kali's",
+ "adress": "Norra Vallbyvägen 2, Rimbo",
+ "datum": "29 december 2026",
+ "rubrik": "En öppettid på alla sidor.",
+ "ingress": "En kort genomgång av hur Kali's syns på nätet i dag, fem saker att rätta och en plan för vintern och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en bra grund.",
+ "styrkor": [
+  [
+   "Lokala råvaror:",
+   "bland annat ost från Rö Gårdsmejeri."
+  ],
+  [
+   "Meny som text:",
+   "rätter och priser går att läsa direkt."
+  ],
+  [
+   "Mer än lunch:",
+   "matlådor och catering finns på sidan."
+  ],
+  [
+   "Personligt:",
+   "Kalle och Linda berättar om sig själva."
+  ]
+ ],
+ "fixar": [
+  [
+   "Samma öppettider",
+   "Startsidan: mån–fre 8–16, lördag stängt. Cateringsidan: till 17, fredag till 19 och lördag 10–15 (kontrollerat 29 december). Rätta sidfoten.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Julkassen ur menyn",
+   "'Julkassen' ligger först i menyn och sidan säger 'Julen är snart här' (kontrollerat 29 december). Göm den till nästa höst.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Se över sidfoten",
+   "Årtalet skiftar mellan © 2023 och © 2024 (kontrollerat 29 december). Uppdatera sidfoten på alla sidor samtidigt.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Stavningen",
+   "Matlådesidan har stavfelet 'matlåder' (kontrollerat 29 december). Rätta till 'matlådor'.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Visa säsongen",
+   "Planera inlägg och sida för januari, fettisdagen, våffeldagen och påsken, så att gästerna har en anledning att komma.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Visa lunchen när vardagen börjar igen."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Berätta om semlor eller dessert."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffeldag och påsk",
+   "Våfflor 25 mars och påsk 28 mars."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Uteservering",
+   "Visa platsen och sommarens meny."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

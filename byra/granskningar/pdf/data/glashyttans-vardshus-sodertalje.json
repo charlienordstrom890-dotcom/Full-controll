@@ -1,0 +1,84 @@
+{
+ "namn": "Glashyttans Värdshus",
+ "kort": "Glashyttans Värdshus",
+ "adress": "Badvägen 31, Södertälje",
+ "datum": "29 december 2026",
+ "rubrik": "Låt gästerna se maten.",
+ "ingress": "En kort genomgång av hur Glashyttans Värdshus syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Vid vattnet:",
+   "värdshus med egen gästhamn."
+  ],
+  [
+   "Lunch varje vardag:",
+   "11–14, från 135 kr."
+  ],
+  [
+   "Säsong:",
+   "lunchen byts efter råvaror och säsong."
+  ],
+  [
+   "Öppet alla dagar:",
+   "även lördag och söndag."
+  ]
+ ],
+ "fixar": [
+  [
+   "Dagens lunch på sidan",
+   "Lunchsidan har inga rätter utan ber gästen ringa 08-550 133 10 för att få menyn (kontrollerat 29 december).",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "À la carte som text",
+   "Sidan säger bara 'Kontakta oss för aktuella menyer'. Lägg upp några rätter med pris (kontrollerat 29 december).",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Fel ikon i sidfoten",
+   "En 'Y!'-ikon längst ner leder till rubberduck.se, som möter besökaren med en inloggning (kontrollerat 29 december).",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Instagram på startsidan",
+   "Länken till ert Instagram finns på kontaktsidan men inte i startsidans sidfot (kontrollerat 29 december).",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Visa säsongen",
+   "Startsidan lyfter ingen kommande säsong, som fettisdagen eller påsken (kontrollerat 29 december). Det kan fylla borden.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Vinterlunch med veckans rätter på sidan."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semla till kaffet efter lunchen."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffel och påsk",
+   "Boka påskbordet vid vattnet."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Gästhamnen",
+   "Lunch och middag för båtgästerna."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

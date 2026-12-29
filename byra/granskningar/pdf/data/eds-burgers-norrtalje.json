@@ -1,0 +1,84 @@
+{
+ "namn": "Ed's Burgers",
+ "kort": "Ed's Burgers",
+ "adress": "Tillfällegatan 4, Norrtälje",
+ "datum": "29 december 2026",
+ "rubrik": "Ta bort gamla nyheter.",
+ "ingress": "En kort genomgång av hur Ed's Burgers syns på nätet i dag, fem saker att rätta och en plan för vintern och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en bra grund.",
+ "styrkor": [
+  [
+   "Lunchpris:",
+   "vardagar 11–14 med pommes och läsk."
+  ],
+  [
+   "Meny med priser:",
+   "enkel och dubbel står för sig."
+  ],
+  [
+   "Närproducerat:",
+   "färskt kött, skriver ni på startsidan."
+  ],
+  [
+   "Boka bord:",
+   "länken finns i menyn."
+  ]
+ ],
+ "fixar": [
+  [
+   "Rensa nyheterna",
+   "Överst ligger 'Gott nytt år' från 2024 och 'Stängt idag 13/11' från 2023 (kontrollerat 29 december). Ta bort dem eller stäng av nyhetsrutan.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Gamla lunchrutan",
+   "Gul ruta: 'Mellan 30/6–8/8 så gäller inte vårt luncherbjudande' (kontrollerat 29 december). Ta bort den efter sommaren.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Svenska överst",
+   "Första texten på startsidan är bara på engelska (kontrollerat 29 december). Börja med en rad på svenska: burgare, lunchpris och adress.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Rätta stavningen",
+   "Startsidan skriver 'hamburgarresturang' och 'Öppetider' (kontrollerat 29 december). Google läser orden som de står.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Visa säsongen",
+   "Planera inlägg och sida för januari, fettisdagen, våffeldagen och påsken, så att gästerna har en anledning att komma.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Visa lunchpriset när vardagen börjar."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Berätta om en säsongsdessert."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffeldag och påsk",
+   "Visa en vårburgare."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Uteservering",
+   "Berätta om sommarens öppettider."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

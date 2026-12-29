@@ -1,0 +1,84 @@
+{
+ "namn": "Ösmo Krog",
+ "kort": "Ösmo Krog",
+ "adress": "Mejerivägen 2A, Ösmo",
+ "datum": "29 december 2026",
+ "rubrik": "Lägg upp lunchen igen.",
+ "ingress": "En kort genomgång av hur Ösmo Krog syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Lång historia:",
+   "krog i Ösmo sedan 1969."
+  ],
+  [
+   "Lagat från grunden:",
+   "inga halvfabrikat, skriver ni på startsidan."
+  ],
+  [
+   "Priser på grillen:",
+   "grill och à la carte har rätter med pris."
+  ],
+  [
+   "Utkörning:",
+   "catering med fri utkörning inom kommunen."
+  ]
+ ],
+ "fixar": [
+  [
+   "Lunchmenyn",
+   "Sidan 'Lunchmeny' har ingen rätt, inget pris och ingen tid. Lägg in veckans lunch som text (kontrollerat 29 december).",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Mejllänken",
+   "E-postadressen på sidan Kontakta oss går till en felsida när man klickar (kontrollerat 29 december). Lägg till mailto: i länken.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Lunchtider och pris",
+   "Startsidan lovar 'lunch varje dag' men säger inte när eller vad den kostar. Skriv det bredvid löftet (kontrollerat 29 december).",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Stavningen i sidfoten",
+   "Rubriken längst ner säger 'Öppetider'. Det ska vara 'Öppettider' (kontrollerat 29 december).",
+   "Gratis · 2 min",
+   true
+  ],
+  [
+   "Lunch varje vecka",
+   "Ett upplägg där ni skickar veckans rätter och de syns på sidan, Google och Instagram.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Visa lunch, fika och tider tydligt."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Lägg upp semlor i god tid."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffeldag och påsk",
+   "25 mars och påsk 28 mars."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Uteliv",
+   "Visa sommartider och uteplats."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

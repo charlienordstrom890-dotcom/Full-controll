@@ -1,0 +1,84 @@
+{
+ "namn": "Tuvängens",
+ "kort": "Tuvängens",
+ "adress": "Tuvängsvägen 4, Södertälje",
+ "datum": "29 december 2026",
+ "rubrik": "Ta hem lunchmenyn.",
+ "ingress": "En kort genomgång av hur Tuvängens syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Familjeföretag:",
+   "sedan 90-talet, enligt er startsida."
+  ],
+  [
+   "Från grunden:",
+   "lagad lunch och generösa portioner."
+  ],
+  [
+   "Catering:",
+   "med leverans i Södertälje."
+  ],
+  [
+   "Lojalitet:",
+   "var tionde lunch är gratis."
+  ]
+ ],
+ "fixar": [
+  [
+   "Menyn på egen sida",
+   "'Veckans meny' och 'Veckans tips' skickar gästen till kvartersmenyn.se, en annan sajt (kontrollerat 29 december).",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Lunchtid och pris",
+   "Ingen sida säger när lunchen serveras eller vad den kostar (kontrollerat 29 december).",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Rutan på svenska",
+   "Rutan som möter besökaren i mobilen täcker toppen och har knappen 'Subscribe' (kontrollerat 29 december).",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Rätta adressen",
+   "Kontaktsidan säger 'Tuvängensvägen 4', sidfoten 'Tuvängsvägen 4' (kontrollerat 29 december).",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Visa säsongen",
+   "Sidan lyfter inte fettisdagen eller påsken (kontrollerat 29 december). Cateringen har mycket att vinna i vår.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Lunchkort och catering till kickoffen."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semlor till företagen."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffel och påsk",
+   "Påsklunch och påskcatering."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Studenten",
+   "Studentbufféer att beställa i tid."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

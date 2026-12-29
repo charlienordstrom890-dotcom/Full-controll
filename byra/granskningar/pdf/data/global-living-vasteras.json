@@ -1,0 +1,84 @@
+{
+ "namn": "Global Living",
+ "kort": "Global Living",
+ "adress": "Smedjegatan 13, Västerås",
+ "datum": "29 december 2026",
+ "rubrik": "Öppna menyn för alla.",
+ "ingress": "En kort genomgång av hur Global Living syns på nätet i dag, fem saker ni kan fixa och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Lokala råvaror:",
+   "ni samarbetar med Mälardalens Frukt & Grönt."
+  ],
+  [
+   "Grönt och veganskt:",
+   "raw food, vegetariska burgare och veganska alternativ."
+  ],
+  [
+   "Mer än mat:",
+   "konst, livemusik och boksläpp i lokalen."
+  ],
+  [
+   "Catering:",
+   "hela menyn går att få utkörd."
+  ]
+ ],
+ "fixar": [
+  [
+   "Menyknappen",
+   "\"Meny för nedladdning\" går till Google Drive som kräver inloggning (kontrollerat 29 december). Dela filen för alla med länken eller lägg upp PDF:en på sajten.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Menyn som text",
+   "Menyn på sajten visas som bilder, inte text (kontrollerat 29 december). Skriv rätter och priser som text, så kan Google och mobilen läsa dem.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Frukost och fika",
+   "Sajten nämner frukost och fikastund, men menybilderna visar varken frukost eller fika (kontrollerat 29 december). Lägg till dem med pris.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Visa evenemangen",
+   "Rubriken \"Aktuella evenemang!\" länkar bara till Facebook (kontrollerat 29 december). Skriv nästa datum direkt på sajten.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "En meny som säljer",
+   "Vi kan göra om bildmenyn till en snabb textsida med lunch, fika och catering överst.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Grön start",
+   "Bowls och vegetariskt i fokus."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semlor till kaffet."
+  ],
+  [
+   "MARS–APRIL",
+   "Våfflor",
+   "Våffeldagen 25 mars och påsk 28 mars."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Kultur",
+   "Utställning och livemusik med datum."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

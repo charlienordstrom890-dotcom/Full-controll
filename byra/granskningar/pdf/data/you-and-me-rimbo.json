@@ -1,0 +1,84 @@
+{
+ "namn": "You & Me",
+ "kort": "You & Me",
+ "adress": "Köpmannagatan 11A, Rimbo",
+ "datum": "29 december 2026",
+ "rubrik": "Visa dagens lunch, inte aprils.",
+ "ingress": "En kort genomgång av hur You & Me syns på nätet i dag, fem saker att rätta och en plan för vintern och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en bra grund.",
+ "styrkor": [
+  [
+   "Tydliga priser:",
+   "hela menyn står med pris på sidan."
+  ],
+  [
+   "Något för fler:",
+   "vegetariskt, veganskt och barnmeny."
+  ],
+  [
+   "Boka bord:",
+   "knappen finns högt upp på startsidan."
+  ],
+  [
+   "Lätt att nå:",
+   "telefon och e-post står på sidan."
+  ]
+ ],
+ "fixar": [
+  [
+   "Byt lunchmenyn",
+   "Lunchmenyn visar 'Onsdag 1 april' och 'Torsdag 2 april' (kontrollerat 29 december). Lägg upp veckans lunch som text, eller ta bort bilderna.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Rubriken på menyn",
+   "Stora menyn heter 'Sommarmeny' mitt i vintern (kontrollerat 29 december). Byt namn eller lägg upp vintermenyn.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Laga 'Hitta hit'",
+   "Knappen 'Hitta hit' leder till en felsida: 'Sidan kan inte hittas' (kontrollerat 29 december). Länka den till er adress på Google Maps.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Ett klockslag",
+   "Sidan säger att ni öppnar 15.30, men tabellen under 'Tillfälliga öppettider' börjar 11.30 (kontrollerat 29 december). Visa det som gäller.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Visa säsongen",
+   "Planera inlägg och sida för januari, fettisdagen, våffeldagen och påsken, så att gästerna har en anledning att komma.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Visa lunchen när vardagen börjar igen."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Berätta om semlor eller dessert."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffeldag och påsk",
+   "Våfflor 25 mars och påsk 28 mars."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Uteservering",
+   "Visa platsen och sommarens meny."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

@@ -1,0 +1,84 @@
+{
+ "namn": "s/s Norrtelje",
+ "kort": "s/s Norrtelje",
+ "adress": "Hamnpromenaden 2, Norrtälje",
+ "datum": "29 december 2026",
+ "rubrik": "En båt, en öppettid.",
+ "ingress": "En kort genomgång av hur s/s Norrtelje syns på nätet i dag, fem saker att rätta och en plan för vintern och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en bra grund.",
+ "styrkor": [
+  [
+   "Unikt läge:",
+   "restaurang ombord i Norrtälje hamn."
+  ],
+  [
+   "Lunch som text:",
+   "149 kr med brödkorg, kaffe och kaka."
+  ],
+  [
+   "Livemusik:",
+   "kvällar för 2027 ligger redan uppe."
+  ],
+  [
+   "Lätt att boka:",
+   "bord och egen salong för större sällskap."
+  ]
+ ],
+ "fixar": [
+  [
+   "Samma öppettider",
+   ".se: mån–tis 11–15, ons–fre 11–21. .com, dit 'Live Musik' leder: mån–fre 11–22 (kontrollerat 29 december). Rätta den som är fel.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Två priser",
+   "Menyn har bondsallad för både 149 och 169 kr och Steamship meze för 199 och 239 kr (kontrollerat 29 december). Skriv vad som skiljer.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Ta bort kodtexten",
+   "Under Grekisk bondsallad på menyn står '&nbsp;&nbsp;&nbsp;' (kontrollerat 29 december). Radera tecknen i redigeraren.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "En hemsida",
+   "Besökaren hoppar mellan .se och .com med olika menyer (kontrollerat 29 december). Välj en adress och skicka den andra dit.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Visa säsongen",
+   "Planera inlägg och sida för januari, fettisdagen, våffeldagen och påsken, så att gästerna har en anledning att komma.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Visa lunchen när vardagen börjar igen."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Berätta om semlor eller dessert."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffeldag och påsk",
+   "Våfflor 25 mars och påsk 28 mars."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Däck och konsert",
+   "Visa uteservering och livekvällar."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

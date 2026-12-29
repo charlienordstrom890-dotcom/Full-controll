@@ -1,0 +1,84 @@
+{
+ "namn": "Kapellet",
+ "kort": "Kapellet",
+ "adress": "Tullportsgatan 24, Norrtälje",
+ "datum": "29 december 2026",
+ "rubrik": "Mejlen ska komma fram.",
+ "ingress": "En kort genomgång av hur Kapellet syns på nätet i dag, fem saker att rätta och en plan för vintern och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en bra grund.",
+ "styrkor": [
+  [
+   "Ett lunchpris:",
+   "lunch 149 kr med salladsbuffé och kaffe."
+  ],
+  [
+   "Maten:",
+   "lagad från grunden, enligt er startsida."
+  ],
+  [
+   "Livemusik:",
+   "fredagslive en gång i månaden med fri entré."
+  ],
+  [
+   "Lätt att boka:",
+   "bordsbokning och telefon finns på sidan."
+  ]
+ ],
+ "fixar": [
+  [
+   "Rätta e-postadressen",
+   "Överst står info@kapelletnorrtelje.se. Domänen finns inte, så mejl dit kommer inte fram. Byt till info@kapellet.nu (kontrollerat 29 december).",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Samma lunchpris",
+   "Lunchsidan säger 149 kr, 'ett pris', men rätterna under Veckans lunch kostar 159–179 kr (kontrollerat 29 december). Förklara skillnaden.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Samma öppettider",
+   "Startsidan säger tisdag–fredag 11.30–21.00, kontaktsidan 11.30–23.00 (kontrollerat 29 december). Välj rätt tid.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Måndagslunchen",
+   "Lunch serveras 'vardagar' och är tillbaka måndag 4 januari, men öppettiderna börjar på tisdag (kontrollerat 29 december). Skriv vad som gäller.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Visa säsongen",
+   "Planera inlägg och sida för januari, fettisdagen, våffeldagen och påsken, så att gästerna har en anledning att komma.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Visa lunchen när vardagen börjar igen."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Berätta om semlor eller dessert."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffeldag och påsk",
+   "Våfflor 25 mars och påsk 28 mars."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Uteservering",
+   "Visa platsen och sommarens meny."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

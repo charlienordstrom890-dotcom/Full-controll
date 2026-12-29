@@ -1,0 +1,84 @@
+{
+ "namn": "Bryggan - Bistro & Deli",
+ "kort": "Bryggan",
+ "adress": "Slussgatan 5C, Södertälje",
+ "datum": "29 december 2026",
+ "rubrik": "Visa vad lunchen är.",
+ "ingress": "En kort genomgång av hur Bryggan syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Läget:",
+   "utsikt över vattnet vid Maren."
+  ],
+  [
+   "Boka online:",
+   "knapp för bordsbokning på startsidan."
+  ],
+  [
+   "Priser i menyn:",
+   "rätter och priser finns, även barnmeny."
+  ],
+  [
+   "Öppet alla dagar:",
+   "från kl 11, söndag från 12."
+  ]
+ ],
+ "fixar": [
+  [
+   "Berätta om lunchen",
+   "Sidan nämner 'en lunch i solen', men varken den eller menyn har lunchtid, lunchrätt eller lunchpris (kontrollerat 29 december).",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Menyn som text",
+   "'Se vår meny' öppnar en PDF daterad 2026_06_29 i filnamnet. Lägg rätterna på sidan (kontrollerat 29 december).",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Visa Instagram",
+   "Länken till @brygganmaren är bortkommenterad i sidans kod och syns därför inte (kontrollerat 29 december).",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Sluttid fre–lör",
+   "Öppettiden säger '11:00-Sent'. Skriv ett klockslag för stängning och kök (kontrollerat 29 december).",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Visa säsongen",
+   "Startsidan nämner inget om januari, fettisdagen eller våren (kontrollerat 29 december). En säsongsnyhet ger skäl att komma.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Lunch med fasta rätter och pris på sidan."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semla till eftermiddagskaffet."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffel och påsk",
+   "Påsklunch vid Maren."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Uteserveringen",
+   "Lunch och fika med utsikt."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

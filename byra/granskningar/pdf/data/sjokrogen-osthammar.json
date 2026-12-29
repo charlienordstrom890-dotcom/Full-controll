@@ -1,0 +1,84 @@
+{
+ "namn": "Sjökrogen",
+ "kort": "Sjökrogen",
+ "adress": "Prästgatan 14, Östhammar",
+ "datum": "29 december 2026",
+ "rubrik": "Skriv menyn som text.",
+ "ingress": "En kort genomgång av hur Sjökrogen syns på nätet i dag, fem saker att rätta och en plan för vintern och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en bra grund.",
+ "styrkor": [
+  [
+   "Aktuell lunch:",
+   "vecka 52 ligger uppe med pris, 135 kr."
+  ],
+  [
+   "Allt ingår:",
+   "dryck, sallad, kaffe och kaka."
+  ],
+  [
+   "Fina bilder:",
+   "hamnen och uteplatsen syns direkt."
+  ],
+  [
+   "Vanliga frågor:",
+   "svar om hundar, allergier och rullstol."
+  ]
+ ],
+ "fixar": [
+  [
+   "Menyn som text",
+   "Lunch och à la carte visas bara som bilder (kontrollerat 29 december). Skriv rätter och priser som text under rubrikerna.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Rätt text i rutan",
+   "Under 'À la carte' på startsidan står en text om catering (kontrollerat 29 december). Beskriv maten i stället.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Öppettiderna i rader",
+   "Öppettiderna på startsidan flyter ihop i en lång rad (kontrollerat 29 december). Skriv en dag per rad.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Trubadursidan",
+   "Sidan visar bara en affisch för 26 december (kontrollerat 29 december). Byt till nästa datum eller skriv att nya kommer.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Visa säsongen",
+   "Planera inlägg och sida för januari, fettisdagen, våffeldagen och påsken, så att gästerna har en anledning att komma.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Visa lunchen när vardagen börjar igen."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Berätta om semlor eller dessert."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffeldag och påsk",
+   "Våfflor 25 mars och påsk 28 mars."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Uteservering",
+   "Visa platsen och sommarens meny."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

@@ -1,0 +1,84 @@
+{
+ "namn": "Leone Deli",
+ "kort": "Leone Deli",
+ "adress": "Parkgatan 8, Hallstahammar",
+ "datum": "29 december 2026",
+ "rubrik": "Visa dagens lunch.",
+ "ingress": "En kort genomgång av hur Leone Deli syns på nätet i dag, fem saker ni kan fixa och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Personligt:",
+   "bröderna bakom restaurangen presenteras med bild."
+  ],
+  [
+   "Menyn som text:",
+   "rätter, innehåll och priser går att söka i."
+  ],
+  [
+   "Öppet alla dagar:",
+   "tider för varje veckodag längst ner."
+  ],
+  [
+   "Nyhetsbrev:",
+   "gäster kan anmäla sig för erbjudanden."
+  ]
+ ],
+ "fixar": [
+  [
+   "Lunchens rätter",
+   "\"Dagens lunch\" visar bara måndag–fredag 11–14 och 125 kr, inga rätter (kontrollerat 29 december). Skriv veckans rätter där.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Ett stavfel",
+   "Pizzan Kräftan beskrivs med \"kräftstrjärtar\" (kontrollerat 29 december). Rätta till kräftstjärtar.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Catering med pris",
+   "Catering beskriver att ni lagar svenska klassiker men visar varken rätter eller pris (kontrollerat 29 december). Lägg till tre exempel med pris.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Rubriken överst",
+   "Överst står \"Pizza, pasta & kebab\", lunchen är bara en rund etikett (kontrollerat 29 december). Skriv lunchtiden i klartext i toppen.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Lunchen på Google",
+   "Vi kan lägga upp veckans lunch på Google och Instagram varje måndag, så att den når dem som jobbar i närheten.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Lunchen",
+   "Veckans rätter varje måndag."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "En semmelvåffla till efterrätt."
+  ],
+  [
+   "MARS–APRIL",
+   "Våfflor",
+   "Våffeldagen 25 mars och påsk 28 mars."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Catering",
+   "Mat till student och sommarfest."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

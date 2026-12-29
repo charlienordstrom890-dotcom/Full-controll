@@ -1,0 +1,84 @@
+{
+ "namn": "Skafferiet",
+ "kort": "Skafferiet",
+ "adress": "Västra Storgatan 29, Nyköping",
+ "datum": "29 december 2026",
+ "rubrik": "Gör menyerna till riktig text.",
+ "ingress": "En kort genomgång av hur Skafferiet syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Aktuell lunch:",
+   "veckans meny ligger uppe med pris, 150 kr."
+  ],
+  [
+   "Tydliga priser:",
+   "hela middagsmenyn har priser."
+  ],
+  [
+   "Familjeägt:",
+   "ni berättar själva vem som driver stället."
+  ],
+  [
+   "Lagat från grunden:",
+   "husmanskost utan tillsatser, skriver ni."
+  ]
+ ],
+ "fixar": [
+  [
+   "Lunchen som text",
+   "Sidan 'Lunch' visar veckans meny som en bild, ingen text. Skriv rätterna direkt på sidan (kontrollerat 29 december).",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Middagen som text",
+   "Sidan 'Meny' är också en bild. Text går att läsa i mobilen och kan hittas på Google (kontrollerat 29 december).",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Synlig menyrad",
+   "Överst på sidan 'Meny' står länkarna i ljusgrått mot vitt och syns knappt. Byt till mörk text (kontrollerat 29 december).",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Klickbart telefonnummer",
+   "0155-21 14 48 är vanlig text på startsidan. Gör det till en ringlänk för mobilen (kontrollerat 29 december).",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Lunch som hittas",
+   "En lunchsida i text som syns på lunch i Nyköping och som ni byter på ett par minuter varje vecka.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Visa lunch, fika och tider tydligt."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Lägg upp semlor i god tid."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffeldag och påsk",
+   "25 mars och påsk 28 mars."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Uteliv",
+   "Visa sommartider och uteplats."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

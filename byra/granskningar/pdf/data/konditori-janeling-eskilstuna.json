@@ -1,0 +1,84 @@
+{
+ "namn": "Konditori Janeling",
+ "kort": "Konditori Janeling",
+ "adress": "Strandgatan 4, Eskilstuna",
+ "datum": "29 december 2026",
+ "rubrik": "Låt Start visa rätt sida.",
+ "ingress": "En kort genomgång av hur Konditori Janeling syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Anor sedan 1965:",
+   "ett konditori granne med Stadsparken."
+  ],
+  [
+   "Eget bak:",
+   "ni bakar själva, från bröd till tårtor."
+  ],
+  [
+   "Webbshop:",
+   "tårtor och smörgåstårtor, hämta eller få hem."
+  ],
+  [
+   "Tydliga tider:",
+   "vardagar 07.30–17 och lördagar 10–15."
+  ]
+ ],
+ "fixar": [
+  [
+   "Start går fel",
+   "Menyvalet 'Start' visar 'Webbshopen uppdateras – snart färdigbakat!' (kontrollerat 29 december). Länka Start och loggan till janeling.se.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Priser i listan",
+   "Webbshopens produktlista visar 'Välj alternativ' men inga priser (kontrollerat 29 december). Visa 'Från … kr' på varje vara.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Ett stavfel i butiken",
+   "En tårta heter 'Schwarzwaldårta' i webbshopen (kontrollerat 29 december). Lägg till t:et, så hittar den som söker.",
+   "Gratis · 2 min",
+   true
+  ],
+  [
+   "Lyft säsongsbröden",
+   "Semlor ligger under 'Bullar, semlor' i butiken, första sidan nämner dem inte (kontrollerat 29 december). Lägg en länk dit inför februari.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Visa säsongen",
+   "Första sidan säger inget om fettisdagen eller påsk (kontrollerat 29 december). En plan för säsongerna kan ge fler förbeställningar.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Frukostsmörgåsar att förbeställa."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semlor i webbshopen, beställ i förväg."
+  ],
+  [
+   "MARS–APRIL",
+   "Våfflor och påsk",
+   "Påsktårta att förbeställa före 28 mars."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Student",
+   "Studenttårtor och smörgåstårtor."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

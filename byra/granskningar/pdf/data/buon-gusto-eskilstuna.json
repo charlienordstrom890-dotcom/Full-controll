@@ -1,0 +1,84 @@
+{
+ "namn": "Buon Gusto",
+ "kort": "Buon Gusto",
+ "adress": "Kungsgatan 64, Eskilstuna",
+ "datum": "29 december 2026",
+ "rubrik": "Laga knappen Kontakta oss.",
+ "ingress": "En kort genomgång av hur Buon Gusto syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Hemlagat:",
+   "husmanskost och pasta från egen pastamaskin."
+  ],
+  [
+   "Aktuell lunch:",
+   "veckans lunchmeny ligger uppe med pris."
+  ],
+  [
+   "Fast meny:",
+   "sallader och pasta finns alltid, med priser."
+  ],
+  [
+   "Tydliga tider:",
+   "öppet måndag till fredag 10–15."
+  ]
+ ],
+ "fixar": [
+  [
+   "Knappen ger felsida",
+   "'KONTAKTA OSS' på startsidan går till en sida som inte finns, 404 (kontrollerat 29 december). Länka den till /kontakt/.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Telefon och mejl",
+   "På kontaktsidan går det inte att trycka på numret eller mejlen för att ringa eller skriva (kontrollerat 29 december). Länka dem.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Menyerna som text",
+   "Lunchmenyn och den fasta menyn är bilder (kontrollerat 29 december). Skriv dem som text, så kan Google och mobilen läsa rätterna.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Visa cateringen",
+   "Cateringsidan har två meningar, inga exempel och inga priser (kontrollerat 29 december). Lägg in tre förslag med pris per person.",
+   "Gratis · 25 min",
+   true
+  ],
+  [
+   "Visa säsongen",
+   "Startsidan säger inget om fettisdagen eller påsk (kontrollerat 29 december). Catering till vårens fester kan ge fler beställningar.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Lyft veckans pasta på Instagram."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semla till lunchkaffet."
+  ],
+  [
+   "MARS–APRIL",
+   "Påsk",
+   "Påsklunch och catering att boka."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Fester",
+   "Catering till student och kalas."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

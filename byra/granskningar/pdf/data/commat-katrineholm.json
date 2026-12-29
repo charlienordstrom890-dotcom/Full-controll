@@ -1,0 +1,84 @@
+{
+ "namn": "Commat",
+ "kort": "Commat",
+ "adress": "Västgötagatan 16, Katrineholm",
+ "datum": "29 december 2026",
+ "rubrik": "Laga menyvalen som är tomma.",
+ "ingress": "En kort genomgång av hur Commat syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Lunchbuffé:",
+   "minst två varmrätter, salladsbuffé, eget bröd, kaffe och kaka."
+  ],
+  [
+   "Tydliga tider:",
+   "mån–fre 07–16, lördag 12–15, lunch från 11."
+  ],
+  [
+   "Tydliga priser:",
+   "lunch 139 kr, 129 kr för pensionärer och med 10-kort."
+  ],
+  [
+   "Mer än lunch:",
+   "frukost, konferens och minnesstunder med priser."
+  ]
+ ],
+ "fixar": [
+  [
+   "Fem tomma menyval",
+   "Om ComMat, Catering, Take away, Konferens och Hitta oss visar bara 'Nothing Found' (kontrollerat 29 december). Lägg in texten igen eller ta bort valen.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Länkarna längst ner",
+   "I länkraden nedtill går 'Om ComMat' till en tom sida och 'Frukostbuffé' till 'Nothing Found' (kontrollerat 29 december). Peka dem rätt.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Skolmaten från juni",
+   "Länken 'Skolmaten' visar menyn för vecka 24, 9–13 juni (kontrollerat 29 december). Uppdatera den eller ta bort länken.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Priset vid lunchen",
+   "Sidan 'Dagens lunch' saknar pris, 139 kr står på startsidan (kontrollerat 29 december). Skriv priset överst på lunchsidan också.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Visa säsongen",
+   "Startsidan säger inget om fettisdagen eller påsk (kontrollerat 29 december). Semlor och påsklunch kan ge fler beställningar i vår.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Konferens och frukostmöten för företag."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semlor till fikat, förbeställ till jobbet."
+  ],
+  [
+   "MARS–APRIL",
+   "Våfflor och påsk",
+   "Våfflor 25 mars, påsklunch veckan före."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Fest och student",
+   "Catering till student och kalas."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

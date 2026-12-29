@@ -1,0 +1,84 @@
+{
+ "namn": "Restaurang Biliwi",
+ "kort": "Restaurang Biliwi",
+ "adress": "Norra Kungsgatan 3, Flen",
+ "datum": "29 december 2026",
+ "rubrik": "Ta bort sommarens stängda dagar.",
+ "ingress": "En kort genomgång av hur Restaurang Biliwi syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Familjedrivet:",
+   "en familjerestaurang mitt i centrala Flen."
+  ],
+  [
+   "Brett utbud:",
+   "lunch, à la carte, pizza och avhämtning."
+  ],
+  [
+   "Tydliga tider:",
+   "alla veckodagar står på info-sidan."
+  ],
+  [
+   "Bordsbokning:",
+   "mejl och råd för större sällskap på kontaktsidan."
+  ]
+ ],
+ "fixar": [
+  [
+   "Gamla sommardatum",
+   "Info-sidan visar 'Avvikande öppettider' med 13/6, 19/6, 20/6 och 20/7–2/8 (kontrollerat 29 december). Ta bort raderna.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Lunchen som text",
+   "Sidan 'Dagens lunch' visar menyn som en bild, inte som text (kontrollerat 29 december). Skriv rätterna som text så att Google kan läsa dem.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Menyn som text",
+   "Sidan 'Meny' är bara bilder som man bläddrar mellan med pilar (kontrollerat 29 december). Lägg rätter och priser som text under bilderna.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Tider på första sidan",
+   "Första sidan är lunchsidan och har inga ordinarie öppettider i text, de ligger under 'Info' (kontrollerat 29 december). Skriv dem överst.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Visa säsongen",
+   "Sidorna Dagens lunch och Info säger inget om fettisdagen eller påsk (kontrollerat 29 december). Små kampanjer kan fylla lugna kvällar.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Lyft vardagslunchen och avhämtningen."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semla till kaffet efter lunchen."
+  ],
+  [
+   "MARS–APRIL",
+   "Påsk",
+   "Påsklunch, öppet för bokning i god tid."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Student och fest",
+   "Mat till student och sällskap."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

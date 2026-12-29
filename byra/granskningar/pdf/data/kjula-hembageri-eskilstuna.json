@@ -1,0 +1,84 @@
+{
+ "namn": "Kjula Hembageri",
+ "kort": "Kjula Hembageri",
+ "adress": "Lindsäter 1, Eskilstuna",
+ "datum": "29 december 2026",
+ "rubrik": "Laga länkarna till telefon och mejl.",
+ "ingress": "En kort genomgång av hur Kjula Hembageri syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Tydlig nisch:",
+   "ni profilerar er som fria från gluten och mjölk."
+  ],
+  [
+   "Stort sortiment:",
+   "matbröd, kaffebröd och tårtor med priser."
+  ],
+  [
+   "Familjeföretag:",
+   "bageriet drivs av en familj sedan 1998."
+  ],
+  [
+   "Lätt att hitta:",
+   "tydlig vägbeskrivning på sidan 'Hitta hit'."
+  ]
+ ],
+ "fixar": [
+  [
+   "Telefon och mejl",
+   "Nummer och mejl längst ner öppnar en Google-sökning (kontrollerat 29 december). Länka dem till telefon och mejl.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Två priser på samma sak",
+   "Pizzabotten står för både 53 och 51 kr, och fruktbröd för 56 kr med '45:-' under (kontrollerat 29 december). Skriv ett pris.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Ett stavfel",
+   "Startsidan säger 'Utkörningsavgft 190 kr' (kontrollerat 29 december). Ändra till 'Utkörningsavgift'.",
+   "Gratis · 2 min",
+   true
+  ],
+  [
+   "Årtalet i sidfoten",
+   "Sidfoten säger 2019 (kontrollerat 29 december). Byt år, så ser besökaren att sidan sköts.",
+   "Gratis · 2 min",
+   true
+  ],
+  [
+   "Visa säsongen",
+   "Startsidan säger inget om fettisdagen eller påsk (kontrollerat 29 december). Förbeställning av semlor och påskbröd kan ge fler order.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Brödpåse att förbeställa varje vecka."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semlor att förbeställa i god tid."
+  ],
+  [
+   "MARS–APRIL",
+   "Påsk",
+   "Påskbak, beställ senast veckan före."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Student",
+   "Tårtor till student och skolavslutning."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

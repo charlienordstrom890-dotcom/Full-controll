@@ -1,0 +1,84 @@
+{
+ "namn": "Café Gröna Villan",
+ "kort": "Café Gröna Villan",
+ "adress": "Gesällgränd 2, Torshälla",
+ "datum": "29 december 2026",
+ "rubrik": "Fyll event-sidan med innehåll.",
+ "ingress": "En kort genomgång av hur Café Gröna Villan syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Hembakat:",
+   "bakelser, surdegsbröd och egen gelato."
+  ],
+  [
+   "Meny med priser:",
+   "sallader 179 kr, pajer 159 kr, i ren text."
+  ],
+  [
+   "Fin miljö:",
+   "hus från förra sekelskiftet med trädgård."
+  ],
+  [
+   "Hundar välkomna:",
+   "husdjur får följa med i trädgården."
+  ]
+ ],
+ "fixar": [
+  [
+   "Tom event-sida",
+   "Sidan 'Event' har bara knappar för bordsbokning, inga event (kontrollerat 29 december). Skriv nästa kväll, eller 'Nya datum i vår'.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Klickbart telefonnummer",
+   "Numret 076-568 35 68 går inte att trycka på för att ringa (kontrollerat 29 december). Lägg en ringlänk på det.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Stavfel i menyn",
+   "Menyn har 'Kycklingfile servera med' och 'Svenk slowcooked' (kontrollerat 29 december). Rätta till 'serveras' och 'Svensk'.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Stavfel i öppettiderna",
+   "Under 'Öppettider' på startsidan står 'Dörefter stänger vi' (kontrollerat 29 december). Ändra till 'Därefter'.",
+   "Gratis · 2 min",
+   true
+  ],
+  [
+   "Visa säsongen",
+   "Startsidan säger inget om fettisdagen eller påsk (kontrollerat 29 december). Semlor och påskfika kan locka när ni öppnar igen.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Sista öppetdagarna",
+   "Berätta när ni öppnar igen efter vilan."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Ta emot förbeställda semlor om ni bakar då."
+  ],
+  [
+   "MARS–APRIL",
+   "Våfflor och påsk",
+   "Våffeldagen 25 mars, påskfika 28 mars."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Trädgården",
+   "Grillkvällar och gelato med datum i förväg."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

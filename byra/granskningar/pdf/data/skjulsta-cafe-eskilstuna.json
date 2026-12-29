@@ -1,0 +1,84 @@
+{
+ "namn": "Skjulsta Café",
+ "kort": "Skjulsta Café",
+ "adress": "Skjulsta Kvarnväg 20, Eskilstuna",
+ "datum": "29 december 2026",
+ "rubrik": "Säg samma öppettider överallt.",
+ "ingress": "En kort genomgång av hur Skjulsta Café syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Fint läge:",
+   "natur vid vattnet, nära badstranden."
+  ],
+  [
+   "Priser i text:",
+   "kaffe med bulle 60 kr, våfflor och kaffe 100 kr."
+  ],
+  [
+   "Lokal att hyra:",
+   "fest och minnesstund, ring för upplägg."
+  ],
+  [
+   "Tydliga säsonger:",
+   "vinter- och sommartider står på sidan."
+  ]
+ ],
+ "fixar": [
+  [
+   "Tiderna på Google",
+   "Sidan: vinter fre–sön 10–16. Google: tisdag 10–18 (kontrollerat 29 december). Rätta tiderna i företagsprofilen.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Ta hand om profilen",
+   "Google-kortet visar 'Gör anspråk på företaget' (kontrollerat 29 december). Verifiera att ni äger det, så styr ni tider och bilder.",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Klickbart telefonnummer",
+   "Numret 073-312 88 68 går inte att trycka på för att ringa (kontrollerat 29 december). Lägg en ringlänk på det.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Hela adressen",
+   "Sidan säger 'Skjulsta Kvarnvägen, 632 20', Google 'kvarnväg 20, 632 29' (kontrollerat 29 december). Skriv rätt nummer och postnummer.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Visa säsongen",
+   "Startsidan säger inget om fettisdagen eller påsk (kontrollerat 29 december). Våfflor i mars kan bli ett skäl att åka ut.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Vinterhelger",
+   "Kaffe och våffla efter en promenad."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semlor helgen före, 6–7 februari."
+  ],
+  [
+   "MARS–APRIL",
+   "Våfflor och påsk",
+   "Våfflor 25 mars och öppet i påsk."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Alla dagar",
+   "Sommaröppet från 1 maj vid badet."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

@@ -1,0 +1,84 @@
+{
+ "namn": "TED & TOBBE",
+ "kort": "TED & TOBBE",
+ "adress": "Järntorgsgatan 9, Örebro",
+ "datum": "29 december 2026",
+ "rubrik": "Visa vad ni serverar.",
+ "ingress": "En kort genomgång av hur TED & TOBBE syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Tydlig profil:",
+   "kaffe och surdegsfocaccia sägs redan överst."
+  ],
+  [
+   "Kurser:",
+   "kaffe omakase, te och barista i små grupper."
+  ],
+  [
+   "Till kontoret:",
+   "egen knapp för att beställa kaffe och fika."
+  ],
+  [
+   "Öppettider direkt:",
+   "tis–fre 10–16 och lör 10–15 överst."
+  ]
+ ],
+ "fixar": [
+  [
+   "Fyll i menyn",
+   "Under Veckans meny står det 'Uppdateras snart.' (kontrollerat 29 december). Skriv några rätter och drycker med pris.",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Rätt Instagram-länk",
+   "Länken 'Instagram' går till Instagrams egen förstasida, inte till ert konto (kontrollerat 29 december). Byt till adressen för ert konto.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Datum för kurserna",
+   "Kaffe Omakase, te-kursen och baristakursen säger alla 'Datum kommer snart' (kontrollerat 29 december). Sätt ett datum, så kan folk boka.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Telefonnummer",
+   "Vi hittade inget telefonnummer på sajten (kontrollerat 29 december). Lägg ett nummer i sidfoten om ni vill kunna nås så.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Sälj kurserna",
+   "En kalender med datum, pris och anmälan, och inlägg som fyller platserna.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Kursdatum och kontorsfika för det nya året."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Fika med säsongens bakverk till kontoret."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffeldag och påsk",
+   "Våffeldag och påskfika med kaffe."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Uteliv",
+   "Iskaffe och focaccia att ta med."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

@@ -1,0 +1,84 @@
+{
+ "namn": "Princess Konditori",
+ "kort": "Princess Konditori",
+ "adress": "Storgatan 47, Örebro",
+ "datum": "29 december 2026",
+ "rubrik": "Gör priserna synliga.",
+ "ingress": "En kort genomgång av hur Princess Konditori syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Sedan 1955:",
+   "ett konditori med lång historia."
+  ],
+  [
+   "Ägarna syns:",
+   "Kristopher och Marie Petersson driver det sedan 2005."
+  ],
+  [
+   "Stort urval:",
+   "32 vanliga tårtor med innehåll beskrivet."
+  ],
+  [
+   "Liv i kaféet:",
+   "musikeftermiddagar på onsdagar."
+  ]
+ ],
+ "fixar": [
+  [
+   "Priser på tårtorna",
+   "Listan med 32 tårtor har inga priser (kontrollerat 29 december). Skriv 'från'-pris per storlek.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Pris på smörgåstårtan",
+   "Sidan anger 6, 8 och 10 personer men inget pris (kontrollerat 29 december). Lägg priset vid varje storlek.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Hur man beställer",
+   "Skriv överst på tårtsidan hur många dagar före man ringer, och numret. Sidan säger 'kontakta oss via telefon' (kontrollerat 29 december).",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Lyft musiken",
+   "Skriv på startsidan vilka onsdagar det är musik, med tid och pris, och dela det samma vecka.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Beställning på nätet",
+   "Ett enkelt formulär för tårtor med storlek, datum och pris.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Onsdagsmusik och fika i vintermörkret."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semlor, ta förbeställningar till jobbet."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffeldag och påsk",
+   "Påsktårtor och våfflor."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Bröllop",
+   "Bröllopstårtor och studenttårtor."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

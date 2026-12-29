@@ -1,0 +1,84 @@
+{
+ "namn": "Aspholmens Skafferi",
+ "kort": "Aspholmens Skafferi",
+ "adress": "Radiatorvägen 2, Örebro",
+ "datum": "29 december 2026",
+ "rubrik": "Gör erbjudandena aktuella.",
+ "ingress": "En kort genomgång av hur Aspholmens Skafferi syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Två kockar:",
+   "Jenny och Regina har jobbat som kockar i ca 20 år."
+  ],
+  [
+   "Tydliga priser:",
+   "matlåda 105 kr och fredagspåse för två 350 kr."
+  ],
+  [
+   "Catering:",
+   "från 10 personer, även kvällar och helger."
+  ],
+  [
+   "Husmanskost:",
+   "ni skriver att menyn planeras efter säsong."
+  ]
+ ],
+ "fixar": [
+  [
+   "Uppdatera fredagspåsen",
+   "Sidan säger 'semesteruppehåll. Återkommer i höst' (kontrollerat 29 december). Skriv om påsen går att beställa, eller från vilket datum.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Pausad sallad",
+   "Startsidan säger 'Veckans sallad Tillfälligt pausad' men visar ändå priset 125 kr (kontrollerat 29 december). Ta bort rutan tills salladen är tillbaka.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Rätt Instagram-länk",
+   "Instagram-ikonen går till en platssida på Instagram, inte till ett konto (kontrollerat 29 december). Länka ert eget konto, eller ta bort ikonen.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Lunchtiden på startsidan",
+   "Besökstiden 'må–fr: 11.00–14.00' hittade vi bara på Kontakt-sidan (kontrollerat 29 december). Skriv den överst på startsidan.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Lunchen vecka för vecka",
+   "En fast plats för veckans rätter, uppdaterad i god tid, och korta inlägg som lockar till lunch på Aspholmen.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Matlådan till dem som börjar om med jobbluncher."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semlor till fredagsfikat på kontoret."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffeldag och påsk",
+   "Våffelfika och påskcatering till företag."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Catering",
+   "Student och sommarfester."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

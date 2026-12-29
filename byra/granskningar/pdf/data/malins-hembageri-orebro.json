@@ -1,0 +1,84 @@
+{
+ "namn": "Malins Hembageri",
+ "kort": "Malins Hembageri",
+ "adress": "Engelbrektsgatan 70, Örebro",
+ "datum": "29 december 2026",
+ "rubrik": "Gör erbjudandet klickbart.",
+ "ingress": "En kort genomgång av hur Malins Hembageri syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Eget bageri:",
+   "ni bakar surdeg utan onödiga tillsatser."
+  ],
+  [
+   "Sedan 2002:",
+   "lång erfarenhet i Örebro."
+  ],
+  [
+   "Frukost:",
+   "frukostpaket för 95 kr från 06.30."
+  ],
+  [
+   "Tydlig beställning:",
+   "2–3 dagar i förväg, står det."
+  ]
+ ],
+ "fixar": [
+  [
+   "Laga erbjudandelänken",
+   "Ordet 'erbjudande' på Matbröd-sidan leder till /veckans-erbjudande som ger 404 (kontrollerat 29 december). Lägg upp sidan eller ta bort länken.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Priser på bröden",
+   "Vi hittade inga priser på matbröd och fikabröd (kontrollerat 29 december). Skriv pris eller 'från'-pris.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Skriv veckans bröd",
+   "Ni beskriver ett rullande erbjudande men inte vilket bröd det gäller (kontrollerat 29 december). Skriv veckans bröd och pris.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Telefonen i texten",
+   "Matbröd-sidan ber kunden beställa via e-post (kontrollerat 29 december). Lägg telefonnumret intill, för den som hellre ringer.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Fyll förbeställningen",
+   "En enkel sida för semlor och helgbröd med sista beställningsdag.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Surdeg och frukost för en ny vardag."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semlor med förbeställning."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffeldag och påsk",
+   "Påskbröd att hämta före helgen."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Frukost ute",
+   "Frukostpaket på väg till jobbet."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

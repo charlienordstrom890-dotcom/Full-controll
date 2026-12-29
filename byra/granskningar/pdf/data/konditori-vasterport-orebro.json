@@ -1,0 +1,84 @@
+{
+ "namn": "Konditori Västerport",
+ "kort": "Konditori Västerport",
+ "adress": "Ekersgatan 21, Örebro",
+ "datum": "29 december 2026",
+ "rubrik": "Gör beställningen trygg.",
+ "ingress": "En kort genomgång av hur Konditori Västerport syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Sedan 1963:",
+   "lång historia och eget bageri."
+  ],
+  [
+   "Beställ på nätet:",
+   "tårtor att hämta i butiken."
+  ],
+  [
+   "Priser syns:",
+   "de flesta tårtor från 300 kr."
+  ],
+  [
+   "Öppettider:",
+   "vardagar 8–17 och lördag 9–14.30."
+  ]
+ ],
+ "fixar": [
+  [
+   "Fyll i villkoren",
+   "Villkorssidan visar mallens text 'bör du publicera Allmänna villkor' och tomma [….] (kontrollerat 29 december). Skriv in era egna villkor.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Laga 'Om oss'",
+   "Knappen 'OM OSS' på startsidan leder till 'Sidan kunde inte hittas' (kontrollerat 29 december). Länka rätt eller ta bort knappen.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Bild på Marita-tårtan",
+   "Marita Tårta har en tom platshållare i stället för foto (kontrollerat 29 december). Lägg in en egen bild.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Ett nummer för beställning",
+   "Studenten-sidan säger 0730222456, på andra sidor står 019-611 67 56 (kontrollerat 29 december). Kontrollera att båda gäller och förklara skillnaden.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Sälj säsongens tårtor",
+   "En sida för semlor, student och dop med bilder, pris och sista beställningsdag.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Fika och bröd till jobbet efter helgerna."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semlor och semmeltårta, ta förbeställningar."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffeldag och påsk",
+   "Påsktårta och våfflor."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Studenten",
+   "Öppna studentbeställningar i april."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

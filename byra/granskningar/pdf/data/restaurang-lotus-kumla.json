@@ -1,0 +1,84 @@
+{
+ "namn": "Restaurang Lotus",
+ "kort": "Restaurang Lotus",
+ "adress": "Stationsgatan 9, Kumla",
+ "datum": "29 december 2026",
+ "rubrik": "Gör lunchbeskedet tydligt.",
+ "ingress": "En kort genomgång av hur Restaurang Lotus syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Meny som text:",
+   "hela menyn går att läsa i mobilen."
+  ],
+  [
+   "Beställ och hämta:",
+   "egen ingång överst på sidan."
+  ],
+  [
+   "Brett utbud:",
+   "vietnamesiskt, thai och sushi."
+  ],
+  [
+   "Öppet söndag:",
+   "12–20 enligt öppettiderna."
+  ]
+ ],
+ "fixar": [
+  [
+   "Rätta lunchdagarna",
+   "Det står 'Lunchbuffé vardagar' men 'Måndag Stängt' (kontrollerat 29 december). Skriv 'tisdag–fredag' om det är så.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Pris på lunchbuffén",
+   "Vi hittade inget pris för lunchbuffén (kontrollerat 29 december). Skriv priset intill tiden.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Kolla Instagram-länken",
+   "Länken går till 'loutuskumlavietnamesisk', stavat loutus (kontrollerat 29 december). Kontrollera att det är ert konto och rätt stavat.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Vad ingår i buffén",
+   "Vi hittade ingen beskrivning av lunchbuffén (kontrollerat 29 december). Några rader om rätterna räcker.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Lunchen i Kumla",
+   "En egen lunchsida med dagar, pris och veckans rätter som hittas på 'lunch Kumla'.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Lunchbuffé för dem som börjar jobba igen."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Lunch och något sött efteråt."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffeldag och påsk",
+   "Påskhelgen: avhämtning för hela familjen."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Avhämtning",
+   "Sushi att ta med i sommar."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

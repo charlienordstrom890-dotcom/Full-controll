@@ -1,0 +1,84 @@
+{
+ "namn": "Smörgåsverksta'n",
+ "kort": "Smörgåsverksta'n",
+ "adress": "Storgatan 29A, Örebro",
+ "datum": "29 december 2026",
+ "rubrik": "Låt tårtorna synas.",
+ "ingress": "En kort genomgång av hur Smörgåsverksta'n syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Tydliga priser:",
+   "smörgåstårtor från 425 kr på menysidan."
+  ],
+  [
+   "Sedan 2015:",
+   "ni berättar hur länge ni har hållit på."
+  ],
+  [
+   "Ansiktet utåt:",
+   "Carina Koskilampi presenteras på startsidan."
+  ],
+  [
+   "Brett för kalaset:",
+   "tårtor, snittar, sallader och kallskuret."
+  ]
+ ],
+ "fixar": [
+  [
+   "Få tillbaka bilderna",
+   "Två stora bilder på menysidan visas inte, adressen smorgasverkstan.se (utan d) finns inte (kontrollerat 29 december). Ladda upp bilderna på nytt.",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Rätt mejladress i länken",
+   "Sidfoten visar info@ men länken öppnar ett mejl till butik@ (kontrollerat 29 december). Kontrollera att båda läses, eller välj en.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Samma namn överallt",
+   "Ni heter Smörgåsverksta'n överst men 'Svenssons smörgåsverkstad' i sidfoten (kontrollerat 29 december). Välj ett namn, det hjälper Google och gästen.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Uppdatera sidfoten",
+   "Sidfoten säger '© 2022' (kontrollerat 29 december). Skriv rätt år så syns det att sidan sköts.",
+   "Gratis · 2 min",
+   true
+  ],
+  [
+   "Sälj till studenten",
+   "En egen sida för student, dop och jubileum med bilder, antal bitar och sista beställningsdag.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Smörgåstårta och sallad till jobbmötet."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "En söt nyhet eller fikafat till kontoret."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffeldag och påsk",
+   "Beställ smörgåstårtan till påskhelgen tidigt."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Student",
+   "Öppna för studentbeställningar i april."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

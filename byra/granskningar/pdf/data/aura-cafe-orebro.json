@@ -1,0 +1,84 @@
+{
+ "namn": "Aura Café",
+ "kort": "Aura Café",
+ "adress": "Krönikegatan 23, Örebro",
+ "datum": "29 december 2026",
+ "rubrik": "Gör sidan till er egen.",
+ "ingress": "En kort genomgång av hur Aura Café syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Meny med priser:",
+   "våfflor 85 kr, sambosa 25 kr och mer."
+  ],
+  [
+   "Egen historia:",
+   "somaliska traditioner möter europeiskt kafé."
+  ],
+  [
+   "Sociala länkar:",
+   "både Instagram och TikTok finns på sidan."
+  ],
+  [
+   "Öppet på söndagar:",
+   "13–20 enligt kontaktsidan."
+  ]
+ ],
+ "fixar": [
+  [
+   "Byt sidtiteln",
+   "Titeln är 'Aura Café Website Development' (kontrollerat 29 december). Skriv till exempel 'Aura Café, våfflor och fika i Örebro'.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Egen delningsbild",
+   "När länken delas pekar bilden på bolt.new, byggverktyget (kontrollerat 29 december). Lägg in ett eget foto från kaféet.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Samma öppetdagar",
+   "Om oss säger '7 dagar i veckan' men Kontakt säger 'Måndag Stängt' (kontrollerat 29 december). Rätta det som inte stämmer.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Samma telefonnummer",
+   "Sajten visar 073-886 51 84, Google-kortet 019-45 31 00 (kontrollerat 29 december). Kontrollera att båda går fram, eller välj ett.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Hittas på Google",
+   "Egen adress, svenska sidtitlar och en sida per favorit, så att våfflor i Örebro leder till er.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Varma drycker och våfflor mitt i vintern."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semla eller en egen variant med somalisk twist."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffeldag och påsk",
+   "Våffeldagen är er dag, visa favoriterna."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Kalla drycker",
+   "Mocktails och iskaffe."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

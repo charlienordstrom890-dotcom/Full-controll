@@ -1,0 +1,84 @@
+{
+ "namn": "Så Mycket Mer",
+ "kort": "Så Mycket Mer",
+ "adress": "Klostergatan 2, Örebro",
+ "datum": "29 december 2026",
+ "rubrik": "Visa menyn.",
+ "ingress": "En kort genomgång av hur Så Mycket Mer syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Fina bilder:",
+   "foton på bakverk, mat och lokal."
+  ],
+  [
+   "Öppettider:",
+   "tydligt uppställda dag för dag."
+  ],
+  [
+   "Långa dagar:",
+   "tis–fre 09–21, även lördag och söndag."
+  ],
+  [
+   "Sociala länkar:",
+   "Instagram och Facebook finns i sidfoten."
+  ]
+ ],
+ "fixar": [
+  [
+   "Lägg upp menyn",
+   "Vi hittade ingen meny på sajten (kontrollerat 29 december). Skriv lunch, brunch och fika som text, med priser.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Telefonnumret",
+   "Vi hittade inget telefonnummer på sajten (kontrollerat 29 december). Lägg det vid adressen, för bordsfrågor.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Lunchtiden",
+   "Sidan bjuder in till lunch men anger ingen lunchtid (kontrollerat 29 december). Skriv när lunchen serveras.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Uppdatera sidfoten",
+   "Sidfoten säger '© 2024' och texten 'Örebros nya restaurang' (kontrollerat 29 december). Se över båda.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Hittas på lunch",
+   "En menysida som Google kan läsa, uppdaterad varje vecka, och inlägg om veckans lunch.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Visa lunchen när vardagen börjar om."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semlor i kaféet, visa dem i god tid."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffeldag och påsk",
+   "Våffelfika och påskbrunch."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Uteliv",
+   "Brunch och glass i vårsolen."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

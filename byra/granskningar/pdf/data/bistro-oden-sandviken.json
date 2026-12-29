@@ -1,0 +1,84 @@
+{
+ "namn": "Bistro Oden",
+ "kort": "Bistro Oden",
+ "adress": "Dalagatan 1, Sandviken",
+ "datum": "29 december 2026",
+ "rubrik": "Rätta texten som Google läser.",
+ "ingress": "En kort genomgång av hur Bistro Oden syns på nätet i dag, fem saker ni kan fixa och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Lång historia:",
+   "mer än femtio år med mat i centrala Sandviken."
+  ],
+  [
+   "Många gäster:",
+   "över fem tusen luncher i månaden, enligt er sida."
+  ],
+  [
+   "Mycket ingår:",
+   "salladsbuffé, hembakat bröd, dessert och kaffe."
+  ],
+  [
+   "Tydlig catering:",
+   "bufféer med innehåll och pris per person."
+  ]
+ ],
+ "fixar": [
+  [
+   "Byt Google-texten",
+   "Startsidans Google-text säger 'after work hos Mjesto i Uppsala centrum' (kontrollerat 29 december). Skriv en ny om lunch i Sandviken.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Laga telefonlänken",
+   "Numret i sidfoten är en e-postlänk, så ett tryck i mobilen öppnar mejlen i stället för att ringa (kontrollerat 29 december). Byt 'mailto:' mot 'tel:'.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Lunchmenyn som text",
+   "Knappen 'Veckans lunch' öppnar bara en PDF (kontrollerat 29 december). Lägg veckans rätter och priser som text på lunchsidan.",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "En e-postadress",
+   "Sidfoten visar bistrooden@outlook.com, men integritetspolicyn säger info@bistrooden.se (kontrollerat 29 december). Välj en och använd den överallt.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Visa säsongen",
+   "Gör plats för catering, konferens och festvåning inför vårens studenter och företagsluncher.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Veckans lunch som text och matlådor."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semla till lunchen."
+  ],
+  [
+   "MARS–APRIL",
+   "Påsk",
+   "Påsklunch och catering."
+  ],
+  [
+   "VÅR",
+   "Student",
+   "Festvåning och studentbuffé."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

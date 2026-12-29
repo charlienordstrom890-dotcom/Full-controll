@@ -1,0 +1,84 @@
+{
+ "namn": "Stora Vall",
+ "kort": "Stora Vall",
+ "adress": "Regementsvägen 21, Gävle",
+ "datum": "29 december 2026",
+ "rubrik": "Säg när man kan äta lunch.",
+ "ingress": "En kort genomgång av hur Stora Vall syns på nätet i dag, fem saker ni kan fixa och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Unik miljö:",
+   "herrgård i Regementsparken vid Gavleån."
+  ],
+  [
+   "Plats för fest:",
+   "sällskap på 20–80 gäster."
+  ],
+  [
+   "Tydliga priser:",
+   "menyerna har priser inklusive moms."
+  ],
+  [
+   "Eget bakat:",
+   "allt bröd och fikabröd bakas i ert kök."
+  ]
+ ],
+ "fixar": [
+  [
+   "Ett besked om lunchen",
+   "Startsidan säger tisdag till lördag 12.00–15.00 från vecka 27, och 11.30–14.00 från vecka 34 (kontrollerat 29 december). Skriv en enda tid och vilka dagar.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Lägg in öppettider",
+   "Ingen av sidorna vi öppnade har en ruta med öppettider, inte heller Kontakt (kontrollerat 29 december). Lägg dem i sidfoten.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Ny veckans lunch",
+   "Rutan 'Denna vecka' visar fortfarande V.48 på start och Veckans lunch (kontrollerat 29 december). Byt till aktuell vecka.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Beskriv bilderna",
+   "5 av 19 bilder på startsidan saknar bildtext för Google och skärmläsare (kontrollerat 29 december). Skriv kort vad de visar.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "En plan för våren",
+   "Visa fest, konferens och minnesstund tillsammans med lunchen, med ett nytt inlägg varje månad.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Rätta lunchtiderna och visa veckan."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semlor till lunch och konferens."
+  ],
+  [
+   "MARS–APRIL",
+   "Påsk",
+   "Påsklunch i herrgårdsmiljö."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Bröllop",
+   "Parken, festvåningen och menyerna."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

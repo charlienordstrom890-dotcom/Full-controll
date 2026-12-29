@@ -17,6 +17,13 @@ Instagram: inget IG (ikonen i sidfoten går till en platssida, inte ett konto)
 - "må–fr: 11.00–14.00" hittades på https://aspholmensskafferi.se/kontakt-42844448, inte på startsidan.
 - Styrkor: Två kockar: Jenny och Regina har jobbat som kockar i ca 20 år.; Tydliga priser: matlåda 105 kr och fredagspåse för två 350 kr.; Catering: från 10 personer, även kvällar och helger.; Husmanskost: ni skriver att menyn planeras efter säsong.
 
+## Förbättringar (effekt/insats)
+1. Uppdatera fredagspåsen (Gratis · 5 min): Sidan säger 'semesteruppehåll. Återkommer i höst' (kontrollerat 29 december). Skriv om påsen går att beställa, eller från vilket datum.
+2. Pausad sallad (Gratis · 5 min): Startsidan säger 'Veckans sallad Tillfälligt pausad' men visar ändå priset 125 kr (kontrollerat 29 december). Ta bort rutan tills salladen är tillbaka.
+3. Rätt Instagram-länk (Gratis · 5 min): Instagram-ikonen går till en platssida på Instagram, inte till ett konto (kontrollerat 29 december). Länka ert eget konto, eller ta bort ikonen.
+4. Lunchtiden på startsidan (Gratis · 10 min): Besökstiden 'må–fr: 11.00–14.00' hittade vi bara på Kontakt-sidan (kontrollerat 29 december). Skriv den överst på startsidan.
+5. Lunchen vecka för vecka (Det kan vi göra): En fast plats för veckans rätter, uppdaterad i god tid, och korta inlägg som lockar till lunch på Aspholmen.
+
 ## Kunde inte verifieras
 - Om fredagspåsen i praktiken går att beställa nu.
 - Instagram- och Facebook-inlägg (inte öppnade).

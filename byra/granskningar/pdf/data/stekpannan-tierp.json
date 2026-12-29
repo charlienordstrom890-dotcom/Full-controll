@@ -1,0 +1,84 @@
+{
+ "namn": "Stekpannan Kök & Bar",
+ "kort": "Stekpannan Kök & Bar",
+ "adress": "Bangårdsgatan 14 C, Tierp",
+ "datum": "29 december 2026",
+ "rubrik": "Visa à la carte på sidan.",
+ "ingress": "En kort genomgång av hur Stekpannan Kök & Bar syns på nätet i dag, fem saker ni kan fixa och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Lunch hela året:",
+   "alla vardagar kl. 10.30–14."
+  ],
+  [
+   "Mycket ingår:",
+   "sallad, bröd, dryck, kaffe och kaka för 140 kr."
+  ],
+  [
+   "Även lördagar:",
+   "lördagslunchen kommer tillbaka 16 januari."
+  ],
+  [
+   "Catering och fest:",
+   "färdiga bufféer och egen festlokal."
+  ]
+ ],
+ "fixar": [
+  [
+   "Rätterna på sidan",
+   "A la carte-sidan har en välkomsttext och knappen 'ladda ner meny', inga rätter eller priser (kontrollerat 29 december). Skriv menyn som text.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Byt PDF-filen",
+   "Filen heter 'korrektur_stekpannanmeny003' och är skapad i november 2023 (kontrollerat 29 december). Kontrollera priserna och ladda upp en ny med bättre namn.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Text till Google",
+   "Startsidan saknar beskrivning (kontrollerat 29 december). Skriv en mening om lunchbuffé i Tierp.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Skriv Om oss",
+   "Menyvalet heter 'OM MIG' men sidan talar om 'vi' och restaurangen (kontrollerat 29 december). Byt namnet till 'Om oss'.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "En plan för våren",
+   "Lyft studentbuffé, festvåning och lördagslunch i god tid.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Menyn som text och lördagslunchen."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semla efter lunchbuffén."
+  ],
+  [
+   "MARS–APRIL",
+   "Påsk",
+   "Påskbuffé och catering."
+  ],
+  [
+   "VÅR",
+   "Student",
+   "Studentbuffé och festvåning."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

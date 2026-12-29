@@ -1,0 +1,84 @@
+{
+ "namn": "Hotell Gästis",
+ "kort": "Hotell Gästis",
+ "adress": "Järnvägsesplanaden 11, Tierp",
+ "datum": "29 december 2026",
+ "rubrik": "Visa en öppettid, inte två.",
+ "ingress": "En kort genomgång av hur Hotell Gästis syns på nätet i dag, fem saker ni kan fixa och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Bästa läget:",
+   "100 meter från tågstationen."
+  ],
+  [
+   "Lunch alla vardagar:",
+   "varierande meny kl. 10–14."
+  ],
+  [
+   "Lätt att bo:",
+   "gratis parkering och wifi."
+  ],
+  [
+   "Möten och fest:",
+   "lokaler för upp till 40 vid bord."
+  ]
+ ],
+ "fixar": [
+  [
+   "En öppettid",
+   "Kontaktsidan säger vardagar 14–22 och lördag från 15, sidfoten under säger 17–22 och lördag från 17 (kontrollerat 29 december). Rätta så att de stämmer.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Fyll evenemangssidan",
+   "Sidan Evenemang har en rubrik om 'en härlig sommar' men inga datum eller artister (kontrollerat 29 december). Skriv vad som kommer eller ta bort den.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Rätta stavningen",
+   "'Resturang' och 'Fredgag' står i sidfoten på sidorna, och 'Välkommna' på Evenemang (kontrollerat 29 december).",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Visa à la carte",
+   "Restaurangsidan säger att à la carte börjar klockan 14, men vi hittar ingen meny att öppna (kontrollerat 29 december). Lägg in rätter och priser.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "En plan för året",
+   "Ett evenemangskalendarium som fylls i förväg, så att lunch, bar och rum säljer varandra.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Rätta tiderna och visa lunchen."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semla till lunch."
+  ],
+  [
+   "MARS–APRIL",
+   "Påsk",
+   "Påsklunch och påskmiddag."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Evenemang",
+   "Artisterna i kalendern i god tid."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

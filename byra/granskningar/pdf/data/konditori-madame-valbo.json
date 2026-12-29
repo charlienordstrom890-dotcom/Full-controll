@@ -1,0 +1,84 @@
+{
+ "namn": "Konditori & Café Madame",
+ "kort": "Konditori & Café Madame",
+ "adress": "Valbovägen 309, Valbo",
+ "datum": "29 december 2026",
+ "rubrik": "Visa vad man kan köpa.",
+ "ingress": "En kort genomgång av hur Konditori & Café Madame syns på nätet i dag, fem saker ni kan fixa och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Lång tradition:",
+   "drivs i tredje och fjärde generationen."
+  ],
+  [
+   "Eget bageri:",
+   "ni tillverkar era produkter själva nära Gävle."
+  ],
+  [
+   "Generöst öppet:",
+   "alla dagar, vardagar till kl. 20."
+  ],
+  [
+   "Fina bilder:",
+   "bullar, bakelser och smörgåstårta lockar."
+  ]
+ ],
+ "fixar": [
+  [
+   "Lägg in en meny",
+   "Sidan nämner kaffebröd, bakelser och enklare maträtter men har ingen lista och inga priser (kontrollerat 29 december). Skriv de tio vanligaste med pris.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Så beställer man",
+   "Bilderna visar bland annat en smörgåstårta, men inget står om beställning (kontrollerat 29 december). Skriv hur man gör och hur lång tid i förväg.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Text till Google",
+   "Titeln är bara 'Hem' och det finns ingen beskrivning (kontrollerat 29 december). Skriv 'Konditori och kafé i Valbo Köpcentrum'.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Beskriv bilderna",
+   "Ingen av de nio bilderna har bildtext för Google och skärmläsare (kontrollerat 29 december). Skriv vad de visar.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "En plan för säsongen",
+   "Semlor, våfflor och studenttårtor visas i god tid på hemsida och Instagram.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Meny och priser på hemsidan."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semlor att förbeställa."
+  ],
+  [
+   "25 MARS",
+   "Våffeldagen",
+   "Våfflor och påskbakverk."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Student",
+   "Tårtor och smörgåstårtor."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

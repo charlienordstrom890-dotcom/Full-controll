@@ -1,0 +1,84 @@
+{
+ "namn": "Restaurang Salt & Peppar",
+ "kort": "Restaurang Salt & Peppar",
+ "adress": "Utmarksvägen 33, Gävle",
+ "datum": "29 december 2026",
+ "rubrik": "Visa ett och samma lunchpris.",
+ "ingress": "En kort genomgång av hur Restaurang Salt & Peppar syns på nätet i dag, fem saker ni kan fixa och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Personligt:",
+   "ett krögarpar som drivit stället sedan 2017."
+  ],
+  [
+   "Mycket ingår:",
+   "sallad, bröd, dryck, kaffe och kaka."
+  ],
+  [
+   "Något extra:",
+   "glassbuffé varje dag och chokladfontän på fredagar."
+  ],
+  [
+   "Stor festlokal:",
+   "dukning för upp till 150 personer."
+  ]
+ ],
+ "fixar": [
+  [
+   "Ett lunchpris",
+   "Öppettider säger 139 kr, Lunchmeny 143 kr (kontrollerat 29 december). Även avhämtning (105/110), barn (80/85) och häfte (1150/1200) skiljer. Rätta Öppettider.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Ta bort mallsidan",
+   "Menyvalet 'Om' öppnar en engelsk exempeltext från sidverktyget (kontrollerat 29 december). Ta bort det, ni har redan 'Om oss'.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Lunchen på startsidan",
+   "Startsidan visar en bild, namnet och telefonnumret (kontrollerat 29 december). Lägg in tid, pris och en knapp till veckans meny.",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Mejlen i sidfoten",
+   "Adressen syns bara under Kontakt (kontrollerat 29 december). Lägg e-post och gatuadress längst ner på alla sidor.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "En plan för våren",
+   "Lyft konferens och festvåning inför studenter och företagsdagar, med nya bilder varje månad.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Ett pris överallt och veckans meny."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semla i buffén."
+  ],
+  [
+   "MARS–APRIL",
+   "Påsk",
+   "Påsklunch och catering."
+  ],
+  [
+   "VÅR",
+   "Student",
+   "Festvåningen för 150 personer."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

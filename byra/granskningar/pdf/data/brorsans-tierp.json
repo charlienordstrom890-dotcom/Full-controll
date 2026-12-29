@@ -1,0 +1,84 @@
+{
+ "namn": "Brorsans",
+ "kort": "Brorsans",
+ "adress": "Centralgatan 3, Tierp",
+ "datum": "29 december 2026",
+ "rubrik": "Visa samma pris överallt.",
+ "ingress": "En kort genomgång av hur Brorsans syns på nätet i dag, fem saker ni kan fixa och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Lunchbuffé:",
+   "minst tre lagade rätter varje vardag."
+  ],
+  [
+   "Meny som text:",
+   "rätter och priser går att läsa direkt."
+  ],
+  [
+   "Öppet länge:",
+   "alla dagar, fredag och lördag till 22."
+  ],
+  [
+   "Ny start:",
+   "nyrenoverat efter en vattenskada."
+  ]
+ ],
+ "fixar": [
+  [
+   "Samma pris i båda",
+   "Carbonara kostar 165 kr på sidan men 170 kr i PDF:en, och pizzan Buffel 140 mot 150 kr (kontrollerat 29 december). Rätta så att de stämmer.",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Städa menytexten",
+   "Sidorna säger att menyerna förnyas och att information kan vara under uppdatering (kontrollerat 29 december). Ta bort det när menyn är klar.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Ny lunchvecka",
+   "Lunchen på sidan är vecka 51, 14–18 december (kontrollerat 29 december). Lägg in aktuell vecka eller skriv när nästa kommer.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Öppettider på Kontakt",
+   "Kontaktsidan har telefon och adress men inga öppettider (kontrollerat 29 december). Kopiera dit dem från startsidan.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "En plan för våren",
+   "En meny som uppdateras på ett ställe, och inlägg om lunchbuffén och helgerna.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Rätta priser och lägg in veckans lunch."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semla efter lunchen."
+  ],
+  [
+   "MARS–APRIL",
+   "Påsk",
+   "Påskmiddag och bordsbokning."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Helger",
+   "Pizza, à la carte och uteliv."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

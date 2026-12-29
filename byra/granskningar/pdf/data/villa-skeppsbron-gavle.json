@@ -1,0 +1,84 @@
+{
+ "namn": "Villa Skeppsbron",
+ "kort": "Villa Skeppsbron",
+ "adress": "Södra Skeppsbron 13, Gävle",
+ "datum": "29 december 2026",
+ "rubrik": "Visa vintertiderna.",
+ "ingress": "En kort genomgång av hur Villa Skeppsbron syns på nätet i dag, fem saker ni kan fixa och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Fint läge:",
+   "vid vattnet på Södra Skeppsbron."
+  ],
+  [
+   "Meny som text:",
+   "rätter och priser går att läsa direkt."
+  ],
+  [
+   "Lätt att boka:",
+   "knapp för bordsbokning och telefon överst."
+  ],
+  [
+   "Något för fler:",
+   "fisk, pizza, pasta och vegetariskt."
+  ]
+ ],
+ "fixar": [
+  [
+   "Byt till vintertider",
+   "Sidfoten visar 'Sommar Öppet' för både puben och verandan (kontrollerat 29 december). Skriv de tider som gäller nu.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Skriv stängningstid",
+   "Alla dagar slutar med 'Sent' (kontrollerat 29 december). Skriv klockslag och när köket stänger.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Berätta om lunchen",
+   "Startsidan nämner lunch, men menyn har inget lunchavsnitt (kontrollerat 29 december). Skriv om ni har lunch, när och vad den kostar.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Fyll matchkalendern",
+   "Sportbar-sidan säger 'Inga kommande sportevenemang just nu' (kontrollerat 29 december). Lägg in kommande matcher eller dölj rutan.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "En plan för våren",
+   "Visa mat och utsikt i god tid före verandasäsongen, med fasta inlägg varje vecka.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Rätta tiderna och visa maten."
+  ],
+  [
+   "FEBRUARI",
+   "Vardagar",
+   "Lyft kvällsmaten mitt i veckan."
+  ],
+  [
+   "MARS–APRIL",
+   "Påsk",
+   "Påskmiddag vid vattnet."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Verandan",
+   "Öppettider och bilder i god tid."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

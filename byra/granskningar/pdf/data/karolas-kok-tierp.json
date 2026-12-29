@@ -1,0 +1,84 @@
+{
+ "namn": "Karolas kök & trädgård",
+ "kort": "Karolas kök & trädgård",
+ "adress": "Gryttjom 217, Tierp",
+ "datum": "29 december 2026",
+ "rubrik": "Visa dagens lunch på sidan.",
+ "ingress": "En kort genomgång av hur Karolas kök & trädgård syns på nätet i dag, fem saker ni kan fixa och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Riklig buffé:",
+   "tre varma rätter och salladsbuffé."
+  ],
+  [
+   "Öppet i helgen:",
+   "buffé både lördag och söndag."
+  ],
+  [
+   "Matlådor nära:",
+   "säljs hos flera butiker i trakten."
+  ],
+  [
+   "Alltid tillgängligt:",
+   "självbetjäning alla dagar 05–22."
+  ]
+ ],
+ "fixar": [
+  [
+   "Länka dagens lunch",
+   "'Se vår facebooksida för dagens lunch' står utan länk, och ingen av sidorna länkar till Facebook (kontrollerat 29 december). Lägg in länken.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Ett landgångspris",
+   "Sidan Smörgåstårta säger 75 kr, sidan Självbetjäningen 120 kr (kontrollerat 29 december). Rätta, eller skriv vad som skiljer dem.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Lunchen på startsidan",
+   "Startsidan visar bara öppettider (kontrollerat 29 december). Skriv att lunchbuffén serveras måndag–fredag 10–14 och kostar 100 kr, om det stämmer.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Text till Google",
+   "Startsidan saknar beskrivning (kontrollerat 29 december). Skriv en mening om lunchbuffé mellan Tierp och Månkarbo.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "En plan för våren",
+   "Veckans buffé samlad på ett ställe och tydliga sidor för student- och festcatering.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Länk till lunchen och matlådor."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semla till buffén."
+  ],
+  [
+   "MARS–APRIL",
+   "Påsk",
+   "Påskbuffé och smörgåstårta."
+  ],
+  [
+   "VÅR",
+   "Student",
+   "Catering till fest och student."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

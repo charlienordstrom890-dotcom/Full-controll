@@ -1,0 +1,84 @@
+{
+ "namn": "Elsas Coffeeshop",
+ "kort": "Elsas Coffeeshop",
+ "adress": "Västra Vägen 4, Gävle",
+ "datum": "29 december 2026",
+ "rubrik": "Laga länken till er e-post.",
+ "ingress": "En kort genomgång av hur Elsas Coffeeshop syns på nätet i dag, fem saker ni kan fixa och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Hela menyn:",
+   "rätterna finns som text med priser."
+  ],
+  [
+   "Egen nisch:",
+   "belgiska våfflor, både söta och matiga."
+  ],
+  [
+   "Fika med profil:",
+   "morotskakan lyfts fram som favorit."
+  ],
+  [
+   "Tydliga tider:",
+   "öppet tisdag till söndag, sent onsdag–fredag."
+  ]
+ ],
+ "fixar": [
+  [
+   "Laga e-postlänken",
+   "Länken på info@elsascoffeeshop.se saknar 'mailto:' och öppnar en felsida, 404 (kontrollerat 29 december). Lägg till 'mailto:' före adressen.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Rätta måndagen",
+   "Under Öppettider står 'Måndag Stäng' (kontrollerat 29 december). Skriv 'Måndag Stängt'.",
+   "Gratis · 2 min",
+   true
+  ],
+  [
+   "Berätta om lunchen",
+   "Sidan nämner inte ordet lunch (kontrollerat 29 december). Skriv vad man kan äta mitt på dagen och vad det kostar.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Beskriv bilderna",
+   "18 av 19 bilder saknar bildtext för Google och skärmläsare (kontrollerat 29 december). Skriv kort vad de visar.",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "En plan för våren",
+   "Visa våfflor, semlor och cheesecake i god tid och locka till kvällsöppet onsdag–fredag.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Laga länken och visa lunchen."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semlor att äta hos er."
+  ],
+  [
+   "25 MARS",
+   "Våffeldagen",
+   "Belgiska våfflor i fokus."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Ute",
+   "Sallader och fika i solen."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

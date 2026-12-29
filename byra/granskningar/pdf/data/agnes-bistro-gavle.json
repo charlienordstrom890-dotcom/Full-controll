@@ -1,0 +1,84 @@
+{
+ "namn": "Agnes Bistro",
+ "kort": "Agnes Bistro",
+ "adress": "Slottstorget 1, Gävle",
+ "datum": "29 december 2026",
+ "rubrik": "Låt Google läsa menyerna.",
+ "ingress": "En kort genomgång av hur Agnes Bistro syns på nätet i dag, fem saker ni kan fixa och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Bra lunchpris:",
+   "sallad, bröd, dryck, kaffe och kaka ingår."
+  ],
+  [
+   "Priser på allt:",
+   "menyn har pris vid varje rätt."
+  ],
+  [
+   "Öppet varje dag:",
+   "tiderna för hela veckan står på startsidan."
+  ],
+  [
+   "Lätt att följa:",
+   "Instagram, TikTok och Facebook är länkade."
+  ]
+ ],
+ "fixar": [
+  [
+   "Menyerna som text",
+   "Sidorna Lunchmeny och Meny visar bara bilder (kontrollerat 29 december). Skriv rätter och priser som text under rubriken, bilden kan ligga kvar.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Testa ringlänken",
+   "'Ring oss' går till +46-073-890-4285. (kontrollerat 29 december), med en nolla och en punkt för mycket. Samtalet kan misslyckas. Skriv +46738904285.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Lunchen på startsidan",
+   "Startsidan visar öppettider och kontakt men inget om lunch eller pris (kontrollerat 29 december). Skriv 'Lunch vardagar 11–14' och priset.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Text till Google",
+   "Startsidan saknar beskrivning, och titeln är bara 'Agnes Bistro -' (kontrollerat 29 december). Skriv en mening om lunch vid Slottstorget i Gävle.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "En plan för våren",
+   "Fasta inlägg om veckans lunch och säsongens nyheter på Instagram och TikTok.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Menyerna som text och veckans lunch."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semlor i kylmontern."
+  ],
+  [
+   "MARS–APRIL",
+   "Påsk",
+   "Påskfika och lunch."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Slottstorget",
+   "Sallader och fika ute."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

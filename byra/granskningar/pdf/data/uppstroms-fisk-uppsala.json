@@ -1,0 +1,84 @@
+{
+ "namn": "Uppströms Fisk & Skaldjur",
+ "kort": "Uppströms Fisk",
+ "adress": "S:t Persgatan 35, Uppsala",
+ "datum": "29 december 2026",
+ "rubrik": "Visa lunchen på hemsidan.",
+ "ingress": "En kort genomgång av hur Uppströms Fisk syns på nätet i dag, fem saker ni kan förbättra och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Fisken:",
+   "fisk- och skaldjursrätter av dagsfärska råvaror sedan 2018."
+  ],
+  [
+   "Valfrihet:",
+   "4–5 olika lunchrätter på vardagar."
+  ],
+  [
+   "Lördagarna:",
+   "lunch 12–14 och temamiddagar september till april."
+  ],
+  [
+   "Lätt att nå:",
+   "telefon, e-post och bordsbokning står tydligt."
+  ]
+ ],
+ "fixar": [
+  [
+   "Veckans lunch som text",
+   "Hemsidan säger \"4-5 olika rätter\" men visar inga rätter och inget pris. Meny skickas på begäran (kontrollerat 29 december). Lägg upp veckans lunch.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Ta bort gamla tider",
+   "Sidan /menyer säger lunch måndag–lördag och middag tisdag–lördag. Startsidan säger annat för båda (kontrollerat 29 december). Ta bort eller rätta.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Ett besked om lunchen",
+   "Sidan /om-oss säger att det serveras en rätt på vardagar, startsidan säger 4–5 (kontrollerat 29 december). Ta bort den gamla sidan.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Temakvällarna på sidan",
+   "Program för lördagarna presenteras på Instagram (kontrollerat 29 december). Skriv datum och pris även på hemsidan, bokningen fram till påsk släpps i januari.",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Lunch som syns på Google",
+   "En fast lunchsida med veckans rätter, pris och tider, uppdaterad varje vecka och länkad från Google-profilen.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Lunch och påsk",
+   "Lunchen på sidan och temakvällar."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semla som dessert efter lunchen."
+  ],
+  [
+   "MARS–APRIL",
+   "Påsk",
+   "Sill och lax till påsk, med tider."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Uteservering och vår",
+   "Säsongens fisk i bild och sommartider."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

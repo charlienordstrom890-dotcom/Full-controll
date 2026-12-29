@@ -1,0 +1,84 @@
+{
+ "namn": "Tant Bruns Kaffestuga",
+ "kort": "Tant Brun",
+ "adress": "Laurentii gränd 3, Sigtuna",
+ "datum": "29 december 2026",
+ "rubrik": "Gör stugan lätt att läsa i mobilen.",
+ "ingress": "En kort genomgång av hur Tant Brun syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Unik miljö:",
+   "ett av Sveriges äldsta kaféer enligt er historia."
+  ],
+  [
+   "Eget bageri:",
+   "nybakat bröd från det egna bageriet."
+  ],
+  [
+   "Öppet alla dagar:",
+   "tider på startsidan."
+  ],
+  [
+   "Fler val:",
+   "glutenfritt och sockerfritt nämns i menyn."
+  ]
+ ],
+ "fixar": [
+  [
+   "Menypriser",
+   "Menyn räknar upp fika och smörgåsar utan ett enda pris (kontrollerat 29 december). Skriv priset efter varje rad.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Tom nyhetssida",
+   "Sidan Nyheter visar bara ett foto, ingen text (kontrollerat 29 december). Ta bort fliken eller skriv en nyhet.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Google-profilen",
+   "Många hittar er på Google före hemsidan. Lägg in meny, bilder och tider i profilen.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Årtalet",
+   "Sidfoten säger 2009 (kontrollerat 29 december). Byt till i år eller ta bort årtalet.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Ny mobilsida",
+   "Sidan saknar mobilanpassning. Vi kan bygga en enkel sida med meny, priser, bilder och karta som går att läsa i handen.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Vinterfika",
+   "Varm choklad och öppettider."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semlor i 1600-talsstugan."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffeldagen",
+   "Fika 25 mars och påsk 28 mars."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Trädgård",
+   "Gården och turisterna i Sigtuna."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

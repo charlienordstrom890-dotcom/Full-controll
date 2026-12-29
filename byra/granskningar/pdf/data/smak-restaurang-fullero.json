@@ -1,0 +1,84 @@
+{
+ "namn": "Smak Restaurang",
+ "kort": "Smak",
+ "adress": "Kometvägen 2, Fullerö Uppsala",
+ "datum": "29 december 2026",
+ "rubrik": "Gör lunchen sökbar.",
+ "ingress": "En kort genomgång av hur Smak syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Lunch från 109 kr:",
+   "med kaka, kaffe, sallad och raita."
+  ],
+  [
+   "Meny som text:",
+   "övriga menyn har priser i klartext."
+  ],
+  [
+   "Fest:",
+   "lokal för sällskap och bröllop."
+  ],
+  [
+   "Beställ online:",
+   "knapp högst upp."
+  ]
+ ],
+ "fixar": [
+  [
+   "Lunchen som text",
+   "Sidan Lunch visar menyn som en bild (kontrollerat 29 december). Skriv rätterna och priset som text under bilden.",
+   "Gratis · 15 min i veckan",
+   true
+  ],
+  [
+   "Tider på startsidan",
+   "Vanliga öppettider står på Kontakta oss, startsidan visar jultider (kontrollerat 29 december). Lägg dagar och tider på startsidan.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Festväning",
+   "Toppen och menyn skriver Festväning (kontrollerat 29 december). Ändra till Festvåning.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Lunch på startsidan",
+   "Lunchpriset 109 kr syns inte på startsidan (kontrollerat 29 december). Skriv pris, tider och vad som ingår.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Fest och catering",
+   "Vi kan bygga en sida som säljer festvåningen till bröllop och företag, med priser och bilder.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Lunch",
+   "Veckans lunch som text."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semla efter lunchen."
+  ],
+  [
+   "MARS–APRIL",
+   "Påsk",
+   "Påskbord och catering 28 mars."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Fester",
+   "Student och bröllop i lokalen."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

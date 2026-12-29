@@ -1,0 +1,84 @@
+{
+ "namn": "Bistro & Café Valvet",
+ "kort": "Valvet",
+ "adress": "Stora Gatan 40C, Sigtuna",
+ "datum": "29 december 2026",
+ "rubrik": "Låt gästerna boka utan problem.",
+ "ingress": "En kort genomgång av hur Valvet syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Dagens lunch:",
+   "169 kr med sallad, bröd, dryck, kaffe och dessert."
+  ],
+  [
+   "Söndagsbrunch:",
+   "trerätters för 289 kr och barnmeny 99 kr."
+  ],
+  [
+   "Egen pasta:",
+   "färsk pasta lyfts fram på startsidan."
+  ],
+  [
+   "Tydliga tider:",
+   "öppettider för alla dagar i sidfoten."
+  ]
+ ],
+ "fixar": [
+  [
+   "Bokningen",
+   "En ruta säger att bokningssystemet inte fungerar för flera gäster (kontrollerat 29 december). Testa bokningen och kontakta leverantören, ta sedan bort rutan.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Gamla julsaker",
+   "Julkonsert 18 december ligger kvar på startsidan (kontrollerat 29 december). Ta bort den och nyårskassen efter helgen.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Stavfelet",
+   "Välkomsttexten säger morden tvist (kontrollerat 29 december). Ändra till modern.",
+   "Gratis · 2 min",
+   true
+  ],
+  [
+   "Lunchen på startsidan",
+   "Priset 169 kr syns först på sidan Dagens Lunch (kontrollerat 29 december). Skriv pris och tider på startsidan.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Säsongskalender",
+   "Vi kan planera brunch, after work och kvällar så att startsidan alltid visar det som kommer, inte det som varit.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Lunch 169 kr överst på startsidan."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semlor i caféet."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffeldagen",
+   "Våfflor 25 mars och påskbrunch 28 mars."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Sigtuna",
+   "Brunch och bord för besökare i stan."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

@@ -1,0 +1,84 @@
+{
+ "namn": "Café Årummet",
+ "kort": "Årummet",
+ "adress": "Östra Ågatan 9, Uppsala",
+ "datum": "29 december 2026",
+ "rubrik": "Visa vad det kostar att äta.",
+ "ingress": "En kort genomgång av hur Årummet syns på nätet i dag, fem saker ni kan förbättra och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Fina bilder:",
+   "ett galleri med era egna miljöer och bakdisken."
+  ],
+  [
+   "Läget:",
+   "vid ån på Östra Ågatan 9, mitt i stan."
+  ],
+  [
+   "Långa tider:",
+   "vardagar 09–22 och helger 10–22."
+  ],
+  [
+   "Lätt att nå:",
+   "telefon, e-post, Instagram, Facebook och TikTok."
+  ]
+ ],
+ "fixar": [
+  [
+   "Meny med priser",
+   "Sidan har rubrikerna Smörgåsar, Focaccia, Sallader och Bakverk men inga rätter och inga priser (kontrollerat 29 december). Lägg till några av varje.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Lunchtider",
+   "Sidan lovar lunch men säger inte när den serveras (kontrollerat 29 december). Skriv till exempel klockslagen för lunchen vardagar.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Tårtbeställning",
+   "Sidan nämner tårtor i disken men säger inget om man kan beställa (kontrollerat 29 december). Skriv hur, och hur många dagar innan.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Plats för sällskap",
+   "Inget står om bokning eller större sällskap (kontrollerat 29 december). Skriv en rad om vad som gäller.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Lunchen på Google",
+   "Veckans erbjudande på sidan och Google-profilen, med bild och pris, så att lunchgästen hittar er.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Meny",
+   "Meny och lunchtider medan det är lugnt."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semlan i disken med pris och bild."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffeldag och påsk",
+   "Våffla 25 mars och påskbakverk."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Vid ån",
+   "Bilder vid ån och sommarens sallader."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

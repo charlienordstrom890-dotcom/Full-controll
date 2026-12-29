@@ -1,0 +1,84 @@
+{
+ "namn": "UNO Fika & Butik",
+ "kort": "UNO",
+ "adress": "Bredgränd 4, Uppsala",
+ "datum": "29 december 2026",
+ "rubrik": "Sätt priser på menyn.",
+ "ingress": "En kort genomgång av hur UNO syns på nätet i dag, fem saker ni kan förbättra och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Kaffet:",
+   "ekologiskt specialkaffe från ett mikrorosteri i Stockholm."
+  ],
+  [
+   "Eget:",
+   "fikat bakas på plats och ni gör egen chaisirap och iste."
+  ],
+  [
+   "Bred meny:",
+   "kaffe, kall dryck, fika, snacks och levaintoast."
+  ],
+  [
+   "Öppet alla dagar:",
+   "vardagar till 19 och helger till 18."
+  ]
+ ],
+ "fixar": [
+  [
+   "Priser på menyn",
+   "Ingen av flikarna Kaffe, Kyld dryck, Fika, Snacks eller Mat visar ett pris (kontrollerat 29 december). Skriv pris efter varje rad.",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Adressen som text",
+   "Startsidan säger Forumkvarteret och visar en kartbild, men ingen gatuadress (kontrollerat 29 december). Skriv \"Bredgränd 4\" i sidfoten.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "En text för vintern och våren",
+   "Startsidan säger \"Det är mörkt och lite ruskigt ute\" (kontrollerat 29 december). Det låter fel i maj. Skriv en text som håller hela året.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Städa bort mallfylld text",
+   "Sidans kod har kvar \"Lorem ipsum\" under rubriken Meny (kontrollerat 29 december). Den syns inte för gästen men kan läsas av sökmotorer.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Lunch som lockar",
+   "En egen lunchrubrik med toasten, pris och bild, och samma uppgifter på Google-profilen.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Priser",
+   "Priser, adress och toasten i bild."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semla och kaffe med pris."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffeldag och påsk",
+   "Våffla 25 mars och påskens öppettider."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Kalla drycker",
+   "Lyft ismatcha och egen iste."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

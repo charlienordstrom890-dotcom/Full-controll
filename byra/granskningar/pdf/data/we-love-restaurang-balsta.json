@@ -1,0 +1,84 @@
+{
+ "namn": "We love restaurang",
+ "kort": "We love",
+ "adress": "Centrumstråket 6, Bålsta",
+ "datum": "29 december 2026",
+ "rubrik": "Koppla ihop sidan med er.",
+ "ingress": "En kort genomgång av hur We love restaurang syns på nätet i dag, fem saker att fixa och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Centralt:",
+   "Centrumstråket 6 i Bålsta, med karta på sidan."
+  ],
+  [
+   "Öppet alla dagar:",
+   "11–21 måndag–lördag och 11–20 söndag."
+  ],
+  [
+   "Egen bild:",
+   "fasaden syns tydligt på startsidan."
+  ],
+  [
+   "Beställ direkt:",
+   "knappen 'Se Menyn' går till er beställningssida."
+  ]
+ ],
+ "fixar": [
+  [
+   "Länka ikonerna",
+   "Ikonerna för Facebook, X och Instagram går inte att klicka (kontrollerat 29 december). Lägg in era adresser, eller ta bort de ikoner ni inte använder.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Priser på maten",
+   "Club sandwich, pannbiff och schnitzel står utan pris, medan storstark har pris (kontrollerat 29 december). Skriv pris på maten och lyft den först.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Samma telefonnummer",
+   "Sidan visar 017127778, men Google visar 073-715 05 90 (kontrollerat 29 december). Kontrollera vilket gästen ska ringa och skriv det på båda.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Rätta texten",
+   "Sidan säger 'Vårt mat' och 'Bålsta, Sweden' (kontrollerat 29 december). Skriv 'Vår mat' och bara 'Bålsta'.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Lunch som syns",
+   "Gör en egen lunchrad på sidan och ett Google-inlägg varje vecka, med rätter och pris. Då hittar fler i Bålsta till er vid lunch.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Vardagslunch med veckans meny tydligt på sidan."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semlor, förbeställ till kontoret."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffeldag och påsk",
+   "Våfflor 25 mars och påsk 28 mars."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Ute",
+   "Lunch och fika ute i ljuset."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

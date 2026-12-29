@@ -1,0 +1,84 @@
+{
+ "namn": "Restaurang Elvira's",
+ "kort": "Elvira's",
+ "adress": "Drottninggatan 1, Uppsala",
+ "datum": "29 december 2026",
+ "rubrik": "Visa lunchen direkt på sidan.",
+ "ingress": "En kort genomgång av hur Elvira's syns på nätet i dag, fem saker ni kan förbättra och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Läget:",
+   "uteservering rakt ut mot Fyrisån."
+  ],
+  [
+   "À la carte:",
+   "rätterna står som text med pris på sidan."
+  ],
+  [
+   "Engelska:",
+   "meny finns även på engelska."
+  ],
+  [
+   "Boka lätt:",
+   "bordsbokning på nätet och telefon på varje sida."
+  ]
+ ],
+ "fixar": [
+  [
+   "Lunchen som text",
+   "Lunchsidan säger tider men inga rätter och inget pris, de ligger i en PDF (kontrollerat 29 december). Skriv veckans rätter och pris på sidan.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Priset överst",
+   "I lunch-PDF:en står 155 kr med sallad, bröd, kaffe och kaka (kontrollerat 29 december). Skriv det fast på lunchsidan, så gäller det varje vecka.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Svenska på uteserveringen",
+   "Sidan Uteservering säger \"sval dryck och long afternoons\" (kontrollerat 29 december). Skriv \"långa eftermiddagar\".",
+   "Gratis · 2 min",
+   true
+  ],
+  [
+   "Telefonlänken på lunchsidan",
+   "Ett nummer är länkat med ett specialstreck i stället för vanligt bindestreck (kontrollerat 29 december). Skriv länken som +4618501050.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Lunch varje vecka",
+   "Vi lägger in veckans lunch på sidan och Google-profilen så att den syns när folk söker lunch.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Lunch",
+   "Visa rätter och pris direkt på lunchsidan."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semla till lunchkaffet."
+  ],
+  [
+   "MARS–APRIL",
+   "Påsk",
+   "Påskens öppettider och en påsklunch."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Uteservering",
+   "Lyft bordet vid ån med bilder på maten."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

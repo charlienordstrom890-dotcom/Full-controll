@@ -1,0 +1,84 @@
+{
+ "namn": "Emma Grön",
+ "kort": "Emma Grön",
+ "adress": "Byringe 1, 645 91 Strängnäs",
+ "datum": "29 december 2026",
+ "rubrik": "Visa menyn med priser.",
+ "ingress": "En kort genomgång av hur Emma Grön syns på nätet i dag, fem saker att fixa och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Eget bageri:",
+   "långa jäsningstider och ekologiska ingredienser."
+  ],
+  [
+   "Lätt att hitta:",
+   "tydlig vägbeskrivning och buss nära dörren."
+  ],
+  [
+   "Personligt:",
+   "en familj från Merlänna driver krogen."
+  ],
+  [
+   "Mer än mat:",
+   "rum att bo över i, med tydliga priser."
+  ]
+ ],
+ "fixar": [
+  [
+   "Priser på menyn",
+   "Menysidan listar fyra favoriter utan pris (kontrollerat 29 december). Skriv pris vid varje rätt, så vet gästen vad det kostar att stanna.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Berätta om lunchen",
+   "Startsidan nämner luncher, men vi hittar varken lunchtider eller lunchpris (kontrollerat 29 december). Skriv när lunchen serveras och vad den kostar.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Öppettider framåt",
+   "Öppettidssidan visar bara vecka 1 och ligger under 'Om oss' (kontrollerat 29 december). Lägg de vanliga tiderna på startsidan.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Rätta rubriken",
+   "Sidan har rubriken 'Öppetider' (kontrollerat 29 december). Skriv 'Öppettider'.",
+   "Gratis · 2 min",
+   true
+  ],
+  [
+   "Stopp på vägen",
+   "En Google-profil med meny, priser, bilder och öppettider fångar dem som kör väg 55 och söker mat just då.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Vardagslunch med veckans meny tydligt på sidan."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semlor, förbeställ till kontoret."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffeldag och påsk",
+   "Våfflor 25 mars och påsk 28 mars."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Ute",
+   "Lunch och fika ute i ljuset."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

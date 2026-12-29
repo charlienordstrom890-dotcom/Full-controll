@@ -1,0 +1,84 @@
+{
+ "namn": "N❤R Café & Bakery",
+ "kort": "Noor Café",
+ "adress": "Nymärstagatan 6, Märsta",
+ "datum": "29 december 2026",
+ "rubrik": "Koppla in knapparna som inget gör.",
+ "ingress": "En kort genomgång av hur Noor Café syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Priser på allt:",
+   "varje produkt har bild och pris."
+  ],
+  [
+   "Öppet varje dag:",
+   "09–19 enligt hemsidan."
+  ],
+  [
+   "Eget hantverk:",
+   "surdeg och bröd bakat för hand."
+  ],
+  [
+   "Beställ-knapp:",
+   "tydlig i toppen av sidan."
+  ]
+ ],
+ "fixar": [
+  [
+   "Sociala ikonerna",
+   "Instagram och Facebook längst ner öppnar ingenting (kontrollerat 29 december). Lägg in länkarna till era konton, eller ta bort ikonerna.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Gammal kampanj",
+   "Fika visar fortfarande Kanelbullens dag (4 oktober) (kontrollerat 29 december). Byt bild till vinterns erbjudande.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Integritet och villkor",
+   "Länkarna Integritet och Villkor leder ingenstans (kontrollerat 29 december). Skriv två korta sidor, ni har nyhetsbrev och inloggning.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Google-profilen",
+   "Menyn finns på sajten, nyttja den även på Google. Lägg in menylänk och nya bilder.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Sociala medier",
+   "Vi kan ta fram ett enkelt veckoschema med bilder på era bakverk som leder till beställningen på sidan.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Surdegsbröd och frukost i fokus."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Förbeställ semlor på sidan."
+  ],
+  [
+   "MARS–APRIL",
+   "Påsk",
+   "Tårtor till påsken 28 mars."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Tårtor",
+   "Student, bröllop och iskaffe."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

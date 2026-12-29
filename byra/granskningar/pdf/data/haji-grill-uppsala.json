@@ -1,0 +1,84 @@
+{
+ "namn": "Haji Grill",
+ "kort": "Haji Grill",
+ "adress": "Bergsbrunnagatan 28, Uppsala",
+ "datum": "29 december 2026",
+ "rubrik": "Byt sommaren mot vintern.",
+ "ingress": "En kort genomgång av hur Haji Grill syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Lunchbuffé:",
+   "vardagar 11–14 för 165 kr, lagad från grunden."
+  ],
+  [
+   "Rätter dag för dag:",
+   "lunchsidan visar buffén måndag till fredag."
+  ],
+  [
+   "Tydliga priser:",
+   "grillrätterna har pris på sidan."
+  ],
+  [
+   "Öppet alla dagar:",
+   "tiderna står i sidfoten."
+  ]
+ ],
+ "fixar": [
+  [
+   "Sommartexten",
+   "Överst på startsidan står Sommaren är äntligen här med glass och smoothies (kontrollerat 29 december). Byt till en vinterrätt eller lunchbuffén.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Pris på lunchsidan",
+   "Sidan Lunch Buffé visar rätterna men inte priset, 165 kr står bara på startsidan (kontrollerat 29 december). Skriv pris och vad som ingår.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Lunchtexten överst",
+   "Lunchbuffén kommer långt ner, under sommartexten (kontrollerat 29 december). Flytta upp den med tider och pris.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Stavningen",
+   "Menyn säger Afghansk rätter och förrätterna nybackat bröd (kontrollerat 29 december). Ändra till Afghanska rätter och nybakat.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Säsongsplan",
+   "Vi kan lägga upp en plan så att startsidan och sociala medier alltid visar rätt säsong och lockar lunchgäster.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Grytor och lunchbuffé överst."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "En söt dessert efter lunchen."
+  ],
+  [
+   "MARS–APRIL",
+   "Påsk",
+   "Familjetallrikar till påskhelgen 28 mars."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Glass",
+   "Då passar sommartexten igen."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

@@ -1,0 +1,84 @@
+{
+ "namn": "Han i Hörnet Bistro",
+ "kort": "Han i Hörnet",
+ "adress": "Storgatan 12, Mariefred",
+ "datum": "29 december 2026",
+ "rubrik": "Gör det lätt att se lunchen.",
+ "ingress": "En kort genomgång av hur Han i Hörnet Bistro syns på nätet i dag, fem saker att fixa och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Personligt:",
+   "ni berättar om Elin och Mattias och vägen till egen krog."
+  ],
+  [
+   "Lokala råvaror:",
+   "ni lyfter samarbeten i Sörmland."
+  ],
+  [
+   "Tydliga priser:",
+   "à la carte-menyn har pris på rätterna."
+  ],
+  [
+   "Lätt att boka:",
+   "bordsbokning direkt på sidan."
+  ]
+ ],
+ "fixar": [
+  [
+   "Laga Följ oss-ikonerna",
+   "Ikonerna för Facebook och Instagram leder bara tillbaka till samma sida (kontrollerat 29 december). Lägg in era riktiga adresser.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Lunchen på sidan",
+   "Lunchsidan säger 'håll utkik på våra sociala medier' men visar ingen meny (kontrollerat 29 december). Lägg veckans lunch som text med pris.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Skriv öppettiderna",
+   "Under 'Öppettider' finns fredags- och lördagslunch men inga kvällstider (kontrollerat 29 december). Skriv dag och klockslag för kvällarna.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Rätta rubriken",
+   "Menyn har rubriken 'Alá Carte' (kontrollerat 29 december). Skriv 'À la carte'.",
+   "Gratis · 2 min",
+   true
+  ],
+  [
+   "En veckorutin för lunchen",
+   "Samma dag varje vecka: lunchen på sidan, på Google och i sociala medier. Då syns ni när någon söker lunch i Mariefred.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Lyft en rätt för lugna vardagar."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "En egen semla efter maten."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffeldag och påsk",
+   "Våfflor 25 mars och påsk 28 mars."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Ute",
+   "Uteservering och student."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

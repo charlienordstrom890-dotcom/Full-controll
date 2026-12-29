@@ -1,0 +1,84 @@
+{
+ "namn": "Sigtuna Gelato",
+ "kort": "Sigtuna Gelato",
+ "adress": "Stora Gatan 50, Sigtuna",
+ "datum": "29 december 2026",
+ "rubrik": "Säg när ni har öppet.",
+ "ingress": "En kort genomgång av hur Sigtuna Gelato syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Dagens smaker:",
+   "en egen sida visar dagens glass med allergener."
+  ],
+  [
+   "Egen tillverkning:",
+   "gelaton görs i Sigtuna."
+  ],
+  [
+   "Hundvänligt:",
+   "egen hundmeny och trädgård."
+  ],
+  [
+   "Glasstråg:",
+   "kan beställas till fest via sidan."
+  ]
+ ],
+ "fixar": [
+  [
+   "Öppettider",
+   "Varken startsidan, Hitta hit eller Kontakt visar när ni har öppet (kontrollerat 29 december). Skriv tiderna på alla tre sidorna.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Sociala ikonerna",
+   "Facebook- och Instagram-ikonerna saknar länk (kontrollerat 29 december). Lägg in adresserna till era konton.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Fel nummer i länken",
+   "I sidfoten ringer 076-2145563 numret 076-202 82 44 (kontrollerat 29 december). Rätta länken så den ringer det nummer som står.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Stavningen",
+   "Dagens smaker säger Alllergener med tre l (kontrollerat 29 december). Ändra till Allergener.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Vintersäsong",
+   "Vi kan hjälpa er lyfta kaffe, lättare mat och glasstråg så att caféet syns även när det är kallt.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Vinter",
+   "Kaffe, lättare mat och tider."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semla med gelato."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffeldagen",
+   "Våfflor 25 mars och tråg till påsk."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Garden",
+   "Gelato Garden och turisterna."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

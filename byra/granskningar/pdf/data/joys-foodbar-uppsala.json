@@ -1,0 +1,84 @@
+{
+ "namn": "Joys Foodbar",
+ "kort": "Joys",
+ "adress": "Vaksalagatan 11, Uppsala",
+ "datum": "29 december 2026",
+ "rubrik": "Gör cateringsidan klar.",
+ "ingress": "En kort genomgång av hur Joys syns på nätet i dag, fem saker ni kan förbättra och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Valfrihet:",
+   "sallader, wraps, baguetter, pasta, potatis och soppor."
+  ],
+  [
+   "Nätet:",
+   "beställning för avhämtning och presentkort online."
+  ],
+  [
+   "Tider:",
+   "öppet vardagar 07.30–19 och helger 11–16."
+  ],
+  [
+   "Hitta hit:",
+   "tydlig vägbeskrivning vid hörnet mot Kungsgatan."
+  ]
+ ],
+ "fixar": [
+  [
+   "Gör cateringsidan klar",
+   "Sidan säger \"Mer information kommer inom kort\" (kontrollerat 29 december). Skriv tre paket med pris per person och hur långt i förväg.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Priser på salladerna",
+   "Menysidan beskriver salladerna utan pris. 139 kr syns först i beställningen (kontrollerat 29 december). Skriv priset även i menyn.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Byt bilden",
+   "Menyn säger att salladen inte har sojabönor \"som på bilden\" (kontrollerat 29 december). Byt bilden så att gästen får det den ser.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Samma adress överallt",
+   "Kontaktsidan säger Vaksalagatan 11, beställningssidan Vaksalagatan 7 som avhämtningsadress (kontrollerat 29 december). Rätta den som är fel.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Catering som säljs",
+   "En cateringsida med bilder, paket och en enkel förfrågan, riktad till kontoren i centrum.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Catering",
+   "Gör sidan klar inför vårens möten."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semlor som tillägg till cateringen."
+  ],
+  [
+   "MARS–APRIL",
+   "Påsk",
+   "Påskens öppettider på sidan och Google."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Student",
+   "Sallader till mottagningen, med pris."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

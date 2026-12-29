@@ -1,0 +1,84 @@
+{
+ "namn": "Hörnstenen Kök & Matsal",
+ "kort": "Hörnstenen",
+ "adress": "Alsikegatan 2, Uppsala",
+ "datum": "29 december 2026",
+ "rubrik": "Skriv ut öppettiderna.",
+ "ingress": "En kort genomgång av hur Hörnstenen syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Lagat från grunden:",
+   "husmanskost utan halvfabrikat varje dag."
+  ],
+  [
+   "Lång historia:",
+   "över tjugo år på Alsikegatan 2."
+  ],
+  [
+   "Festvåning:",
+   "plats för upp till 40 gäster med fullständiga rättigheter."
+  ],
+  [
+   "Alla får plats:",
+   "glutenfria och laktosfria alternativ nämns tydligt."
+  ]
+ ],
+ "fixar": [
+  [
+   "Öppettider",
+   "Det står inga öppettider någonstans på hemsidan (kontrollerat 29 december). Skriv dagar och tider överst och i sidfoten.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Veckans lunch",
+   "Sidan säger att ni byter meny varje vecka, men just nu ligger julrutan där och ingen meny syns (kontrollerat 29 december). Lägg in rätterna som text när ni öppnar igen.",
+   "Gratis · 15 min i veckan",
+   true
+  ],
+  [
+   "Lunchpriset",
+   "Inget pris för lunchen står på hemsidan (kontrollerat 29 december). Skriv priset och vad som ingår.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Julbannern",
+   "Rutan Julstängt fyller toppen av startsidan (kontrollerat 29 december). Byt den efter helgerna mot veckans lunch.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Catering och festvåning",
+   "Festvåning för 40 gäster och catering finns, men utan menyförslag eller priser. Vi kan bygga en sida som ger fler förfrågningar.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Veckans lunch på hemsidan från första veckan."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semlor efter lunchen."
+  ],
+  [
+   "MARS–APRIL",
+   "Påsk",
+   "Påskbuffé och catering, påskdagen 28 mars."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Fest",
+   "Student och bröllop i festvåningen."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

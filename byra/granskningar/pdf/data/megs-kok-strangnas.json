@@ -1,0 +1,84 @@
+{
+ "namn": "Megs Kök & Trevligt",
+ "kort": "Megs",
+ "adress": "Malmby, 645 94 Strängnäs",
+ "datum": "29 december 2026",
+ "rubrik": "Visa veckans lunch.",
+ "ingress": "En kort genomgång av hur Megs Kök & Trevligt syns på nätet i dag, fem saker att fixa och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Lunch varje vardag:",
+   "dagens lunch serveras mån–fre 10.30–14.00."
+  ],
+  [
+   "Plats för många:",
+   "matsalar för sällskap upp till 130 personer."
+  ],
+  [
+   "Lätt att komma till:",
+   "parkering för bil och buss, och huset är handikappanpassat."
+  ],
+  [
+   "Mer än lunch:",
+   "catering, bröllop, möten och smörgåstårtor."
+  ]
+ ],
+ "fixar": [
+  [
+   "Lägg upp veckans lunch",
+   "Sidan 'Veckans luncher' har ingen aktuell matsedel. Nyaste inlägget är daterat 17 januari 2025, övriga 2019 och 2018 (kontrollerat 29 december). Lägg veckans rätter överst som text.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Ta bort gamla inlägg",
+   "På samma sida står 'Inväntar Matsedel Vecka 1' och en meny daterad 2018 med priset 150 kr (kontrollerat 29 december). En gäst kan tro att det gäller i dag.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Skriv lunchpriset",
+   "Startsidan anger lunchtiden men inget pris för dagens lunch (kontrollerat 29 december). Skriv priset och vad som ingår bredvid tiden.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Rätta stavningen",
+   "Startsidan säger 'inspereras' och 'Inperationsbroschyr' (kontrollerat 29 december). Byt till 'inspireras' och 'Inspirationsbroschyr'.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "En fast lunchrutin",
+   "Samma dag varje vecka: matsedel på sidan, på Google och på Facebook. Då vet gästerna var de ska titta före lunch.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Vardagslunch med veckans meny tydligt på sidan."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semlor, förbeställ till kontoret."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffeldag och påsk",
+   "Våfflor 25 mars och påsk 28 mars."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Ute",
+   "Lunch och fika ute i ljuset."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

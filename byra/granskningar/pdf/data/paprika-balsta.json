@@ -1,0 +1,84 @@
+{
+ "namn": "Restaurang Paprika",
+ "kort": "Paprika",
+ "adress": "Enköpingsvägen 8E, Bålsta",
+ "datum": "29 december 2026",
+ "rubrik": "Berätta vad lunchen är.",
+ "ingress": "En kort genomgång av hur Restaurang Paprika syns på nätet i dag, fem saker att fixa och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Lunch varje vardag:",
+   "11.00–14.30 med ris, sallad och kaffe."
+  ],
+  [
+   "Stor meny:",
+   "rätterna beskrivs och har priser."
+  ],
+  [
+   "Boka på nätet:",
+   "bordsbokning direkt från sidan."
+  ],
+  [
+   "Öppet alla dagar:",
+   "tiderna står tydligt i sidfoten."
+  ]
+ ],
+ "fixar": [
+  [
+   "Lunchpris och rätter",
+   "Under 'Lunch' står tider och tillbehör, men inte vad lunchen kostar eller vilka rätter som finns (kontrollerat 29 december). Skriv båda.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Lunch i menyn",
+   "Lunchen syns bara längst ner i sidfoten (kontrollerat 29 december). Lägg en rubrik 'Lunch' högt upp på startsidan.",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Rätta priset",
+   "På menyn står 'CHILI KING PRAWN 89:_' med understreck (kontrollerat 29 december). Skriv 89:-.",
+   "Gratis · 2 min",
+   true
+  ],
+  [
+   "Rätta rubriken",
+   "Startsidan har rubriken 'Vårt bästa utsökt mat' (kontrollerat 29 december). Skriv till exempel 'Vår bästa mat'.",
+   "Gratis · 2 min",
+   true
+  ],
+  [
+   "Lunchen på Google",
+   "Lägg veckans lunch med pris på Google varje måndag. Då syns ni när någon i Bålsta söker lunch.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Vardagslunch med veckans meny tydligt på sidan."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semlor, förbeställ till kontoret."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffeldag och påsk",
+   "Våfflor 25 mars och påsk 28 mars."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Ute",
+   "Lunch och fika ute i ljuset."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

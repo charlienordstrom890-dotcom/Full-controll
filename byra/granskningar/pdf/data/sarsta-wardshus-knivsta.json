@@ -1,0 +1,84 @@
+{
+ "namn": "Särsta Wärdshus",
+ "kort": "Särsta",
+ "adress": "Knivsta",
+ "datum": "29 december 2026",
+ "rubrik": "Visa när nästa brunch är.",
+ "ingress": "En kort genomgång av hur Särsta syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Familjeföretag:",
+   "samma familj sedan 1967."
+  ],
+  [
+   "Lokala råvaror:",
+   "leverantörerna namnges på sidan."
+  ],
+  [
+   "Rik brunch:",
+   "hela brunchmenyn står som text."
+  ],
+  [
+   "Tre ben:",
+   "restaurang, konferens och hotell."
+  ]
+ ],
+ "fixar": [
+  [
+   "Brunchdatum",
+   "Startsidan listar höstens datum 27/9 till 8/11 (kontrollerat 29 december). Lägg in vårens datum, eller skriv när de kommer.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Brunchpriset",
+   "Brunchsidan listar maten men inget pris (kontrollerat 29 december). Skriv pris för vuxna och barn.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Julen efter jul",
+   "Julbord, julkasse och nyårskasse ligger överst (kontrollerat 29 december). Byt till brunch och fest i januari.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Stavningen",
+   "Det står Våra ordinarie öppetider (kontrollerat 29 december). Ändra till öppettider.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Vårplan",
+   "Vi kan planera brunch, konferens och kalas månad för månad så att sidan alltid säljer nästa tillfälle.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Konferens",
+   "Kickoff och nya brunchdatum."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semlor i caféet."
+  ],
+  [
+   "MARS–APRIL",
+   "Påskbrunch",
+   "Boka inför påsken 28 mars."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Fester",
+   "Student, dop och bröllop."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

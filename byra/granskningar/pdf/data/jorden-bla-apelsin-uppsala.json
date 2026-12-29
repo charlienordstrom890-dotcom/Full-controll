@@ -1,0 +1,84 @@
+{
+ "namn": "Café Jorden är blå som en apelsin",
+ "kort": "Jorden är blå",
+ "adress": "Kungsängsesplanaden 2a, Uppsala",
+ "datum": "29 december 2026",
+ "rubrik": "Gör menyn läsbar i mobilen.",
+ "ingress": "En kort genomgång av hur Jorden är blå syns på nätet i dag, fem saker ni kan förbättra och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Frukost länge:",
+   "frukost från hela världen, även till lunch och middag."
+  ],
+  [
+   "Brett i koppen:",
+   "nymalt kaffe, många teer, färska juicer och smoothies."
+  ],
+  [
+   "Läget:",
+   "uteservering vid Fyrisån under lönnen, på plats sedan 2018."
+  ],
+  [
+   "Mer än fika:",
+   "böcker, konst, hantverk och plats för schack."
+  ]
+ ],
+ "fixar": [
+  [
+   "Menyn som text",
+   "Menysidan visar menybladen som bilder, ca 160 px breda i mobilen och utan förstoring (kontrollerat 29 december). Skriv rätter och priser som text.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Tider på startsidan",
+   "Startsidan visar varken öppettider eller adress, de finns under Öppettider (kontrollerat 29 december). Lägg \"Onsdag–söndag 8–17\" och adressen överst.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Samma besked om Himlen",
+   "Startsidan kallar Himlen ert systercafé, kontaktsidan säger att Himlen drivs självständigt (kontrollerat 29 december). Uppdatera startsidan.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Två småfel",
+   "Kontaktsidan säger \"en en apelsin\" och \"öppetider\" (kontrollerat 29 december). Rätta båda.",
+   "Gratis · 2 min",
+   true
+  ],
+  [
+   "En egen liten sida",
+   "En enkel sida utan WordPress-reklam, med meny, tider och karta överst och säsongens rätter som byts under året.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Menyn",
+   "Menyn som text och tiderna överst."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Visa semlan eller en egen variant med te."
+  ],
+  [
+   "MARS–APRIL",
+   "Påsk",
+   "Påskens öppettider och en vårfrukost."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Uteservering",
+   "Bilder från lönnen och ån i solen."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

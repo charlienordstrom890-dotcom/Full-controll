@@ -1,0 +1,84 @@
+{
+ "namn": "Skuggans Café",
+ "kort": "Skuggans",
+ "adress": "Långtora 11, 745 96 Enköping",
+ "datum": "29 december 2026",
+ "rubrik": "Visa vad man kan äta.",
+ "ingress": "En kort genomgång av hur Skuggans Café syns på nätet i dag, fem saker att fixa och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Öppet året runt:",
+   "onsdag–söndag 11–16, tydligt överst."
+  ],
+  [
+   "Härlig plats:",
+   "gult hus med uteservering på slätten."
+  ],
+  [
+   "Fina egna bilder:",
+   "ett stort bildspel visar caféet."
+  ],
+  [
+   "Catering med priser:",
+   "smörgåstårtor, fat och tårtor."
+  ]
+ ],
+ "fixar": [
+  [
+   "Lägg upp cafémenyn",
+   "Sidan nämner galetter, räksmörgåsar och sallader men har ingen meny och inga cafépriser (kontrollerat 29 december). Skriv 8–10 vanliga saker med pris.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Egen rubrik för vägen dit",
+   "Sidfoten säger bara 'Långtora' utan gatunummer, 11:an står inne i löptexten (kontrollerat 29 december). Skriv 'Långtora 11' och lägg in en kartlänk.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Rätta cateringtexten",
+   "Cateringsidan säger 'Efterfrågan ... har öka' (kontrollerat 29 december). Skriv 'har ökat'.",
+   "Gratis · 2 min",
+   true
+  ],
+  [
+   "Skriv hur man beställer",
+   "Cateringsidan säger 'Beställning en vecka innan' men inte vart man hör av sig, mer än i sidfoten (kontrollerat 29 december). Skriv telefon och mejl i texten.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Syns före utflykten",
+   "Uppdatera Google-profilen med meny, bilder och ett inlägg i månaden. Då hittar fler som söker café runt Enköping hit.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Vardagslunch med veckans meny tydligt på sidan."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semlor, förbeställ till kontoret."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffeldag och påsk",
+   "Våfflor 25 mars och påsk 28 mars."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Ute",
+   "Lunch och fika ute i ljuset."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

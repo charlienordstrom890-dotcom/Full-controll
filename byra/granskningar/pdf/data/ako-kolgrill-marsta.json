@@ -1,0 +1,84 @@
+{
+ "namn": "Ako Kolgrill",
+ "kort": "Ako Kolgrill",
+ "adress": "Tingvallavägen 1, Märsta",
+ "datum": "29 december 2026",
+ "rubrik": "Ett nummer som går att ringa.",
+ "ingress": "En kort genomgång av hur Ako Kolgrill syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Priser på bild:",
+   "varje rätt har foto och pris i menyn."
+  ],
+  [
+   "Stor lokal:",
+   "plats för upp till 120 personer."
+  ],
+  [
+   "Parkering:",
+   "två timmar gratis och upp till 200 platser."
+  ],
+  [
+   "Öppet alla dagar:",
+   "tiderna står på startsidan."
+  ]
+ ],
+ "fixar": [
+  [
+   "Fel nummer",
+   "Sidan Reservering visar 08-99 123 456, men resten av sajten har 08-591 138 00 (kontrollerat 29 december). Byt till rätt nummer.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Två bokningssidor",
+   "Menyn har både Boka bord och Reservering (kontrollerat 29 december). Behåll Boka bord och ta bort den andra.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Menyn som text",
+   "Sidan Meny & Prislista har rätter och priser bara som bilder (kontrollerat 29 december). Skriv namn och pris som text också.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Lunchen",
+   "Ni öppnar 11 på vardagar, men ingen sida nämner lunch (kontrollerat 29 december). Har ni lunch, skriv vad, när och pris.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Google och sällskap",
+   "Vi kan lyfta lokalen för 120 gäster mot bröllop, student och företag med en egen sida och rätt sökord.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Lunch",
+   "Visa lunch och take away på startsidan."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Något sött till kaffet efter maten."
+  ],
+  [
+   "MARS–APRIL",
+   "Påsk",
+   "Familjebord till påskhelgen 28 mars."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Fester",
+   "Student och bröllop för 120 gäster."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

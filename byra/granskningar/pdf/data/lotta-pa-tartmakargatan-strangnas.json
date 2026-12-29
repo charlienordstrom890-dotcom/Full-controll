@@ -1,0 +1,84 @@
+{
+ "namn": "Lotta på Tårtmakargatan",
+ "kort": "Lotta",
+ "adress": "Hospitalsgatan 18, Strängnäs",
+ "datum": "29 december 2026",
+ "rubrik": "Sätt pris på godsakerna.",
+ "ingress": "En kort genomgång av hur Lotta på Tårtmakargatan syns på nätet i dag, fem saker att fixa och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Bakat från grunden:",
+   "riktigt smör, äkta vanilj och bra mjöler."
+  ],
+  [
+   "Tydliga öppettider:",
+   "torsdag–fredag 12–17 och lördag 11–14."
+  ],
+  [
+   "Fina egna bilder:",
+   "tårtorna säljer sig själva."
+  ],
+  [
+   "Personlig kontakt:",
+   "telefon och mejl till Lotta direkt."
+  ]
+ ],
+ "fixar": [
+  [
+   "Skriv prisexempel",
+   "Inga priser finns på sidorna för tårtor, smörgåstårtor, fika eller bröd (kontrollerat 29 december). Skriv 'från'-priser, så vågar fler beställa.",
+   "Gratis · 20 min",
+   true
+  ],
+  [
+   "Säg hur man beställer",
+   "Tårtsidorna säger inte hur långt i förväg man beställer (kontrollerat 29 december). Skriv det och lägg telefon och mejl direkt under texten.",
+   "Gratis · 15 min",
+   true
+  ],
+  [
+   "Länka Facebook och Instagram",
+   "Kontaktsidan nämner båda kontona men de går inte att klicka (kontrollerat 29 december). Gör dem till länkar.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Smörgåstårtor tydligare",
+   "Ni nämner två sorter, men inte antal bitar eller pris (kontrollerat 29 december). Skriv storlekarna.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Beställning inför våren",
+   "En enkel beställningssida för tårtor inför student, dop och bröllop, med datum och priser. Då kommer färdiga beställningar i god tid.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Nystart",
+   "Vardagsfika när julen är slut."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Ta förbeställningar på semlor."
+  ],
+  [
+   "MARS–APRIL",
+   "Våffeldag och påsk",
+   "Våfflor 25 mars och påsk 28 mars."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Fest",
+   "Tårtor till student, dop och bröllop."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

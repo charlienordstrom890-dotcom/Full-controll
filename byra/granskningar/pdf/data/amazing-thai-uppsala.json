@@ -1,0 +1,84 @@
+{
+ "namn": "Amazing Thai",
+ "kort": "Amazing Thai",
+ "adress": "Dragarbrunnsgatan 46, Uppsala",
+ "datum": "29 december 2026",
+ "rubrik": "Låt \"Boka bord\" leda rätt.",
+ "ingress": "En kort genomgång av hur Amazing Thai syns på nätet i dag, fem saker ni kan förbättra och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Familjeägt:",
+   "thairestaurang i familjens ägo sedan 2001."
+  ],
+  [
+   "Tydlig lunch:",
+   "lunchbuffé vardagar 11–15 för 155 kr inklusive dryck."
+  ],
+  [
+   "Allergener:",
+   "menyn anger allergener och pris vid rätterna."
+  ],
+  [
+   "Flera sätt:",
+   "ät på plats eller beställ för avhämtning på nätet."
+  ]
+ ],
+ "fixar": [
+  [
+   "Byt \"Boka bord\"",
+   "Knappen leder till \"Vi tar inte emot bokningar online just nu\" (kontrollerat 29 december). Byt till \"Ring och boka\" med länk direkt till 018-15 30 10.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Laga Instagram-ikonen",
+   "Ikonerna märkta Instagram och Twitter går till instagram.com, inte till ett konto (kontrollerat 29 december). Länka rätt eller ta bort.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Tiden mellan bufféerna",
+   "Öppet står från 11, men buffén 11–15 och 17–21 på vardagar (kontrollerat 29 december). Skriv vad man kan äta 15–17.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Svenska hela vägen",
+   "På den svenska sidan står det \"CHILD 3-10 YEARS\" vid lunchbuffén (kontrollerat 29 december). Skriv \"Barn 3–10 år\".",
+   "Gratis · 2 min",
+   true
+  ],
+  [
+   "Bordsbokning som fungerar",
+   "En enkel bokning på nätet eller ett formulär, så att sällskap kan boka även när ni inte kan svara.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Boka",
+   "Byt knappen och laga ikonerna."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "Semla som efterrätt till lunchbuffén."
+  ],
+  [
+   "MARS–APRIL",
+   "Påsk",
+   "Påskens öppettider på sidan och Google."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Avhämtning",
+   "Takeaway-lådan till picknick, med pris."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

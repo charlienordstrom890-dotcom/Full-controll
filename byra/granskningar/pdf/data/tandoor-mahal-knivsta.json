@@ -1,0 +1,84 @@
+{
+ "namn": "Tandoor Mahal",
+ "kort": "Tandoor Mahal",
+ "adress": "Apoteksvägen 8H, Knivsta",
+ "datum": "29 december 2026",
+ "rubrik": "Rätta tiderna och prata svenska.",
+ "ingress": "En kort genomgång av hur Tandoor Mahal syns på nätet i dag, fem saker ni kan fixa själva och en plan för januari och våren.",
+ "gratis": 4,
+ "styrkerubrik": "Ni har en riktigt bra grund.",
+ "styrkor": [
+  [
+   "Bred meny:",
+   "förrätter, sizzlers, biryani och mer med pris."
+  ],
+  [
+   "Sena tider:",
+   "öppet till 21 alla dagar enligt sidfoten."
+  ],
+  [
+   "Boka bord:",
+   "bokningsformulär på egen sida."
+  ],
+  [
+   "Följ lätt:",
+   "länkar till Instagram och Facebook."
+  ]
+ ],
+ "fixar": [
+  [
+   "Öppettiden",
+   "Kontaktsidan säger 10:45 to 10:30, sidfoten 10:45 to 21:00 (kontrollerat 29 december). Ändra till 21:00.",
+   "Gratis · 5 min",
+   true
+  ],
+  [
+   "Svenska",
+   "Hela sajten är på engelska (kontrollerat 29 december). Skriv start och kontakt på svenska.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Menyn som text",
+   "Menyn visas som bilder (kontrollerat 29 december). Skriv rätter och priser som text.",
+   "Gratis · 30 min",
+   true
+  ],
+  [
+   "Lunchen",
+   "Ingen sida nämner lunch (kontrollerat 29 december). Har ni lunch, skriv tid och pris.",
+   "Gratis · 10 min",
+   true
+  ],
+  [
+   "Svensk hemsida",
+   "Vi kan göra en svensk sida med meny som text så att ni syns när folk söker indisk mat i Knivsta.",
+   "Det kan vi göra",
+   false
+  ]
+ ],
+ "tidsrubrik": "Fyra tillfällen att sälja mer.",
+ "tidslinje": [
+  [
+   "JANUARI",
+   "Vardag",
+   "Lunch och take away på svenska."
+  ],
+  [
+   "9 FEBRUARI",
+   "Fettisdagen",
+   "En söt avslutning till middagen."
+  ],
+  [
+   "MARS–APRIL",
+   "Påsk",
+   "Öppettider och sällskap 28 mars."
+  ],
+  [
+   "VÅR/SOMMAR",
+   "Take away",
+   "Hämtmat till ljusa kvällar."
+  ]
+ ],
+ "cta": "Vill ni ha hjälp att synas mer?"
+}

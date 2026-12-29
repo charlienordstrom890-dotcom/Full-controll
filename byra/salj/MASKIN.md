@@ -59,7 +59,10 @@ Charlie Nordström
 Fullt Hus · fullthusbyra.se
 ```
 **Aktuellt erbjudande:**
-- Efter 20 december: fråga Charlie vilket erbjudande som gäller (förslag: gratis semlefix av Google-profilen inför fettisdagen 9 februari) och skriv in det här innan mejlen skapas.
+- Gäller från 29 december 2026, godkänt av Charlie, till och med fettisdagen 9 februari 2027 (sluta när fem har tackat ja):
+  "De fem första som tackar ja får sin Google-profil klar inför semlorna gratis: rätta öppettider, ett semmelinlägg och svar på era senaste recensioner. Ni godkänner allt innan något publiceras. Vill ni fortsätta sedan kostar det 1 195 kr i månaden exkl. moms, utan bindningstid."
+- Restauranger utan fika: byt "inför semlorna" mot "i februari" och "ett semmelinlägg" mot "ett inlägg om lunchen".
+- Efter 9 februari: fråga Charlie igen.
 
 ## 5b. Instagram-DM och samtalsmanus (Charlie jobbar 08–17)
 Charlie har inte tid att åka ut. För varje ställe, skriv i `byra/salj/kontakt-<datum>.md`:

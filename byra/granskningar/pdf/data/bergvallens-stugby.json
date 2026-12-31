@@ -1,0 +1,31 @@
+{
+ "namn": "Bergvallens Stugby",
+ "kort": "Bergvallens Stugby",
+ "adress": "Hammarstrand",
+ "datum": "31 december 2026",
+ "rubrik": "Gör det lätt att boka stugan.",
+ "ingress": "En kort genomgång av hur Bergvallens Stugby syns på nätet i dag, fem saker ni kan fixa själva och en plan för året.",
+ "gratis": 5,
+ "styrkerubrik": "Ni har mycket att visa upp.",
+ "styrkor": [
+  ["Läget:", "precis vid foten av slalombacken."],
+  ["Bastu och kamin:", "finns i alla stugor."],
+  ["Plats för många:", "7 stugor med upp till 6 gäster i varje."],
+  ["Egna bilder:", "bildspelet visar stugan rum för rum."]
+ ],
+ "fixar": [
+  ["Visa vad det kostar", "Det står inget pris på sidan. Skriv 'från … kr per natt' och vad som ingår, till exempel lakan och städning.", "Gratis · 15 min", true],
+  ["Låt gästen boka när som helst", "Knappen 'Boka din vistelse nu' ringer bara upp er. Länka den till formuläret och be om datum och antal gäster.", "Gratis · 15 min", true],
+  ["Gör texten lättare att läsa", "Knappen 'Kontakta oss' har blå text på mörkgrått, och texten om stugorna ligger ovanpå ett foto. Välj vit text eller ljus bakgrund.", "Gratis · 15 min", true],
+  ["Berätta för Google var ni finns", "Sidans titel är bara 'Bergvallens Stugby' och beskrivning saknas. Skriv till exempel 'Stugor vid slalombacken i Hammarstrand'.", "Gratis · 10 min", true],
+  ["Skriv ut adressen", "Kartan har en nål, men adressen står inte på sidan. Lägg till den och en kort vägbeskrivning.", "Gratis · 5 min", true]
+ ],
+ "tidsrubrik": "Fyra tillfällen att fylla stugorna.",
+ "tidslinje": [
+  ["JANUARI", "Vinterhelger", "Skidåkning, bastu och kamin på samma ställe."],
+  ["FEBRUARI–MARS", "Sportlov", "Lyft fram lediga veckor för familjer i god tid."],
+  ["28 MARS", "Påsk", "Erbjud ett paket för hela påskhelgen."],
+  ["ÅRET RUNT", "Jobb på orten", "En egen sida för företag som behöver boende."]
+ ],
+ "cta": "Vill ni ha fler bokningar?"
+}
